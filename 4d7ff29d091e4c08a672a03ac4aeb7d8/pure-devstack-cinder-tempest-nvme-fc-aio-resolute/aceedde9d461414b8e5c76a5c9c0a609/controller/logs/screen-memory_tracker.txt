@@ -1,0 +1,1057 @@
+Jan 01 16:31:27.392696 np0000056593 systemd[1]: Started devstack@memory_tracker.service - Devstack devstack@memory_tracker.service.
+Jan 01 16:31:27.413123 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:31:27.415703 np0000056593 memory_tracker.sh[48690]: Fri Jan  1 16:31:27 UTC 2027
+Jan 01 16:31:27.416670 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:31:27.468010 np0000056593 memory_tracker.sh[48696]: [iscsid (pid:38758)]=15116KB; [multipathd (pid:379)]=279552KB; [ovs-vswitchd (pid:34116)]=903372KB
+Jan 01 16:31:27.474279 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:31:47.480144 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:31:47.482784 np0000056593 memory_tracker.sh[53441]: Fri Jan  1 16:31:47 UTC 2027
+Jan 01 16:31:47.483126 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:31:47.483126 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 6066396
+Jan 01 16:31:47.483126 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: MemTotal:        8124008 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: MemFree:          219820 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: MemAvailable:    6063656 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Buffers:          151916 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Cached:          5691768 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SwapCached:            4 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Active:           796504 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Inactive:        6209852 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Active(anon):     427268 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Inactive(anon):   898392 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Active(file):     369236 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Inactive(file):  5311460 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Unevictable:       28308 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Mlocked:           27108 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SwapTotal:       8388604 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SwapFree:        8388556 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Zswap:                32 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Zswapped:             44 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Dirty:            170476 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Writeback:             0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: AnonPages:       1190964 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Mapped:           201144 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Shmem:            145752 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: KReclaimable:     472624 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Slab:             618000 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SReclaimable:     472624 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SUnreclaim:       145376 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: KernelStack:        8924 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: PageTables:        13908 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: SecPageTables:         0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: NFS_Unstable:          0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Bounce:                0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: WritebackTmp:          0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: CommitLimit:    12450608 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Committed_AS:    3004392 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: VmallocTotal:   13743895347199 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: VmallocUsed:       31968 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: VmallocChunk:          0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Percpu:             4736 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: HardwareCorrupted:     0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: AnonHugePages:         0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: ShmemHugePages:        0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: ShmemPmdMapped:        0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: FileHugePages:    176128 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: FilePmdMapped:         0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: CmaTotal:              0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: CmaFree:          101432 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Unaccepted:            0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Balloon:               0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: GPUActive:             0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: GPUReclaim:            0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: HugePages_Total:       0
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: HugePages_Free:        0
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: HugePages_Rsvd:        0
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: HugePages_Surp:        0
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Hugepagesize:       2048 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: Hugetlb:               0 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: DirectMap4k:      210796 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: DirectMap2M:     8177664 kB
+Jan 01 16:31:47.485064 np0000056593 memory_tracker.sh[53442]: DirectMap1G:     2097152 kB
+Jan 01 16:31:47.486975 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      47521    6.4          522332          1   00:00:01       37 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      51252    2.0          166808      51251   00:00:03        2 wait_woken                keystoneuWSGI worker 1
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      51253    2.0          165556      51251   00:00:03        2 ep_poll                   keystoneuWSGI worker 2
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      46704    1.5          127980          1   00:00:01        1 wait_woken                /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      20635    1.3          110004          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:       2201    0.3           30552       2200   00:00:00        2 do_wait                   /usr/bin/python3
+Jan 01 16:31:47.496800 np0000056593 memory_tracker.sh[53444]:      49945    0.3           28084          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      43221    0.3           27428          1   00:00:00       21 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      48261    0.3           25692      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      48260    0.3           25560      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      19609    0.2           22056          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:       1204    0.2           22024          1   00:01:18        2 inet_csk_accept           /usr/bin/python3
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:          1    0.2           17340          0   00:00:13        1 ep_poll                   /sbin/init nofb
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      51581    0.2           17200      51578   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      51582    0.2           17008      51578   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:       4427    0.1           15636       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:31:47.497364 np0000056593 memory_tracker.sh[53444]:       4432    0.1           15620       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:        394    0.1           14580          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      51663    0.1           14208          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      51578    0.1           14000          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      34116    0.1           13576          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      53401    0.1           12388      53384   00:00:00        1 unix_stream_read_generic  python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin user create demo_reader --password secretadmin --domain=default --email=demo_reader@example.com --or-show -f value -c id
+Jan 01 16:31:47.497766 np0000056593 memory_tracker.sh[53444]:      53419    0.1           12284      53402   00:00:00        1 unix_wait_for_peer        python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin role assignment list --role member --user c4bb7447efb746ebaeb7d26d519382b2 --project 01427c2aad5f4025978a1c8f21e6ebe3 -c Role -f value
+Jan 01 16:31:47.498040 np0000056593 memory_tracker.sh[53444]:      53273    0.1           12276      53225   00:00:00        1 unix_stream_read_generic  python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin role add anotherrole --user c4bb7447efb746ebaeb7d26d519382b2 --project 01427c2aad5f4025978a1c8f21e6ebe3
+Jan 01 16:31:47.498040 np0000056593 memory_tracker.sh[53444]:      53369    0.1           12276      53321   00:00:00        1 unix_stream_read_generic  python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin role add member --user c4bb7447efb746ebaeb7d26d519382b2 --project 44d3ca3ccc95449cb0365b3ad0c4defb
+Jan 01 16:31:47.498040 np0000056593 memory_tracker.sh[53444]:      53437    0.1           12268      53420   00:00:00        1 unix_wait_for_peer        python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin role assignment list --role admin --user 7b1e9b8a47854363b09b26aef9ddf19c --project 01427c2aad5f4025978a1c8f21e6ebe3 -c Role -f value
+Jan 01 16:31:47.498040 np0000056593 memory_tracker.sh[53444]:      34615    0.1           10484          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:31:47.498040 np0000056593 memory_tracker.sh[53444]:      34759    0.1           10304          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:      34848    0.1           10240          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:        545    0.1           10028          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:      12249    0.1            8928          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:       2204    0.1            8776       2202   00:00:02        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:      34987    0.1            8748          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:31:47.498212 np0000056593 memory_tracker.sh[53444]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      34063    0.1            8412          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      49244    0.1            8320      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      43883    0.1            8268       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:       2157    0.0            7936       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      50415    0.0            7840      45817   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      11872    0.0            7636      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      11870    0.0            7324      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      53384    0.0            6828      53375   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      53375    0.0            6764       2204   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      53033    0.0            6504       2204   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      53129    0.0            6504       2204   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498511 np0000056593 memory_tracker.sh[53444]:      53225    0.0            6504       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      53321    0.0            6504       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      45817    0.0            6492       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      53402    0.0            6316      53033   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      53420    0.0            6312      53129   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:       2198    0.0            6076       2197   00:00:00        1 poll_schedule_timeout.con sudo -H -S -n -u stack /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:        526    0.0            6048          1   00:00:01        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      17987    0.0            5700          1   00:00:00        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      53443    0.0            4380      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:31:47.498909 np0000056593 memory_tracker.sh[53444]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:      35073    0.0            3716          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:31:47.499293 np0000056593 memory_tracker.sh[53444]:      53444    0.0            2500      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      38757    0.0            2072          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:       2200    0.0            2004       2198   00:00:00        1 do_wait                   /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:       2197    0.0            2000       2157   00:00:00        1 do_wait                   /bin/sh -c sudo -H -S -n  -u stack /bin/sh -c 'echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3' && sleep 0
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:       2202    0.0            1992       2201   00:00:00        1 do_wait                   /bin/sh -c ./stack.sh 2>&1 rc=$? echo "*** FINISHED ***" exit $rc
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:31:47.499658 np0000056593 memory_tracker.sh[53444]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:31:47.500048 np0000056593 memory_tracker.sh[53444]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:31:47.500079 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:31:47.500079 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:32:27.511259 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:32:27.514029 np0000056593 memory_tracker.sh[60817]: Fri Jan  1 16:32:27 UTC 2027
+Jan 01 16:32:27.514438 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:27.514438 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 5910100
+Jan 01 16:32:27.514438 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: MemTotal:        8124008 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: MemFree:          254676 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: MemAvailable:    5908732 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Buffers:          153960 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Cached:          5501148 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SwapCached:            4 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Active:           898628 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Inactive:        6015140 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Active(anon):     525164 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Inactive(anon):   896864 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Active(file):     373464 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Inactive(file):  5118276 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Unevictable:       28308 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Mlocked:           27108 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SwapTotal:       8388604 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SwapFree:        8388556 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Zswap:                32 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Zswapped:             44 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Dirty:              4364 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Writeback:             0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: AnonPages:       1287204 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Mapped:           204676 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Shmem:            146116 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: KReclaimable:     471800 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Slab:             618640 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SReclaimable:     471800 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SUnreclaim:       146840 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: KernelStack:        8716 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: PageTables:        12904 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: SecPageTables:         0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: NFS_Unstable:          0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Bounce:                0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: WritebackTmp:          0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: CommitLimit:    12450608 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Committed_AS:    3064996 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: VmallocTotal:   13743895347199 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: VmallocUsed:       31712 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: VmallocChunk:          0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Percpu:             4736 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: HardwareCorrupted:     0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: AnonHugePages:         0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: ShmemHugePages:        0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: ShmemPmdMapped:        0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: FileHugePages:    151552 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: FilePmdMapped:         0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: CmaTotal:              0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: CmaFree:          119384 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Unaccepted:            0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Balloon:               0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: GPUActive:             0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: GPUReclaim:            0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: HugePages_Total:       0
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: HugePages_Free:        0
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: HugePages_Rsvd:        0
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: HugePages_Surp:        0
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Hugepagesize:       2048 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: Hugetlb:               0 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: DirectMap4k:      210796 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: DirectMap2M:     8177664 kB
+Jan 01 16:32:27.516601 np0000056593 memory_tracker.sh[60818]: DirectMap1G:     2097152 kB
+Jan 01 16:32:27.517646 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      47521    6.5          530440          1   00:00:05       38 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      51252    2.3          194044      51251   00:00:12        2 ep_poll                   keystoneuWSGI worker 1
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      51253    2.3          192876      51251   00:00:11        2 rt_mutex_schedule         keystoneuWSGI worker 2
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      46704    1.6          133316          1   00:00:05        1 skb_wait_for_more_packets /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      20635    1.3          110008          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      60813    0.9           73396      60803   00:00:00        1 -                         /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/oslo-config-generator --config-file=etc/oslo-config-generator/l3_agent.ini
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:32:27.528218 np0000056593 memory_tracker.sh[60820]:       2201    0.3           30708       2200   00:00:00        2 do_wait                   /usr/bin/python3
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      49945    0.3           28356          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      19609    0.3           27512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      43221    0.3           27428          1   00:00:00       21 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      48261    0.3           25700      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      48260    0.3           25568      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:       1204    0.2           22028          1   00:01:18        2 inet_csk_accept           /usr/bin/python3
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      51581    0.2           18992      51578   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      51582    0.2           18524      51578   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:27.528824 np0000056593 memory_tracker.sh[60820]:      51663    0.2           17572          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:32:27.529151 np0000056593 memory_tracker.sh[60820]:          1    0.2           17340          0   00:00:13        1 ep_poll                   /sbin/init nofb
+Jan 01 16:32:27.529151 np0000056593 memory_tracker.sh[60820]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:       4427    0.1           15636       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:       4432    0.1           15620       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:        394    0.1           14580          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:      51578    0.1           14000          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:      34116    0.1           13576          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:32:27.529463 np0000056593 memory_tracker.sh[60820]:      34615    0.1           10484          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:      34759    0.1           10304          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:      34848    0.1           10240          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:        545    0.1           10028          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:      12249    0.1            8936          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:32:27.529937 np0000056593 memory_tracker.sh[60820]:       2204    0.1            8776       2202   00:00:02        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      34987    0.1            8748          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      34063    0.1            8412          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      59728    0.1            8332       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      58472    0.1            8156      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:       2157    0.0            7936       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      50415    0.0            7840      45817   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:32:27.530243 np0000056593 memory_tracker.sh[60820]:      59974    0.0            7836      59615   00:00:00        1 wait_for_partner          cat /opt/stack/async/init_glance.fifo
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      11872    0.0            7636      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      11870    0.0            7360      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      59615    0.0            6504       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      45817    0.0            6492       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:       2198    0.0            6076       2197   00:00:00        1 poll_schedule_timeout.con sudo -H -S -n -u stack /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:        526    0.0            6048          1   00:00:01        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      17987    0.0            5964          1   00:00:00        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      60819    0.0            4368      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:32:27.530748 np0000056593 memory_tracker.sh[60820]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:      35073    0.0            3716          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:32:27.531326 np0000056593 memory_tracker.sh[60820]:      60820    0.0            2504      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      38757    0.0            2072          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:       2200    0.0            2004       2198   00:00:00        1 do_wait                   /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:       2197    0.0            2000       2157   00:00:00        1 do_wait                   /bin/sh -c sudo -H -S -n  -u stack /bin/sh -c 'echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3' && sleep 0
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      60803    0.0            2000       2204   00:00:00        1 do_wait                   /bin/sh /opt/stack/neutron/tools/generate_config_file_samples.sh
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:       2202    0.0            1992       2201   00:00:00        1 do_wait                   /bin/sh -c ./stack.sh 2>&1 rc=$? echo "*** FINISHED ***" exit $rc
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:32:27.531823 np0000056593 memory_tracker.sh[60820]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:32:27.532327 np0000056593 memory_tracker.sh[60820]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:32:27.532327 np0000056593 memory_tracker.sh[60820]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:32:27.532412 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:27.532412 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:32:47.535361 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:32:47.538008 np0000056593 memory_tracker.sh[65672]: Fri Jan  1 16:32:47 UTC 2027
+Jan 01 16:32:47.538990 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:47.538990 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 5859892
+Jan 01 16:32:47.538990 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: MemTotal:        8124008 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: MemFree:          385516 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: MemAvailable:    5858320 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Buffers:          156940 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Cached:          5318488 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SwapCached:            4 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Active:           981652 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Inactive:        5863680 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Active(anon):     624008 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Inactive(anon):   909152 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Active(file):     357644 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Inactive(file):  4954528 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Unevictable:       28308 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Mlocked:           27108 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SwapTotal:       8388604 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SwapFree:        8388556 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Zswap:                32 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Zswapped:             44 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Dirty:             10568 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Writeback:             0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: AnonPages:       1398276 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Mapped:           205316 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Shmem:            146004 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: KReclaimable:     470116 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Slab:             617184 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SReclaimable:     470116 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SUnreclaim:       147068 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: KernelStack:        8928 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: PageTables:        13928 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: SecPageTables:         0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: NFS_Unstable:          0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Bounce:                0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: WritebackTmp:          0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: CommitLimit:    12450608 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Committed_AS:    3236368 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: VmallocTotal:   13743895347199 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: VmallocUsed:       31904 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: VmallocChunk:          0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Percpu:             4736 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: HardwareCorrupted:     0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: AnonHugePages:         0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: ShmemHugePages:        0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: ShmemPmdMapped:        0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: FileHugePages:    118784 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: FilePmdMapped:         0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: CmaTotal:              0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: CmaFree:          180048 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Unaccepted:            0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Balloon:               0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: GPUActive:             0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: GPUReclaim:            0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: HugePages_Total:       0
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: HugePages_Free:        0
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: HugePages_Rsvd:        0
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: HugePages_Surp:        0
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Hugepagesize:       2048 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: Hugetlb:               0 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: DirectMap4k:      210796 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: DirectMap2M:     8177664 kB
+Jan 01 16:32:47.541432 np0000056593 memory_tracker.sh[65673]: DirectMap1G:     2097152 kB
+Jan 01 16:32:47.542418 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      47521    6.7          546180          1   00:00:07       41 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      51252    2.3          194068      51251   00:00:13        2 -                         keystoneuWSGI worker 1
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      51253    2.3          192876      51251   00:00:12        2 ep_poll                   keystoneuWSGI worker 2
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      64680    2.0          164064      64556   00:00:01        3 wait_woken                /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-db-manage --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini upgrade head
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      46704    1.6          134024          1   00:00:05        1 wait_woken                /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      20635    1.3          110008          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:       2201    0.3           30800       2200   00:00:00        2 do_wait                   /usr/bin/python3
+Jan 01 16:32:47.553181 np0000056593 memory_tracker.sh[65675]:      19609    0.3           28552          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      49945    0.3           28372          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      43221    0.3           27428          1   00:00:00       21 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      48261    0.3           25700      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      48260    0.3           25568      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:       1204    0.2           22036          1   00:01:18        2 inet_csk_accept           /usr/bin/python3
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      51663    0.2           17576          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      64406    0.2           17456      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:          1    0.2           17340          0   00:00:13        1 ep_poll                   /sbin/init nofb
+Jan 01 16:32:47.553520 np0000056593 memory_tracker.sh[65675]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:      64407    0.1           16012      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:       4427    0.1           15636       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:       4432    0.1           15620       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:        394    0.1           14580          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:      64399    0.1           13948          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:      34116    0.1           13576          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:32:47.553704 np0000056593 memory_tracker.sh[65675]:      65558    0.1           12340      65523   00:00:00        1 unix_stream_read_generic  python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack-system-admin role assignment list --role admin --user placement --project service --user-domain Default --project-domain Default -c Role -f value
+Jan 01 16:32:47.553871 np0000056593 memory_tracker.sh[65675]:      34615    0.1           10484          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:32:47.553871 np0000056593 memory_tracker.sh[65675]:      34759    0.1           10304          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:32:47.553871 np0000056593 memory_tracker.sh[65675]:      34848    0.1           10240          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:32:47.553871 np0000056593 memory_tracker.sh[65675]:        545    0.1           10028          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:32:47.553871 np0000056593 memory_tracker.sh[65675]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      12249    0.1            8936          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:       2204    0.1            8784       2202   00:00:03        1 wait_for_partner          bash ./stack.sh
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      34987    0.1            8748          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      34063    0.1            8412          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      59728    0.1            8332       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      60825    0.1            8300      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:32:47.553960 np0000056593 memory_tracker.sh[65675]:       2157    0.0            7936       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      50415    0.0            7840      45817   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      59974    0.0            7836      59615   00:00:00        1 wait_for_partner          cat /opt/stack/async/init_glance.fifo
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      65635    0.0            7684      64795   00:00:00        1 wait_for_partner          cat /opt/stack/async/init_cinder.fifo
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      11872    0.0            7636      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      11870    0.0            7360      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      64795    0.0            6640       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      64556    0.0            6512       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      64941    0.0            6512       2204   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      59615    0.0            6504       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      45817    0.0            6492       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      65523    0.0            6320      64941   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:       2198    0.0            6076       2197   00:00:00        1 poll_schedule_timeout.con sudo -H -S -n -u stack /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:32:47.554107 np0000056593 memory_tracker.sh[65675]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:        526    0.0            6048          1   00:00:01        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      17987    0.0            5968          1   00:00:00        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      65674    0.0            4440      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:      35073    0.0            3716          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:32:47.554329 np0000056593 memory_tracker.sh[65675]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      65675    0.0            2468      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      38757    0.0            2064          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:       2200    0.0            2004       2198   00:00:00        1 do_wait                   /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:       2197    0.0            2000       2157   00:00:00        1 do_wait                   /bin/sh -c sudo -H -S -n  -u stack /bin/sh -c 'echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3' && sleep 0
+Jan 01 16:32:47.554501 np0000056593 memory_tracker.sh[65675]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:       2202    0.0            1992       2201   00:00:00        1 do_wait                   /bin/sh -c ./stack.sh 2>&1 rc=$? echo "*** FINISHED ***" exit $rc
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:32:47.554666 np0000056593 memory_tracker.sh[65675]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:32:47.554772 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:32:47.554772 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:33:27.565440 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:33:27.568129 np0000056593 memory_tracker.sh[77275]: Fri Jan  1 16:33:27 UTC 2027
+Jan 01 16:33:27.568524 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:27.568524 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 4332628
+Jan 01 16:33:27.568524 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: MemTotal:        8124008 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: MemFree:          211616 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: MemAvailable:    4331604 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Buffers:          162204 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Cached:          3987568 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SwapCached:            4 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Active:          1833408 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Inactive:        5250336 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Active(anon):    1470000 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Inactive(anon):  1629428 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Active(file):     363408 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Inactive(file):  3620908 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Unevictable:       29276 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Mlocked:           28076 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SwapTotal:       8388604 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SwapFree:        8388556 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Zswap:                32 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Zswapped:             44 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Dirty:             13900 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Writeback:             0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: AnonPages:       2963452 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Mapped:           216096 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Shmem:            147836 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: KReclaimable:     445156 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Slab:             595364 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SReclaimable:     445156 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SUnreclaim:       150208 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: KernelStack:       10776 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: PageTables:        20556 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: SecPageTables:         0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: NFS_Unstable:          0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Bounce:                0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: WritebackTmp:          0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: CommitLimit:    12450608 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Committed_AS:    6015272 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: VmallocTotal:   13743895347199 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: VmallocUsed:       33864 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: VmallocChunk:          0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Percpu:             5024 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: HardwareCorrupted:     0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: AnonHugePages:         0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: ShmemHugePages:        0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: ShmemPmdMapped:        0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: FileHugePages:     69632 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: FilePmdMapped:         0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: CmaTotal:              0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: CmaFree:           26588 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Unaccepted:            0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Balloon:               0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: GPUActive:             0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: GPUReclaim:            0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: HugePages_Total:       0
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: HugePages_Free:        0
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: HugePages_Rsvd:        0
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: HugePages_Surp:        0
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Hugepagesize:       2048 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: Hugetlb:               0 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: DirectMap4k:      216940 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: DirectMap2M:     8171520 kB
+Jan 01 16:33:27.570449 np0000056593 memory_tracker.sh[77276]: DirectMap1G:     2097152 kB
+Jan 01 16:33:27.571379 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      47521    7.6          619292          1   00:00:15       61 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      74187    2.4          197908      74183   00:00:03        9 -                         neutron-apiuWSGI worker 1
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      74188    2.4          196972      74183   00:00:02        9 ep_poll                   neutron-apiuWSGI worker 2
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      51252    2.3          194068      51251   00:00:13        2 ep_poll                   keystoneuWSGI worker 1
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      51253    2.3          192888      51251   00:00:13        2 rt_mutex_schedule         keystoneuWSGI worker 2
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      70890    2.3          187248      70888   00:00:02        7 rt_mutex_schedule         nova-apiuWSGI worker 2
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      70889    2.3          187020      70888   00:00:02        7 ep_poll                   nova-apiuWSGI worker 1
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      76647    2.1          176192      75803   00:00:00       10 poll_schedule_timeout.con neutron-server: maintenance worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      75732    1.8          150992      74732   00:00:00       10 poll_schedule_timeout.con neutron-server: rpc worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      76206    1.8          150372      75258   00:00:00       15 poll_schedule_timeout.con neutron-server: services worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:27.582326 np0000056593 memory_tracker.sh[77278]:      74179    1.7          142088      73068   00:00:00       15 poll_schedule_timeout.con neutron-ovn-agent: ServiceWrapper worker(0)
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      46704    1.6          134480          1   00:00:05        1 wait_woken                /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      76584    1.6          130276      76582   00:00:01        2 rt_mutex_schedule         placementuWSGI worker 2
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      76583    1.6          130244      76582   00:00:01        2 ep_poll                   placementuWSGI worker 1
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      20635    1.3          110240          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      74654    0.7           63320          1   00:00:00        2 unix_stream_read_generic  /opt/stack/data/venv/bin/python3.14 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.namespace_cmd --privsep_sock_path /tmp/tmp_s11o8hy/privsep.sock
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:      19609    0.5           42300          1   00:00:01        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:33:27.582715 np0000056593 memory_tracker.sh[77278]:       2201    0.3           31096       2200   00:00:00        2 do_wait                   /usr/bin/python3
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      49945    0.3           28440          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      43221    0.3           27432          1   00:00:00       21 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      48261    0.3           25704      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      48260    0.3           25568      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:       1204    0.2           22052          1   00:01:18        2 inet_csk_accept           /usr/bin/python3
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      74183    0.2           18876          1   00:00:00        1 ep_poll                   neutron-apiuWSGI master
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      70888    0.2           18840          1   00:00:00        1 ep_poll                   nova-apiuWSGI master
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      76582    0.2           18796          1   00:00:00        1 ep_poll                   placementuWSGI master
+Jan 01 16:33:27.582869 np0000056593 memory_tracker.sh[77278]:      51663    0.2           18584          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      64407    0.2           18308      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      64406    0.2           17564      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:          1    0.2           17536          0   00:00:17        1 ep_poll                   /sbin/init nofb
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:       4427    0.1           15636       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:       4432    0.1           15620       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      71653    0.1           14808          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:        394    0.1           14584          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:      64399    0.1           13948          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:33:27.583045 np0000056593 memory_tracker.sh[77278]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:33:27.583211 np0000056593 memory_tracker.sh[77278]:      72484    0.1           13036          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:33:27.583211 np0000056593 memory_tracker.sh[77278]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:33:27.583211 np0000056593 memory_tracker.sh[77278]:      77271    0.1           12384      77254   00:00:00        1 unix_stream_read_generic  python3 /opt/stack/devstack/files/openstack-cli-server/openstack --os-cloud devstack --os-region RegionOne network create private -f value -c id
+Jan 01 16:33:27.583425 np0000056593 memory_tracker.sh[77278]:      72106    0.1           12120          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:33:27.583425 np0000056593 memory_tracker.sh[77278]:      72105    0.1           11996          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:33:27.583425 np0000056593 memory_tracker.sh[77278]:        545    0.1           10032          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:33:27.583425 np0000056593 memory_tracker.sh[77278]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:33:27.583425 np0000056593 memory_tracker.sh[77278]:      12249    0.1            8940          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      71430    0.1            8888          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      72189    0.1            8832          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:       2204    0.1            8820       2202   00:00:03        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      70524    0.1            8220      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      71342    0.0            8088       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:       2157    0.0            7936       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:33:27.583558 np0000056593 memory_tracker.sh[77278]:      50415    0.0            7840      45817   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      11872    0.0            7596      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      11870    0.0            7360      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      77254    0.0            6872       2204   00:00:00        1 anon_pipe_read            bash ./stack.sh
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      45817    0.0            6492       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      17987    0.0            6116          1   00:00:00        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:       2198    0.0            6076       2197   00:00:00        1 poll_schedule_timeout.con sudo -H -S -n -u stack /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:        526    0.0            6048          1   00:00:01        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      77277    0.0            4380      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:33:27.583751 np0000056593 memory_tracker.sh[77278]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:      71750    0.0            3644          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:      74203    0.0            3364          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/uuidd --socket-activation --cont-clock
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:33:27.583969 np0000056593 memory_tracker.sh[77278]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      77278    0.0            2500      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      38757    0.0            2048          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:       2200    0.0            2004       2198   00:00:00        1 do_wait                   /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:       2197    0.0            2000       2157   00:00:00        1 do_wait                   /bin/sh -c sudo -H -S -n  -u stack /bin/sh -c 'echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3' && sleep 0
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:       2202    0.0            1992       2201   00:00:00        1 do_wait                   /bin/sh -c ./stack.sh 2>&1 rc=$? echo "*** FINISHED ***" exit $rc
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:33:27.584140 np0000056593 memory_tracker.sh[77278]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:33:27.584333 np0000056593 memory_tracker.sh[77278]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:33:27.584333 np0000056593 memory_tracker.sh[77278]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:33:27.584363 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:27.637957 np0000056593 memory_tracker.sh[77280]: [iscsid (pid:38758)]=15116KB; [multipathd (pid:379)]=279552KB; [ovs-vswitchd (pid:71653)]=903912KB
+Jan 01 16:33:27.644349 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:33:47.651857 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:33:47.654356 np0000056593 memory_tracker.sh[85281]: Fri Jan  1 16:33:47 UTC 2027
+Jan 01 16:33:47.654763 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:47.654763 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 2573720
+Jan 01 16:33:47.654763 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: MemTotal:        8124008 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: MemFree:          180664 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: MemAvailable:    2573492 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Buffers:          140676 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Cached:          2317824 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SwapCached:            4 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Active:          1971384 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Inactive:        5186160 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Active(anon):    1583688 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Inactive(anon):  3282048 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Active(file):     387696 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Inactive(file):  1904112 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Unevictable:       30516 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Mlocked:           29316 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SwapTotal:       8388604 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SwapFree:        8388512 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Zswap:               104 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Zswapped:             88 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Dirty:             58536 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Writeback:             0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: AnonPages:       4730224 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Mapped:           238640 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Shmem:            149112 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: KReclaimable:     410504 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Slab:             564652 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SReclaimable:     410504 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SUnreclaim:       154148 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: KernelStack:       13024 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: PageTables:        29488 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: SecPageTables:         0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: NFS_Unstable:          0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Bounce:                0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: WritebackTmp:          0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: CommitLimit:    12450608 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Committed_AS:    9758204 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: VmallocTotal:   13743895347199 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: VmallocUsed:       36204 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: VmallocChunk:          0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Percpu:             5120 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: HardwareCorrupted:     0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: AnonHugePages:         0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: ShmemHugePages:        0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: ShmemPmdMapped:        0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: FileHugePages:     55296 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: FilePmdMapped:         0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: CmaTotal:              0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: CmaFree:           20060 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Unaccepted:            0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Balloon:               0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: GPUActive:             0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: GPUReclaim:            0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: HugePages_Total:       0
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: HugePages_Free:        0
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: HugePages_Rsvd:        0
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: HugePages_Surp:        0
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Hugepagesize:       2048 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: Hugetlb:               0 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: DirectMap4k:      216940 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: DirectMap2M:     8171520 kB
+Jan 01 16:33:47.656743 np0000056593 memory_tracker.sh[85287]: DirectMap1G:     2097152 kB
+Jan 01 16:33:47.658095 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      47521    7.9          646704          1   00:00:16       93 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      74187    3.1          253732      74183   00:00:07       11 rt_mutex_schedule         neutron-apiuWSGI worker 1
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      74188    2.7          223012      74183   00:00:04       11 ep_poll                   neutron-apiuWSGI worker 2
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      82648    2.5          205172          1   00:00:01        6 poll_schedule_timeout.con /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/nova-compute --config-file /etc/nova/nova-cpu.conf
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      51252    2.3          194072      51251   00:00:13        2 ep_poll                   keystoneuWSGI worker 1
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      51253    2.3          192888      51251   00:00:13        2 rt_mutex_schedule         keystoneuWSGI worker 2
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      70890    2.3          189512      70888   00:00:02        7 ep_poll                   nova-apiuWSGI worker 2
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      70889    2.3          189404      70888   00:00:02        7 rt_mutex_schedule         nova-apiuWSGI worker 1
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      76647    2.1          177212      75803   00:00:00       10 poll_schedule_timeout.con neutron-server: maintenance worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      83575    2.0          168908      83571   00:00:01        3 ep_poll                   cinder-apiuWSGI worker 1
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      83576    2.0          168816      83571   00:00:01        3 rt_mutex_schedule         cinder-apiuWSGI worker 2
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      79433    2.0          166232      79431   00:00:01        7 ep_poll                   nova-api-metauWSGI worker 2
+Jan 01 16:33:47.672637 np0000056593 memory_tracker.sh[85289]:      79432    2.0          166160      79431   00:00:01        7 rt_mutex_schedule         nova-api-metauWSGI worker 1
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      80107    1.9          160268          1   00:00:01        8 poll_schedule_timeout.con /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/nova-novncproxy --config-file /etc/nova/nova_cell1.conf --web /usr/share/novnc
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      84303    1.9          159832          1   00:00:01        1 ep_poll                   /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/cinder-scheduler --config-file /etc/cinder/cinder.conf
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      75732    1.8          151280      74732   00:00:00       10 poll_schedule_timeout.con neutron-server: rpc worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      76206    1.8          150496      75258   00:00:00       15 poll_schedule_timeout.con neutron-server: services worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      82723    1.7          142632      80960   00:00:00        7 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(0)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      82725    1.7          142576      80960   00:00:00        7 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(1)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      74179    1.7          142492      73068   00:00:00       14 poll_schedule_timeout.con neutron-ovn-agent: ServiceWrapper worker(0)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      80715    1.7          140680      78775   00:00:00        7 poll_schedule_timeout.con nova-scheduler: ServiceWrapper worker(0)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      80721    1.7          140640      78775   00:00:00        7 poll_schedule_timeout.con nova-scheduler: ServiceWrapper worker(1)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      82687    1.7          139348      81532   00:00:00       10 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(0)
+Jan 01 16:33:47.673193 np0000056593 memory_tracker.sh[85289]:      82709    1.7          138468      81532   00:00:00       10 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(1)
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      46704    1.6          134564          1   00:00:06        1 skb_wait_for_more_packets /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      76584    1.6          131312      76582   00:00:01        2 rt_mutex_schedule         placementuWSGI worker 2
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      76583    1.6          131064      76582   00:00:01        2 ep_poll                   placementuWSGI worker 1
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      84982    1.4          113896          1   00:00:00        1 -                         /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/cinder-volume --config-file /etc/cinder/cinder.conf
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      20635    1.3          111736          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      19609    0.8           65956          1   00:00:01        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      77453    0.7           63860          1   00:00:00        2 unix_stream_read_generic  /opt/stack/data/venv/bin/python3.14 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.default --privsep_sock_path /tmp/tmpee14y72b/privsep.sock
+Jan 01 16:33:47.673427 np0000056593 memory_tracker.sh[85289]:      74654    0.7           63320          1   00:00:00        2 unix_stream_read_generic  /opt/stack/data/venv/bin/python3.14 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.namespace_cmd --privsep_sock_path /tmp/tmp_s11o8hy/privsep.sock
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      43221    0.4           37708          1   00:00:00       22 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:       2201    0.3           31292       2200   00:00:00        2 do_wait                   /usr/bin/python3
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      49945    0.3           27396          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      48261    0.3           25704      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      48260    0.3           25568      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:       1204    0.2           22056          1   00:01:18        2 inet_csk_accept           /usr/bin/python3
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      64407    0.2           19160      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      74183    0.2           18876          1   00:00:00        1 ep_poll                   neutron-apiuWSGI master
+Jan 01 16:33:47.673661 np0000056593 memory_tracker.sh[85289]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      70888    0.2           18840          1   00:00:00        1 ep_poll                   nova-apiuWSGI master
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      83571    0.2           18828          1   00:00:00        1 ep_poll                   cinder-apiuWSGI master
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      79431    0.2           18824          1   00:00:00        1 ep_poll                   nova-api-metauWSGI master
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      76582    0.2           18796          1   00:00:00        1 ep_poll                   placementuWSGI master
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      51663    0.2           18600          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      64406    0.2           18008      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:          1    0.2           17600          0   00:00:21        1 ep_poll                   /sbin/init nofb
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      71653    0.1           16048          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:      72484    0.1           15908          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:       4427    0.1           15636       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:33:47.673914 np0000056593 memory_tracker.sh[85289]:       4432    0.1           15620       2204   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:        394    0.1           14584          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:      64399    0.1           13948          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:      72106    0.1           13120          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:33:47.674066 np0000056593 memory_tracker.sh[85289]:      72105    0.1           12064          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:        545    0.1           10172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      72189    0.1            9852          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      12249    0.1            8940          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      71430    0.1            8888          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:       2204    0.1            8820       2202   00:00:04        1 do_wait                   bash ./stack.sh
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      77346    0.1            8200      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:33:47.674201 np0000056593 memory_tracker.sh[85289]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      71342    0.0            8088       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:       2157    0.0            7936       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      50415    0.0            7840      45817   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      79434    0.0            7700      79431   00:00:00        1 ep_poll                   nova-api-metauWSGI http 1
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      83700    0.0            7696      82817   00:00:00        1 wait_for_partner          cat /opt/stack/async/create_flavors.fifo
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      11872    0.0            7596      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      11870    0.0            7360      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      82817    0.0            6676       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      45817    0.0            6492       2204   00:00:00        1 do_wait                   bash ./stack.sh
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      17987    0.0            6360          1   00:00:00        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:       2198    0.0            6076       2197   00:00:00        1 poll_schedule_timeout.con sudo -H -S -n -u stack /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:33:47.674337 np0000056593 memory_tracker.sh[85289]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:        526    0.0            6048          1   00:00:02        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      85288    0.0            4404      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      71750    0.0            3644          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:33:47.674533 np0000056593 memory_tracker.sh[85289]:      74203    0.0            3364          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/uuidd --socket-activation --cont-clock
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      85289    0.0            2476      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      38757    0.0            2048          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:       2200    0.0            2004       2198   00:00:00        1 do_wait                   /bin/sh -c echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:       2197    0.0            2000       2157   00:00:00        1 do_wait                   /bin/sh -c sudo -H -S -n  -u stack /bin/sh -c 'echo BECOME-SUCCESS-bjjbxkhdrmmsnhoxuofafzxfxtbimibq ; /usr/bin/python3' && sleep 0
+Jan 01 16:33:47.674695 np0000056593 memory_tracker.sh[85289]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:       2202    0.0            1992       2201   00:00:00        1 do_wait                   /bin/sh -c ./stack.sh 2>&1 rc=$? echo "*** FINISHED ***" exit $rc
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:33:47.674843 np0000056593 memory_tracker.sh[85289]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:33:47.674940 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:33:47.735172 np0000056593 memory_tracker.sh[85303]: [iscsid (pid:38758)]=15116KB; [multipathd (pid:379)]=279552KB; [ovs-vswitchd (pid:71653)]=904704KB
+Jan 01 16:33:47.742393 np0000056593 memory_tracker.sh[48658]: ]]]
+Jan 01 16:34:07.748375 np0000056593 memory_tracker.sh[48658]: [[[
+Jan 01 16:34:07.751166 np0000056593 memory_tracker.sh[87384]: Fri Jan  1 16:34:07 UTC 2027
+Jan 01 16:34:07.751451 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:34:07.751451 np0000056593 memory_tracker.sh[48658]: memory_tracker low_point: 2265780
+Jan 01 16:34:07.751598 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: MemTotal:        8124008 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: MemFree:          201944 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: MemAvailable:    2264640 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Buffers:          158636 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Cached:          1978680 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SwapCached:            4 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Active:          2150348 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Inactive:        4959800 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Active(anon):    1744020 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Inactive(anon):  3395992 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Active(file):     406328 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Inactive(file):  1563808 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Unevictable:       30636 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Mlocked:           29436 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SwapTotal:       8388604 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SwapFree:        8388512 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Zswap:               104 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Zswapped:             88 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Dirty:             44956 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Writeback:             0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: AnonPages:       5003636 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Mapped:           248628 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Shmem:            149612 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: KReclaimable:     402044 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Slab:             557552 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SReclaimable:     402044 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SUnreclaim:       155508 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: KernelStack:       13852 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: PageTables:        29052 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: SecPageTables:         0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: NFS_Unstable:          0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Bounce:                0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: WritebackTmp:          0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: CommitLimit:    12450608 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Committed_AS:   10248412 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: VmallocTotal:   13743895347199 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: VmallocUsed:       36956 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: VmallocChunk:          0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Percpu:             5120 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: HardwareCorrupted:     0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: AnonHugePages:         0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: ShmemHugePages:        0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: ShmemPmdMapped:        0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: FileHugePages:     55296 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: FilePmdMapped:         0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: CmaTotal:              0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: CmaFree:           58024 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Unaccepted:            0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Balloon:               0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: GPUActive:             0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: GPUReclaim:            0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: HugePages_Total:       0
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: HugePages_Free:        0
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: HugePages_Rsvd:        0
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: HugePages_Surp:        0
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Hugepagesize:       2048 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: Hugetlb:               0 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: DirectMap4k:      216940 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: DirectMap2M:     8171520 kB
+Jan 01 16:34:07.753528 np0000056593 memory_tracker.sh[87385]: DirectMap1G:     2097152 kB
+Jan 01 16:34:07.755484 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:        PID   %MEM             RSS       PPID       TIME     NLWP WCHAN                     COMMAND
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      47521    8.0          656388          1   00:00:16      120 poll_schedule_timeout.con /usr/sbin/mysqld
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      74187    3.1          254628      74183   00:00:07       11 rt_mutex_schedule         neutron-apiuWSGI worker 1
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      74188    2.7          223844      74183   00:00:04       11 ep_poll                   neutron-apiuWSGI worker 2
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      82648    2.5          209704          1   00:00:01       11 futex_do_wait             /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/nova-compute --config-file /etc/nova/nova-cpu.conf
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      51252    2.3          194072      51251   00:00:13        2 ep_poll                   keystoneuWSGI worker 1
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      51253    2.3          192888      51251   00:00:13        2 rt_mutex_schedule         keystoneuWSGI worker 2
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      70890    2.3          190532      70888   00:00:02        9 rt_mutex_schedule         nova-apiuWSGI worker 2
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      70889    2.3          189404      70888   00:00:02        7 ep_poll                   nova-apiuWSGI worker 1
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      85808    2.2          179508      85807   00:00:01        5 ep_poll                   glance-apiuWSGI worker 1
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      85809    2.2          179376      85807   00:00:01        5 rt_mutex_schedule         glance-apiuWSGI worker 2
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      76647    2.1          177224      75803   00:00:00       10 poll_schedule_timeout.con neutron-server: maintenance worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      83575    2.0          169724      83571   00:00:01        3 ep_poll                   cinder-apiuWSGI worker 1
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      83576    2.0          169632      83571   00:00:01        3 rt_mutex_schedule         cinder-apiuWSGI worker 2
+Jan 01 16:34:07.765816 np0000056593 memory_tracker.sh[87387]:      79433    2.0          169512      79431   00:00:01        7 ep_poll                   nova-api-metauWSGI worker 2
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      79432    2.0          169448      79431   00:00:01        7 rt_mutex_schedule         nova-api-metauWSGI worker 1
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      76206    1.9          161812      75258   00:00:00       16 poll_schedule_timeout.con neutron-server: services worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      84303    1.9          160708          1   00:00:01        1 ep_poll                   /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/cinder-scheduler --config-file /etc/cinder/cinder.conf
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      80107    1.9          160268          1   00:00:01        8 poll_schedule_timeout.con /opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/nova-novncproxy --config-file /etc/nova/nova_cell1.conf --web /usr/share/novnc
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      75732    1.8          151772      74732   00:00:00       10 poll_schedule_timeout.con neutron-server: rpc worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      82723    1.7          143472      80960   00:00:00        7 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(0)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      82725    1.7          143420      80960   00:00:00        7 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(1)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      74179    1.7          142512      73068   00:00:00       14 poll_schedule_timeout.con neutron-ovn-agent: ServiceWrapper worker(0)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      82687    1.7          142072      81532   00:00:00       16 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(0)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      80715    1.7          141520      78775   00:00:00        7 poll_schedule_timeout.con nova-scheduler: ServiceWrapper worker(0)
+Jan 01 16:34:07.766814 np0000056593 memory_tracker.sh[87387]:      82709    1.7          141504      81532   00:00:00       17 poll_schedule_timeout.con nova-conductor: ServiceWrapper worker(1)
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      80721    1.7          141492      78775   00:00:00        7 poll_schedule_timeout.con nova-scheduler: ServiceWrapper worker(1)
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      46704    1.6          134704          1   00:00:07        1 skb_wait_for_more_packets /opt/stack/data/venv/bin/python3 /opt/stack/devstack/files/openstack-cli-server/openstack-cli-server
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      76584    1.6          132472      76582   00:00:01        2 rt_mutex_schedule         placementuWSGI worker 2
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      76583    1.6          132404      76582   00:00:01        2 ep_poll                   placementuWSGI worker 1
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      20635    1.3          112864          1   00:00:01       32 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      19609    1.0           83804          1   00:00:02        1 ep_poll                   /usr/lib/systemd/systemd-journald
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      77453    0.7           63860          1   00:00:00        2 unix_stream_read_generic  /opt/stack/data/venv/bin/python3.14 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.default --privsep_sock_path /tmp/tmpee14y72b/privsep.sock
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      74654    0.7           63320          1   00:00:00        2 unix_stream_read_generic  /opt/stack/data/venv/bin/python3.14 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.namespace_cmd --privsep_sock_path /tmp/tmp_s11o8hy/privsep.sock
+Jan 01 16:34:07.767274 np0000056593 memory_tracker.sh[87387]:      10696    0.6           53336      10694   00:00:00        8 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      43221    0.4           40176          1   00:00:01       21 poll_schedule_timeout.con /usr/sbin/libvirtd --timeout 120
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      49945    0.3           27816          1   00:00:00       11 futex_do_wait             /opt/stack/bin/etcd --name np0000056593 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056593=http://10.241.128.132:2380 --initial-advertise-peer-urls http://10.241.128.132:2380 --advertise-client-urls http://10.241.128.132:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.132:2379 --log-level=debug
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      48261    0.3           25704      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      48260    0.3           25568      48111   00:00:00        1 hrtimer_nanosleep         /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:       1949    0.2           22732          1   00:00:00        4 poll_schedule_timeout.con /usr/libexec/packagekitd
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:       1204    0.2           22068          1   00:01:19        3 inet_csk_accept           /usr/bin/python3
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      10694    0.2           20476          1   00:00:00        1 ep_poll                   /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      64407    0.2           19404      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      85807    0.2           18916          1   00:00:00        1 ep_poll                   glance-apiuWSGI master
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      74183    0.2           18876          1   00:00:00        1 ep_poll                   neutron-apiuWSGI master
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      51251    0.2           18848          1   00:00:00        1 ep_poll                   keystoneuWSGI master
+Jan 01 16:34:07.767733 np0000056593 memory_tracker.sh[87387]:      70888    0.2           18840          1   00:00:00        1 ep_poll                   nova-apiuWSGI master
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      83571    0.2           18828          1   00:00:00        1 ep_poll                   cinder-apiuWSGI master
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      79431    0.2           18824          1   00:00:00        1 ep_poll                   nova-api-metauWSGI master
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      76582    0.2           18796          1   00:00:00        1 ep_poll                   placementuWSGI master
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      51663    0.2           18604          1   00:00:00       10 ep_poll                   /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      64406    0.2           18204      64399   00:00:00       34 anon_pipe_read            /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:          1    0.2           17612          0   00:00:21        1 ep_poll                   /sbin/init nofb
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      43251    0.2           16372          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/virtlogd
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      71653    0.1           16160          1   00:00:00       13 poll_schedule_timeout.con ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      72484    0.1           15804          1   00:00:00        5 poll_schedule_timeout.con ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:       4427    0.1           15636          1   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:       4432    0.1           15620          1   00:00:00        1 anon_pipe_read            /usr/bin/python3.14 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/devstacklog.txt.2027-01-01-162610.summary.2027-01-01-162610
+Jan 01 16:34:07.768167 np0000056593 memory_tracker.sh[87387]:      38758    0.1           15124          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/iscsid
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:        394    0.1           14584          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-resolved
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:      64399    0.1           13948          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/apache2 -k start -DFOREGROUND
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:       1056    0.1           13320          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd --user
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:        408    0.1           13172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-udevd
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:      72106    0.1           13120          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --pidfile=/var/run/ovn/ovnsb_db.pid --remote=punix:/var/run/ovn/ovnsb_db.sock --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Southbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnsb_db.db
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:        764    0.1           12512          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-networkd
+Jan 01 16:34:07.768438 np0000056593 memory_tracker.sh[87387]:      72105    0.1           12064          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --pidfile=/var/run/ovn/ovnnb_db.pid --remote=punix:/var/run/ovn/ovnnb_db.sock --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers --ssl-ciphersuites=db:OVN_Northbound,SSL,ssl_ciphersuites /var/lib/ovn/ovnnb_db.db
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:        545    0.1           10172          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-logind
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      72189    0.1            9852          1   00:00:00        3 poll_schedule_timeout.con ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:        379    0.1            9744          1   00:00:00        8 futex_do_wait             /usr/sbin/multipathd -d -s
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      12249    0.1            8940          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -m pmlogger_check %Y%m%d.%H.%M
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      71430    0.1            8888          1   00:00:00        1 poll_schedule_timeout.con ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:       1954    0.1            8624          1   00:00:00        4 poll_schedule_timeout.con /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:        400    0.1            8464          1   00:00:00        2 ep_poll                   /usr/lib/systemd/systemd-timesyncd
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      36651    0.1            8440          1   00:00:00        1 ep_poll                   /usr/lib/systemd/systemd-machined
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:       2157    0.1            8188       2146   00:00:00        1 poll_schedule_timeout.con sshd-session: zuul@notty
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      11866    0.1            8184          1   00:00:00        1 poll_schedule_timeout.con /usr/lib/pcp/bin/pmcd -A
+Jan 01 16:34:07.768650 np0000056593 memory_tracker.sh[87387]:      71342    0.0            8088       4974   00:00:00        1 hrtimer_nanosleep         sleep 60
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      85714    0.0            8028      49226   00:00:00        1 hrtimer_nanosleep         sleep 20
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:       1031    0.0            7872          1   00:00:00        1 poll_schedule_timeout.con sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      50415    0.0            7840          1   00:00:00        1 wait_for_partner          cat /opt/stack/async/install_tempest.fifo
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      79434    0.0            7700      79431   00:00:00        1 ep_poll                   nova-api-metauWSGI http 1
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      11872    0.0            7596      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/linux/pmdalinux
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      11870    0.0            7360      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      17987    0.0            6820          1   00:00:01        4 poll_schedule_timeout.con /usr/sbin/rsyslogd -n -iNONE
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      11869    0.0            6376      11866   00:00:00        1 poll_schedule_timeout.con /var/lib/pcp/pmdas/root/pmdaroot
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      11873    0.0            6304      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      11871    0.0            6056      11869   00:00:00        1 anon_pipe_read            /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:        526    0.0            6048          1   00:00:02        1 ep_poll                   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      12292    0.0            5324          1   00:00:00        1 do_sys_pause              /usr/lib/pcp/bin/pmpause
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:        455    0.0            5176          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/haveged --Foreground --verbose=1
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:      87386    0.0            4448      48658   00:00:00        1 -                         ps --sort=-pmem -eo pid:10,pmem:6,rss:15,ppid:10,cputime:10,nlwp:8,wchan:25,args:100
+Jan 01 16:34:07.768897 np0000056593 memory_tracker.sh[87387]:       1058    0.0            3856       1056   00:00:00        1 do_sigtimedwait.isra.0    (sd-pam)
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      48658    0.0            3828          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/memory_tracker.sh
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      48111    0.0            3764          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      49226    0.0            3760          1   00:00:00        1 do_wait                   /bin/bash /opt/stack/devstack/tools/file_tracker.sh
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      71750    0.0            3644          1   00:00:00        1 poll_schedule_timeout.con ovn-controller-vtep -vconsole:emer -vsyslog:err -vfile:info --vtep-db=/var/run/openvswitch/db.sock --ovnsb-db=/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-controller-vtep.log --pidfile=/var/run/ovn/ovn-controller-vtep.pid --detach
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:        689    0.0            3428          1   00:00:00        1 poll_schedule_timeout.con dhclient -1 -4 -v -i -pf /run/dhclient.enp3s0.pid -lf /var/lib/dhcp/dhclient.enp3s0.leases -I -df /var/lib/dhcp/dhclient6.enp3s0.leases enp3s0
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:        894    0.0            3400          1   00:00:00        1 poll_schedule_timeout.con dhclient
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      74203    0.0            3364          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/uuidd --socket-activation --cont-clock
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:        912    0.0            3236          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/cron -f -P
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:       4974    0.0            3176          1   00:00:00        1 do_wait                   /bin/bash /usr/sbin/ksmtuned
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:        932    0.0            3040          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:      20497    0.0            2996          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/epmd -systemd
+Jan 01 16:34:07.769221 np0000056593 memory_tracker.sh[87387]:        920    0.0            2888          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/atd -f
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:        930    0.0            2884          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      87387    0.0            2460      48658   00:00:00        1 anon_pipe_read            grep -v ]$
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      43467    0.0            2224          1   00:00:00        1 poll_schedule_timeout.con /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20681    0.0            2208      20645   00:00:00        1 poll_schedule_timeout.con /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      38757    0.0            2048          1   00:00:00        1 hrtimer_nanosleep         /usr/sbin/iscsid
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20676    0.0            2000      20645   00:00:00        1 anon_pipe_read            sh -s disksup
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20685    0.0            2000      20645   00:00:00        1 anon_pipe_read            /bin/sh -s rabbit_disk_monitor
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20645    0.0            1956      20635   00:00:00        1 poll_schedule_timeout.con erl_child_setup 65536
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      14174    0.0            1716          1   00:00:00        1 poll_schedule_timeout.con /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20679    0.0            1688      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20678    0.0            1680      20645   00:00:00        1 anon_pipe_read            /usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      20682    0.0            1572      20681   00:00:00        1 anon_pipe_read            /usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost 4
+Jan 01 16:34:07.769811 np0000056593 memory_tracker.sh[87387]:      43468    0.0            1220      43467   00:00:00        1 anon_pipe_read            /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+Jan 01 16:34:07.770386 np0000056593 memory_tracker.sh[48658]: ---
+Jan 01 16:34:07.821651 np0000056593 memory_tracker.sh[87389]: [iscsid (pid:38758)]=15116KB; [multipathd (pid:379)]=279552KB; [ovs-vswitchd (pid:71653)]=904748KB
+Jan 01 16:34:07.827368 np0000056593 memory_tracker.sh[48658]: ]]]
