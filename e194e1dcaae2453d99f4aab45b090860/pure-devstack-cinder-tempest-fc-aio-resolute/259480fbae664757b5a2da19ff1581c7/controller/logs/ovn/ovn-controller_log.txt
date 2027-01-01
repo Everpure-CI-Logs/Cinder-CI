@@ -1,0 +1,1131 @@
+2027-01-01T15:32:13.704Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2027-01-01T15:32:13.706Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-01T15:32:13.706Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-01T15:32:13.715Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-01T15:32:13.715Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2027-01-01T15:32:13.715Z|00006|main|INFO|OVNSB IDL reconnected, force recompute.
+2027-01-01T15:32:13.717Z|00007|main|INFO|Setting flow table prefixes: ip_src, ip_dst, ipv6_src, ipv6_dst.
+2027-01-01T15:32:13.717Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:32:13.717Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:32:13.717Z|00010|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2027-01-01T15:32:13.717Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2027-01-01T15:32:13.717Z|00012|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:32:13.717Z|00013|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:32:13.717Z|00014|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2027-01-01T15:32:13.717Z|00015|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2027-01-01T15:32:14.717Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:32:14.717Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:32:14.717Z|00002|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:32:14.717Z|00002|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:35:59.740Z|00003|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2027-01-01T15:35:59.747Z|00003|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2027-01-01T15:35:59.787Z|00016|memory|INFO|10100 kB peak resident set size after 226.1 seconds
+2027-01-01T15:35:59.787Z|00017|memory|INFO|idl-cells-Open_vSwitch:107
+2027-01-01T15:35:59.787Z|00018|jsonrpc|WARN|unix:/var/run/openvswitch/db.sock: send error: Broken pipe
+2027-01-01T15:35:59.787Z|00019|reconnect|WARN|unix:/var/run/openvswitch/db.sock: connection dropped (Broken pipe)
+2027-01-01T15:36:00.748Z|00004|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:00.749Z|00004|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:00.749Z|00005|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:00.749Z|00005|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:00.788Z|00020|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-01T15:36:00.788Z|00021|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-01T15:36:00.792Z|00022|reconnect|INFO|ssl:10.241.128.141:6642: connecting...
+2027-01-01T15:36:00.792Z|00023|reconnect|INFO|ssl:10.241.128.141:6642: connection attempt failed (Connection refused)
+2027-01-01T15:36:01.793Z|00024|reconnect|INFO|ssl:10.241.128.141:6642: connecting...
+2027-01-01T15:36:01.793Z|00025|reconnect|INFO|ssl:10.241.128.141:6642: connection attempt failed (Connection refused)
+2027-01-01T15:36:01.793Z|00026|reconnect|INFO|ssl:10.241.128.141:6642: waiting 2 seconds before reconnect
+2027-01-01T15:36:02.757Z|00027|main|INFO|Exiting ovn-controller, resource cleanup: True
+2027-01-01T15:36:02.914Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2027-01-01T15:36:02.915Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-01T15:36:02.915Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-01T15:36:02.917Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-01T15:36:02.917Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2027-01-01T15:36:02.920Z|00006|reconnect|INFO|ssl:10.241.128.141:6642: connecting...
+2027-01-01T15:36:02.920Z|00007|main|INFO|OVNSB IDL reconnected, force recompute.
+2027-01-01T15:36:02.920Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:36:02.920Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:02.920Z|00010|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:36:02.920Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:02.920Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:02.922Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:02.924Z|00012|reconnect|INFO|ssl:10.241.128.141:6642: connected
+2027-01-01T15:36:02.926Z|00013|ovn_util|INFO|features: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:36:02.926Z|00014|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:02.926Z|00015|features|INFO|OVS Feature: ct_zero_snat, state: supported
+2027-01-01T15:36:02.926Z|00016|features|INFO|OVS Feature: ct_flush, state: supported
+2027-01-01T15:36:02.926Z|00017|features|INFO|OVS Feature: dp_hash_l4_sym_support, state: supported
+2027-01-01T15:36:02.926Z|00018|main|INFO|OVS feature set changed, force recompute.
+2027-01-01T15:36:02.926Z|00019|ovn_util|INFO|ofctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T15:36:02.926Z|00020|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-01T15:36:02.926Z|00021|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:02.926Z|00022|main|INFO|OVS OpenFlow connection reconnected,force recompute.
+2027-01-01T15:36:02.927Z|00023|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-01T15:36:02.927Z|00024|features|INFO|OVS Feature: meter_support, state: supported
+2027-01-01T15:36:02.927Z|00025|features|INFO|OVS Feature: group_support, state: supported
+2027-01-01T15:36:02.927Z|00026|features|INFO|OVS Feature: sample_action_with_registers, state: supported
+2027-01-01T15:36:02.927Z|00027|main|INFO|OVS feature set changed, force recompute.
+2027-01-01T15:36:02.940Z|00028|features|INFO|OVS Feature: ct_label_flush, state: supported
+2027-01-01T15:36:02.940Z|00029|main|INFO|OVS feature set changed, force recompute.
+2027-01-01T15:36:14.347Z|00030|memory|INFO|12624 kB peak resident set size after 11.4 seconds
+2027-01-01T15:36:14.347Z|00031|memory|INFO|idl-cells-OVN_Southbound:236 idl-cells-Open_vSwitch:191 ofctrl_desired_flow_usage-KB:6 ofctrl_installed_flow_usage-KB:4 ofctrl_sb_flow_ref_usage-KB:2
+2027-01-01T15:36:16.780Z|00032|binding|INFO|Claiming lport cr-lrp-2048cdf2-c25f-4e5b-9656-d157833cf461 for this chassis.
+2027-01-01T15:36:16.780Z|00033|binding|INFO|cr-lrp-2048cdf2-c25f-4e5b-9656-d157833cf461: Claiming fa:16:3e:0d:37:98 172.24.5.90/24
+2027-01-01T15:36:16.782Z|00034|binding|INFO|Setting lport cr-lrp-2048cdf2-c25f-4e5b-9656-d157833cf461 up in Southbound
+2027-01-01T15:36:49.073Z|00035|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-01T15:37:25.038Z|00036|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-01T15:37:44.607Z|00037|binding|INFO|Claiming lport cr-lrp-b2c12ff7-b709-43d2-92cf-eb6e1da875d7 for this chassis.
+2027-01-01T15:37:44.607Z|00038|binding|INFO|cr-lrp-b2c12ff7-b709-43d2-92cf-eb6e1da875d7: Claiming fa:16:3e:c1:64:9f 172.24.5.242/24 2001:db8::32d/64
+2027-01-01T15:37:44.611Z|00039|binding|INFO|Setting lport cr-lrp-b2c12ff7-b709-43d2-92cf-eb6e1da875d7 up in Southbound
+2027-01-01T15:37:44.667Z|00040|binding|INFO|Claiming lport cr-lrp-c71b7c3e-6ce3-465c-95f0-c76fcd461d16 for this chassis.
+2027-01-01T15:37:44.667Z|00041|binding|INFO|cr-lrp-c71b7c3e-6ce3-465c-95f0-c76fcd461d16: Claiming fa:16:3e:f0:e3:28 172.24.5.103/24 2001:db8::26f/64
+2027-01-01T15:37:44.671Z|00042|binding|INFO|Setting lport cr-lrp-c71b7c3e-6ce3-465c-95f0-c76fcd461d16 up in Southbound
+2027-01-01T15:37:45.217Z|00043|binding|INFO|Claiming lport cr-lrp-b85f44c3-1cb7-4b52-a85d-49e504a3b8e0 for this chassis.
+2027-01-01T15:37:45.217Z|00044|binding|INFO|cr-lrp-b85f44c3-1cb7-4b52-a85d-49e504a3b8e0: Claiming fa:16:3e:b3:a8:49 172.24.5.115/24 2001:db8::291/64
+2027-01-01T15:37:45.222Z|00045|binding|INFO|Setting lport cr-lrp-b85f44c3-1cb7-4b52-a85d-49e504a3b8e0 up in Southbound
+2027-01-01T15:37:46.151Z|00046|binding|INFO|Claiming lport cr-lrp-9aaf09f0-3aca-4464-acb4-365a4da680ca for this chassis.
+2027-01-01T15:37:46.151Z|00047|binding|INFO|cr-lrp-9aaf09f0-3aca-4464-acb4-365a4da680ca: Claiming fa:16:3e:ac:76:71 172.24.5.28/24 2001:db8::3de/64
+2027-01-01T15:37:46.156Z|00048|binding|INFO|Setting lport cr-lrp-9aaf09f0-3aca-4464-acb4-365a4da680ca up in Southbound
+2027-01-01T15:37:49.111Z|00049|memory|INFO|peak resident set size grew 53% in last 94.8 seconds, from 12624 kB to 19280 kB
+2027-01-01T15:37:49.111Z|00050|memory|INFO|idl-cells-OVN_Southbound:9150 idl-cells-Open_vSwitch:305 if_status_mgr_ifaces_state_usage-KB:1 if_status_mgr_ifaces_usage-KB:1 lflow-cache-entries-cache-expr:404 lflow-cache-entries-cache-matches:240 lflow-cache-size-KB:1947 local_datapath_usage-KB:2 ofctrl_desired_flow_usage-KB:534 ofctrl_installed_flow_usage-KB:401 ofctrl_sb_flow_ref_usage-KB:193
+2027-01-01T15:37:50.086Z|00051|binding|INFO|Claiming lport cr-lrp-b8c9d974-c4fe-4749-85d0-3cbc1dcb6a04 for this chassis.
+2027-01-01T15:37:50.086Z|00052|binding|INFO|cr-lrp-b8c9d974-c4fe-4749-85d0-3cbc1dcb6a04: Claiming fa:16:3e:a5:2b:93 172.24.5.54/24 2001:db8::3c6/64
+2027-01-01T15:37:50.093Z|00053|binding|INFO|Setting lport cr-lrp-b8c9d974-c4fe-4749-85d0-3cbc1dcb6a04 up in Southbound
+2027-01-01T15:37:50.203Z|00054|binding|INFO|Claiming lport cr-lrp-f376c020-a86e-4795-8183-75480426f179 for this chassis.
+2027-01-01T15:37:50.203Z|00055|binding|INFO|cr-lrp-f376c020-a86e-4795-8183-75480426f179: Claiming fa:16:3e:03:24:e3 172.24.5.141/24 2001:db8::23a/64
+2027-01-01T15:37:50.209Z|00056|binding|INFO|Setting lport cr-lrp-f376c020-a86e-4795-8183-75480426f179 up in Southbound
+2027-01-01T15:37:52.566Z|00057|binding|INFO|Claiming lport cr-lrp-2a7b17a1-0568-47e3-aff6-724ceb1328ed for this chassis.
+2027-01-01T15:37:52.566Z|00058|binding|INFO|cr-lrp-2a7b17a1-0568-47e3-aff6-724ceb1328ed: Claiming fa:16:3e:92:f1:dc 172.24.5.204/24 2001:db8::98/64
+2027-01-01T15:37:52.572Z|00059|binding|INFO|Setting lport cr-lrp-2a7b17a1-0568-47e3-aff6-724ceb1328ed up in Southbound
+2027-01-01T15:37:54.174Z|00060|binding|INFO|Claiming lport cr-lrp-82a31b23-723a-401d-8898-189bb16e6ee2 for this chassis.
+2027-01-01T15:37:54.174Z|00061|binding|INFO|cr-lrp-82a31b23-723a-401d-8898-189bb16e6ee2: Claiming fa:16:3e:62:4d:57 172.24.5.130/24 2001:db8::29e/64
+2027-01-01T15:37:54.181Z|00062|binding|INFO|Setting lport cr-lrp-82a31b23-723a-401d-8898-189bb16e6ee2 up in Southbound
+2027-01-01T15:37:55.685Z|00063|binding|INFO|Claiming lport cr-lrp-98844ea3-2a3e-4685-94e7-6e6c04bb14b7 for this chassis.
+2027-01-01T15:37:55.685Z|00064|binding|INFO|cr-lrp-98844ea3-2a3e-4685-94e7-6e6c04bb14b7: Claiming fa:16:3e:62:b2:c6 172.24.5.96/24 2001:db8::103/64
+2027-01-01T15:37:55.692Z|00065|binding|INFO|Setting lport cr-lrp-98844ea3-2a3e-4685-94e7-6e6c04bb14b7 up in Southbound
+2027-01-01T15:37:57.883Z|00066|binding|INFO|Claiming lport 676b24bc-150e-4bff-a96c-59510593b68c for this chassis.
+2027-01-01T15:37:57.883Z|00067|binding|INFO|676b24bc-150e-4bff-a96c-59510593b68c: Claiming fa:16:3e:e2:cc:cd 10.1.0.14
+2027-01-01T15:37:57.887Z|00068|binding|INFO|Setting lport 676b24bc-150e-4bff-a96c-59510593b68c ovn-installed in OVS
+2027-01-01T15:37:57.889Z|00069|binding|INFO|Setting lport 676b24bc-150e-4bff-a96c-59510593b68c up in Southbound
+2027-01-01T15:37:58.941Z|00070|binding|INFO|Releasing lport c605fdc5-b9ba-42a2-96c7-35d9a2396c5c from this chassis (sb_readonly=0)
+2027-01-01T15:37:59.554Z|00071|binding|INFO|Claiming lport 6f84f608-5234-42ca-918f-0e513e346012 for this chassis.
+2027-01-01T15:37:59.554Z|00072|binding|INFO|6f84f608-5234-42ca-918f-0e513e346012: Claiming fa:16:3e:ca:dc:8a 10.1.0.14
+2027-01-01T15:37:59.556Z|00073|binding|INFO|Setting lport 6f84f608-5234-42ca-918f-0e513e346012 ovn-installed in OVS
+2027-01-01T15:37:59.558Z|00074|binding|INFO|Setting lport 6f84f608-5234-42ca-918f-0e513e346012 up in Southbound
+2027-01-01T15:37:59.776Z|00075|binding|INFO|Releasing lport e55606af-4328-496e-8b3b-6dcf29f59118 from this chassis (sb_readonly=0)
+2027-01-01T15:38:00.612Z|00076|binding|INFO|Claiming lport 118e8cd0-042a-4d2c-a155-18dbe3cd2bce for this chassis.
+2027-01-01T15:38:00.612Z|00077|binding|INFO|118e8cd0-042a-4d2c-a155-18dbe3cd2bce: Claiming fa:16:3e:3c:71:80 10.1.0.7
+2027-01-01T15:38:00.619Z|00078|binding|INFO|Setting lport 118e8cd0-042a-4d2c-a155-18dbe3cd2bce ovn-installed in OVS
+2027-01-01T15:38:00.619Z|00079|binding|INFO|Setting lport 118e8cd0-042a-4d2c-a155-18dbe3cd2bce up in Southbound
+2027-01-01T15:38:00.930Z|00080|binding|INFO|Releasing lport cfdda03a-4362-4e2e-92c3-48eef1825a0f from this chassis (sb_readonly=0)
+2027-01-01T15:38:04.088Z|00081|binding|INFO|Releasing lport 6f84f608-5234-42ca-918f-0e513e346012 from this chassis (sb_readonly=0)
+2027-01-01T15:38:04.088Z|00082|binding|INFO|Setting lport 6f84f608-5234-42ca-918f-0e513e346012 down in Southbound
+2027-01-01T15:38:04.090Z|00083|binding|INFO|Removing iface tap6f84f608-52 ovn-installed in OVS
+2027-01-01T15:38:06.516Z|00084|binding|INFO|Releasing lport cfdda03a-4362-4e2e-92c3-48eef1825a0f from this chassis (sb_readonly=0)
+2027-01-01T15:38:06.516Z|00085|binding|INFO|Releasing lport c605fdc5-b9ba-42a2-96c7-35d9a2396c5c from this chassis (sb_readonly=0)
+2027-01-01T15:38:08.344Z|00086|binding|INFO|Releasing lport cfdda03a-4362-4e2e-92c3-48eef1825a0f from this chassis (sb_readonly=0)
+2027-01-01T15:38:08.344Z|00087|binding|INFO|Releasing lport c605fdc5-b9ba-42a2-96c7-35d9a2396c5c from this chassis (sb_readonly=0)
+2027-01-01T15:38:09.989Z|00088|binding|INFO|Releasing lport cfdda03a-4362-4e2e-92c3-48eef1825a0f from this chassis (sb_readonly=0)
+2027-01-01T15:38:09.990Z|00089|binding|INFO|Releasing lport c605fdc5-b9ba-42a2-96c7-35d9a2396c5c from this chassis (sb_readonly=0)
+2027-01-01T15:38:10.649Z|00002|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:e2:cc:cd 10.1.0.14
+2027-01-01T15:38:10.661Z|00003|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:e2:cc:cd 10.1.0.14
+2027-01-01T15:38:12.656Z|00090|binding|INFO|Claiming lport cr-lrp-37383228-456a-4849-b79f-40411c9c1de3 for this chassis.
+2027-01-01T15:38:12.656Z|00091|binding|INFO|cr-lrp-37383228-456a-4849-b79f-40411c9c1de3: Claiming fa:16:3e:f9:bf:74 172.24.5.129/24 2001:db8::2c0/64
+2027-01-01T15:38:12.665Z|00092|binding|INFO|Setting lport cr-lrp-37383228-456a-4849-b79f-40411c9c1de3 up in Southbound
+2027-01-01T15:38:14.130Z|00004|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:3c:71:80 10.1.0.7
+2027-01-01T15:38:14.139Z|00005|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:3c:71:80 10.1.0.7
+2027-01-01T15:38:15.439Z|00093|binding|INFO|Claiming lport cr-lrp-648b55f9-f5bb-4e0f-bfff-cfa114072a12 for this chassis.
+2027-01-01T15:38:15.439Z|00094|binding|INFO|cr-lrp-648b55f9-f5bb-4e0f-bfff-cfa114072a12: Claiming fa:16:3e:f7:0c:5f 172.24.5.202/24 2001:db8::32a/64
+2027-01-01T15:38:15.448Z|00095|binding|INFO|Setting lport cr-lrp-648b55f9-f5bb-4e0f-bfff-cfa114072a12 up in Southbound
+2027-01-01T15:38:25.863Z|00096|binding|INFO|Releasing lport 676b24bc-150e-4bff-a96c-59510593b68c from this chassis (sb_readonly=0)
+2027-01-01T15:38:25.863Z|00097|binding|INFO|Setting lport 676b24bc-150e-4bff-a96c-59510593b68c down in Southbound
+2027-01-01T15:38:25.863Z|00098|binding|INFO|Removing iface tap676b24bc-15 ovn-installed in OVS
+2027-01-01T15:38:32.830Z|00099|binding|INFO|Releasing lport 118e8cd0-042a-4d2c-a155-18dbe3cd2bce from this chassis (sb_readonly=0)
+2027-01-01T15:38:32.830Z|00100|binding|INFO|Setting lport 118e8cd0-042a-4d2c-a155-18dbe3cd2bce down in Southbound
+2027-01-01T15:38:32.831Z|00101|binding|INFO|Removing iface tap118e8cd0-04 ovn-installed in OVS
+2027-01-01T15:38:32.848Z|00102|binding|INFO|Releasing lport cfdda03a-4362-4e2e-92c3-48eef1825a0f from this chassis (sb_readonly=0)
+2027-01-01T15:38:36.439Z|00103|binding|INFO|Claiming lport cr-lrp-37ac1c0e-c525-43d3-ac12-634f75686719 for this chassis.
+2027-01-01T15:38:36.439Z|00104|binding|INFO|cr-lrp-37ac1c0e-c525-43d3-ac12-634f75686719: Claiming fa:16:3e:95:c6:68 172.24.5.13/24 2001:db8::106/64
+2027-01-01T15:38:36.445Z|00105|binding|INFO|Setting lport cr-lrp-37ac1c0e-c525-43d3-ac12-634f75686719 up in Southbound
+2027-01-01T15:38:40.253Z|00106|binding|INFO|Claiming lport cr-lrp-3c389eef-e85c-43e1-be22-8ccb9c2b7e77 for this chassis.
+2027-01-01T15:38:40.253Z|00107|binding|INFO|cr-lrp-3c389eef-e85c-43e1-be22-8ccb9c2b7e77: Claiming fa:16:3e:cb:39:e6 172.24.5.76/24 2001:db8::3a7/64
+2027-01-01T15:38:40.261Z|00108|binding|INFO|Setting lport cr-lrp-3c389eef-e85c-43e1-be22-8ccb9c2b7e77 up in Southbound
+2027-01-01T15:38:45.003Z|00109|binding|INFO|Claiming lport cr-lrp-f397ed33-a8bb-4e89-8795-7827940ac097 for this chassis.
+2027-01-01T15:38:45.003Z|00110|binding|INFO|cr-lrp-f397ed33-a8bb-4e89-8795-7827940ac097: Claiming fa:16:3e:64:f3:02 172.24.5.54/24 2001:db8::3f1/64
+2027-01-01T15:38:45.014Z|00111|binding|INFO|Setting lport cr-lrp-f397ed33-a8bb-4e89-8795-7827940ac097 up in Southbound
+2027-01-01T15:38:45.694Z|00112|binding|INFO|Claiming lport 096f51d0-6cf5-4730-addf-0182d6612627 for this chassis.
+2027-01-01T15:38:45.694Z|00113|binding|INFO|096f51d0-6cf5-4730-addf-0182d6612627: Claiming fa:16:3e:b6:18:cf 10.1.0.14
+2027-01-01T15:38:45.700Z|00114|binding|INFO|Setting lport 096f51d0-6cf5-4730-addf-0182d6612627 ovn-installed in OVS
+2027-01-01T15:38:45.700Z|00115|binding|INFO|Setting lport 096f51d0-6cf5-4730-addf-0182d6612627 up in Southbound
+2027-01-01T15:38:45.885Z|00116|binding|INFO|Releasing lport fedc73e8-d03c-4f02-b752-06f698b846a9 from this chassis (sb_readonly=0)
+2027-01-01T15:38:47.703Z|00117|binding|INFO|Claiming lport cr-lrp-aa1bb5e4-21db-4b6b-91b0-535500cab2c5 for this chassis.
+2027-01-01T15:38:47.703Z|00118|binding|INFO|cr-lrp-aa1bb5e4-21db-4b6b-91b0-535500cab2c5: Claiming fa:16:3e:0c:4f:ad 172.24.5.31/24 2001:db8::1b/64
+2027-01-01T15:38:47.711Z|00119|binding|INFO|Setting lport cr-lrp-aa1bb5e4-21db-4b6b-91b0-535500cab2c5 up in Southbound
+2027-01-01T15:38:52.271Z|00120|binding|INFO|Claiming lport 1a3ac38c-e62f-4487-acdc-7163d8f8b1a5 for this chassis.
+2027-01-01T15:38:52.272Z|00121|binding|INFO|1a3ac38c-e62f-4487-acdc-7163d8f8b1a5: Claiming fa:16:3e:eb:e3:1d 10.1.0.12
+2027-01-01T15:38:52.283Z|00122|binding|INFO|Setting lport 1a3ac38c-e62f-4487-acdc-7163d8f8b1a5 ovn-installed in OVS
+2027-01-01T15:38:52.283Z|00123|binding|INFO|Setting lport 1a3ac38c-e62f-4487-acdc-7163d8f8b1a5 up in Southbound
+2027-01-01T15:38:52.458Z|00124|binding|INFO|Releasing lport 9515de94-c81a-4efe-8f4f-964e0631c959 from this chassis (sb_readonly=0)
+2027-01-01T15:38:57.106Z|00125|binding|INFO|Claiming lport 7676e394-c0ea-46e6-a793-bf438371d92a for this chassis.
+2027-01-01T15:38:57.106Z|00126|binding|INFO|7676e394-c0ea-46e6-a793-bf438371d92a: Claiming fa:16:3e:dd:03:e1 10.1.0.7
+2027-01-01T15:38:57.116Z|00127|binding|INFO|Setting lport 7676e394-c0ea-46e6-a793-bf438371d92a ovn-installed in OVS
+2027-01-01T15:38:57.116Z|00128|binding|INFO|Setting lport 7676e394-c0ea-46e6-a793-bf438371d92a up in Southbound
+2027-01-01T15:38:57.146Z|00129|binding|INFO|Claiming lport ce349aa0-1073-4eb9-96b5-d31a4cf193a8 for this chassis.
+2027-01-01T15:38:57.146Z|00130|binding|INFO|ce349aa0-1073-4eb9-96b5-d31a4cf193a8: Claiming fa:16:3e:60:09:2d 10.1.1.151
+2027-01-01T15:38:57.169Z|00131|binding|INFO|Setting lport ce349aa0-1073-4eb9-96b5-d31a4cf193a8 up in Southbound
+2027-01-01T15:38:57.170Z|00132|binding|INFO|Setting lport ce349aa0-1073-4eb9-96b5-d31a4cf193a8 ovn-installed in OVS
+2027-01-01T15:38:57.207Z|00133|binding|INFO|Claiming lport 325d2a19-ef2d-4251-9f15-57ff5a66f2d9 for this chassis.
+2027-01-01T15:38:57.207Z|00134|binding|INFO|325d2a19-ef2d-4251-9f15-57ff5a66f2d9: Claiming fa:16:3e:5b:eb:b2 10.1.1.88
+2027-01-01T15:38:57.213Z|00135|binding|INFO|Setting lport 325d2a19-ef2d-4251-9f15-57ff5a66f2d9 ovn-installed in OVS
+2027-01-01T15:38:57.213Z|00136|binding|INFO|Setting lport 325d2a19-ef2d-4251-9f15-57ff5a66f2d9 up in Southbound
+2027-01-01T15:38:57.244Z|00137|binding|INFO|Claiming lport 09850c6a-54c9-4b36-9c2a-f6a63f200c2a for this chassis.
+2027-01-01T15:38:57.244Z|00138|binding|INFO|09850c6a-54c9-4b36-9c2a-f6a63f200c2a: Claiming fa:16:3e:27:e9:c9 10.1.1.67
+2027-01-01T15:38:57.256Z|00139|binding|INFO|Setting lport 09850c6a-54c9-4b36-9c2a-f6a63f200c2a ovn-installed in OVS
+2027-01-01T15:38:57.256Z|00140|binding|INFO|Setting lport 09850c6a-54c9-4b36-9c2a-f6a63f200c2a up in Southbound
+2027-01-01T15:38:57.282Z|00141|binding|INFO|Claiming lport 911e07fa-1d35-45a6-ab0f-300a620dcb9e for this chassis.
+2027-01-01T15:38:57.282Z|00142|binding|INFO|911e07fa-1d35-45a6-ab0f-300a620dcb9e: Claiming fa:16:3e:b6:53:eb 10.1.1.219
+2027-01-01T15:38:57.292Z|00143|binding|INFO|Setting lport 911e07fa-1d35-45a6-ab0f-300a620dcb9e ovn-installed in OVS
+2027-01-01T15:38:57.292Z|00144|binding|INFO|Setting lport 911e07fa-1d35-45a6-ab0f-300a620dcb9e up in Southbound
+2027-01-01T15:38:57.319Z|00145|binding|INFO|Claiming lport f66e351f-068f-4b67-8bd1-3e615357e7c1 for this chassis.
+2027-01-01T15:38:57.319Z|00146|binding|INFO|f66e351f-068f-4b67-8bd1-3e615357e7c1: Claiming fa:16:3e:87:92:91 10.2.2.100
+2027-01-01T15:38:57.333Z|00147|binding|INFO|Setting lport f66e351f-068f-4b67-8bd1-3e615357e7c1 ovn-installed in OVS
+2027-01-01T15:38:57.333Z|00148|binding|INFO|Setting lport f66e351f-068f-4b67-8bd1-3e615357e7c1 up in Southbound
+2027-01-01T15:38:57.375Z|00149|binding|INFO|Claiming lport 9d800cbd-3540-4de2-ac83-9b243fd75b25 for this chassis.
+2027-01-01T15:38:57.375Z|00150|binding|INFO|9d800cbd-3540-4de2-ac83-9b243fd75b25: Claiming fa:16:3e:64:6c:f2 10.2.2.200
+2027-01-01T15:38:57.379Z|00151|binding|INFO|Setting lport 9d800cbd-3540-4de2-ac83-9b243fd75b25 ovn-installed in OVS
+2027-01-01T15:38:57.379Z|00152|binding|INFO|Setting lport 9d800cbd-3540-4de2-ac83-9b243fd75b25 up in Southbound
+2027-01-01T15:38:57.461Z|00153|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:38:57.794Z|00154|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:38:58.429Z|00155|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:38:59.714Z|00006|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:b6:18:cf 10.1.0.14
+2027-01-01T15:38:59.722Z|00007|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:b6:18:cf 10.1.0.14
+2027-01-01T15:39:01.195Z|00156|binding|INFO|Claiming lport 178b7fee-5691-4abf-aafc-e8bf153cf5ab for this chassis.
+2027-01-01T15:39:01.195Z|00157|binding|INFO|178b7fee-5691-4abf-aafc-e8bf153cf5ab: Claiming fa:16:3e:3e:ab:5c 10.1.0.13
+2027-01-01T15:39:01.204Z|00158|binding|INFO|Setting lport 178b7fee-5691-4abf-aafc-e8bf153cf5ab ovn-installed in OVS
+2027-01-01T15:39:01.204Z|00159|binding|INFO|Setting lport 178b7fee-5691-4abf-aafc-e8bf153cf5ab up in Southbound
+2027-01-01T15:39:01.223Z|00160|binding|INFO|Claiming lport 2b2406f5-565c-4c84-9051-1d0cf820239c for this chassis.
+2027-01-01T15:39:01.223Z|00161|binding|INFO|2b2406f5-565c-4c84-9051-1d0cf820239c: Claiming fa:16:3e:d8:10:11 10.1.1.46
+2027-01-01T15:39:01.243Z|00162|binding|INFO|Setting lport 2b2406f5-565c-4c84-9051-1d0cf820239c ovn-installed in OVS
+2027-01-01T15:39:01.243Z|00163|binding|INFO|Setting lport 2b2406f5-565c-4c84-9051-1d0cf820239c up in Southbound
+2027-01-01T15:39:01.260Z|00164|binding|INFO|Claiming lport b97a1bf8-ffb8-4a6b-94fc-fb268da86e43 for this chassis.
+2027-01-01T15:39:01.260Z|00165|binding|INFO|b97a1bf8-ffb8-4a6b-94fc-fb268da86e43: Claiming fa:16:3e:23:80:e5 10.1.1.100
+2027-01-01T15:39:01.270Z|00166|binding|INFO|Setting lport b97a1bf8-ffb8-4a6b-94fc-fb268da86e43 ovn-installed in OVS
+2027-01-01T15:39:01.270Z|00167|binding|INFO|Setting lport b97a1bf8-ffb8-4a6b-94fc-fb268da86e43 up in Southbound
+2027-01-01T15:39:01.300Z|00168|binding|INFO|Claiming lport cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7 for this chassis.
+2027-01-01T15:39:01.300Z|00169|binding|INFO|cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7: Claiming fa:16:3e:14:ae:e4 10.1.1.7
+2027-01-01T15:39:01.305Z|00170|binding|INFO|Setting lport cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7 ovn-installed in OVS
+2027-01-01T15:39:01.306Z|00171|binding|INFO|Setting lport cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7 up in Southbound
+2027-01-01T15:39:01.335Z|00172|binding|INFO|Claiming lport 6a25c11a-5bfa-4079-aae3-1834eaf841f1 for this chassis.
+2027-01-01T15:39:01.335Z|00173|binding|INFO|6a25c11a-5bfa-4079-aae3-1834eaf841f1: Claiming fa:16:3e:69:eb:6f 10.1.1.170
+2027-01-01T15:39:01.344Z|00174|binding|INFO|Setting lport 6a25c11a-5bfa-4079-aae3-1834eaf841f1 up in Southbound
+2027-01-01T15:39:01.344Z|00175|binding|INFO|Setting lport 6a25c11a-5bfa-4079-aae3-1834eaf841f1 ovn-installed in OVS
+2027-01-01T15:39:01.370Z|00176|binding|INFO|Claiming lport efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3 for this chassis.
+2027-01-01T15:39:01.370Z|00177|binding|INFO|efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3: Claiming fa:16:3e:3f:26:e2 10.2.2.100
+2027-01-01T15:39:01.386Z|00178|binding|INFO|Setting lport efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3 up in Southbound
+2027-01-01T15:39:01.387Z|00179|binding|INFO|Setting lport efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3 ovn-installed in OVS
+2027-01-01T15:39:01.414Z|00180|binding|INFO|Claiming lport 7bdeb84c-77f2-412f-a7bb-575e46b013d4 for this chassis.
+2027-01-01T15:39:01.414Z|00181|binding|INFO|7bdeb84c-77f2-412f-a7bb-575e46b013d4: Claiming fa:16:3e:64:03:3a 10.2.2.200
+2027-01-01T15:39:01.424Z|00182|binding|INFO|Setting lport 7bdeb84c-77f2-412f-a7bb-575e46b013d4 up in Southbound
+2027-01-01T15:39:01.424Z|00183|binding|INFO|Setting lport 7bdeb84c-77f2-412f-a7bb-575e46b013d4 ovn-installed in OVS
+2027-01-01T15:39:01.524Z|00184|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:01.986Z|00185|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:02.623Z|00186|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:07.385Z|00008|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:eb:e3:1d 10.1.0.12
+2027-01-01T15:39:07.393Z|00009|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:eb:e3:1d 10.1.0.12
+2027-01-01T15:39:15.380Z|00010|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:60:09:2d 10.1.1.151
+2027-01-01T15:39:15.389Z|00011|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:60:09:2d 10.1.1.151
+2027-01-01T15:39:15.704Z|00012|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:5b:eb:b2 10.1.1.88
+2027-01-01T15:39:15.710Z|00013|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:5b:eb:b2 10.1.1.88
+2027-01-01T15:39:16.146Z|00014|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:64:6c:f2 10.2.2.200
+2027-01-01T15:39:16.151Z|00015|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:64:6c:f2 10.2.2.200
+2027-01-01T15:39:16.178Z|00187|binding|INFO|Claiming lport 2021509a-b88d-40fd-b4f0-f27814d6831e for this chassis.
+2027-01-01T15:39:16.178Z|00188|binding|INFO|2021509a-b88d-40fd-b4f0-f27814d6831e: Claiming fa:16:3e:e9:75:11 10.10.10.103
+2027-01-01T15:39:16.193Z|00189|binding|INFO|Setting lport 2021509a-b88d-40fd-b4f0-f27814d6831e ovn-installed in OVS
+2027-01-01T15:39:16.193Z|00190|binding|INFO|Setting lport 2021509a-b88d-40fd-b4f0-f27814d6831e up in Southbound
+2027-01-01T15:39:16.361Z|00016|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:87:92:91 10.2.2.100
+2027-01-01T15:39:16.366Z|00017|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:87:92:91 10.2.2.100
+2027-01-01T15:39:16.477Z|00191|binding|INFO|Releasing lport 440e389c-780b-4372-ac31-5883a6be86f6 from this chassis (sb_readonly=0)
+2027-01-01T15:39:16.503Z|00018|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:27:e9:c9 10.1.1.67
+2027-01-01T15:39:16.508Z|00019|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:27:e9:c9 10.1.1.67
+2027-01-01T15:39:16.888Z|00020|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:dd:03:e1 10.1.0.7
+2027-01-01T15:39:16.893Z|00021|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:dd:03:e1 10.1.0.7
+2027-01-01T15:39:17.021Z|00022|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:b6:53:eb 10.1.1.219
+2027-01-01T15:39:17.026Z|00023|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:b6:53:eb 10.1.1.219
+2027-01-01T15:39:17.846Z|00024|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:e9:75:11 10.10.10.103
+2027-01-01T15:39:17.849Z|00025|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:e9:75:11 10.10.10.103
+2027-01-01T15:39:19.960Z|00026|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:69:eb:6f 10.1.1.170
+2027-01-01T15:39:19.970Z|00027|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:69:eb:6f 10.1.1.170
+2027-01-01T15:39:20.014Z|00028|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:3f:26:e2 10.2.2.100
+2027-01-01T15:39:20.018Z|00029|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:3f:26:e2 10.2.2.100
+2027-01-01T15:39:20.039Z|00030|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:3e:ab:5c 10.1.0.13
+2027-01-01T15:39:20.044Z|00031|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:3e:ab:5c 10.1.0.13
+2027-01-01T15:39:20.312Z|00032|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:d8:10:11 10.1.1.46
+2027-01-01T15:39:20.317Z|00033|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:d8:10:11 10.1.1.46
+2027-01-01T15:39:20.618Z|00034|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:14:ae:e4 10.1.1.7
+2027-01-01T15:39:20.625Z|00035|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:14:ae:e4 10.1.1.7
+2027-01-01T15:39:20.653Z|00036|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:64:03:3a 10.2.2.200
+2027-01-01T15:39:20.658Z|00037|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:64:03:3a 10.2.2.200
+2027-01-01T15:39:21.277Z|00038|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:23:80:e5 10.1.1.100
+2027-01-01T15:39:21.282Z|00039|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:23:80:e5 10.1.1.100
+2027-01-01T15:39:21.720Z|00192|binding|INFO|Releasing lport 2021509a-b88d-40fd-b4f0-f27814d6831e from this chassis (sb_readonly=0)
+2027-01-01T15:39:21.720Z|00193|binding|INFO|Setting lport 2021509a-b88d-40fd-b4f0-f27814d6831e down in Southbound
+2027-01-01T15:39:21.721Z|00194|binding|INFO|Removing iface tap2021509a-b8 ovn-installed in OVS
+2027-01-01T15:39:23.229Z|00195|binding|INFO|Releasing lport 096f51d0-6cf5-4730-addf-0182d6612627 from this chassis (sb_readonly=0)
+2027-01-01T15:39:23.229Z|00196|binding|INFO|Setting lport 096f51d0-6cf5-4730-addf-0182d6612627 down in Southbound
+2027-01-01T15:39:23.231Z|00197|binding|INFO|Removing iface tap096f51d0-6c ovn-installed in OVS
+2027-01-01T15:39:24.615Z|00198|binding|INFO|Releasing lport 9515de94-c81a-4efe-8f4f-964e0631c959 from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.615Z|00199|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.615Z|00200|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.615Z|00201|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.615Z|00202|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.615Z|00203|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:39:24.616Z|00204|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:26.774Z|00205|binding|INFO|Releasing lport 1a3ac38c-e62f-4487-acdc-7163d8f8b1a5 from this chassis (sb_readonly=0)
+2027-01-01T15:39:26.774Z|00206|binding|INFO|Setting lport 1a3ac38c-e62f-4487-acdc-7163d8f8b1a5 down in Southbound
+2027-01-01T15:39:26.775Z|00207|binding|INFO|Removing iface tap1a3ac38c-e6 ovn-installed in OVS
+2027-01-01T15:39:27.329Z|00208|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:27.329Z|00209|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:27.329Z|00210|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:27.329Z|00211|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:27.329Z|00212|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:39:27.329Z|00213|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.031Z|00214|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.031Z|00215|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.032Z|00216|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.032Z|00217|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.032Z|00218|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:39:29.032Z|00219|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00220|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00221|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00222|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00223|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00224|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:39:30.690Z|00225|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:31.632Z|00226|binding|INFO|Claiming lport cr-lrp-bacdc218-76da-4eee-b42b-5ac8bf0b84cc for this chassis.
+2027-01-01T15:39:31.632Z|00227|binding|INFO|cr-lrp-bacdc218-76da-4eee-b42b-5ac8bf0b84cc: Claiming fa:16:3e:89:9b:e2 172.24.5.122/24 2001:db8::274/64
+2027-01-01T15:39:31.639Z|00228|binding|INFO|Setting lport cr-lrp-bacdc218-76da-4eee-b42b-5ac8bf0b84cc up in Southbound
+2027-01-01T15:39:32.686Z|00229|binding|INFO|Releasing lport eb7da975-4545-49a4-96b6-a4415dfa5772 from this chassis (sb_readonly=0)
+2027-01-01T15:39:32.686Z|00230|binding|INFO|Releasing lport ef264dd0-a24e-406e-9f2b-5f767c1e8b4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:32.686Z|00231|binding|INFO|Releasing lport e9513942-9e5a-48d1-ac08-f1603c09685f from this chassis (sb_readonly=0)
+2027-01-01T15:39:32.686Z|00232|binding|INFO|Releasing lport af303825-7613-46db-a23b-101dc0073a4d from this chassis (sb_readonly=0)
+2027-01-01T15:39:32.686Z|00233|binding|INFO|Releasing lport b6ad297a-283b-4a67-b293-5fa0c85ae223 from this chassis (sb_readonly=0)
+2027-01-01T15:39:32.686Z|00234|binding|INFO|Releasing lport 3539d86e-cd0a-49cc-9248-f805dc3abbef from this chassis (sb_readonly=0)
+2027-01-01T15:39:35.580Z|00235|binding|INFO|Claiming lport cr-lrp-ce6977d5-acf2-44bd-8271-42b01b9f4233 for this chassis.
+2027-01-01T15:39:35.580Z|00236|binding|INFO|cr-lrp-ce6977d5-acf2-44bd-8271-42b01b9f4233: Claiming fa:16:3e:04:00:b5 172.24.5.182/24 2001:db8::1b2/64
+2027-01-01T15:39:35.588Z|00237|binding|INFO|Setting lport cr-lrp-ce6977d5-acf2-44bd-8271-42b01b9f4233 up in Southbound
+2027-01-01T15:39:37.031Z|00238|binding|INFO|Claiming lport 2b92b8bc-be31-46ab-8c70-63911de06446 for this chassis.
+2027-01-01T15:39:37.031Z|00239|binding|INFO|2b92b8bc-be31-46ab-8c70-63911de06446: Claiming fa:16:3e:92:c0:b5 10.1.0.5
+2027-01-01T15:39:37.043Z|00240|binding|INFO|Setting lport 2b92b8bc-be31-46ab-8c70-63911de06446 ovn-installed in OVS
+2027-01-01T15:39:37.043Z|00241|binding|INFO|Setting lport 2b92b8bc-be31-46ab-8c70-63911de06446 up in Southbound
+2027-01-01T15:39:37.310Z|00242|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.416Z|00243|binding|INFO|Releasing lport 7676e394-c0ea-46e6-a793-bf438371d92a from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.416Z|00244|binding|INFO|Setting lport 7676e394-c0ea-46e6-a793-bf438371d92a down in Southbound
+2027-01-01T15:39:39.448Z|00245|binding|INFO|Releasing lport ce349aa0-1073-4eb9-96b5-d31a4cf193a8 from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.448Z|00246|binding|INFO|Setting lport ce349aa0-1073-4eb9-96b5-d31a4cf193a8 down in Southbound
+2027-01-01T15:39:39.449Z|00247|binding|INFO|Removing iface tapce349aa0-10 ovn-installed in OVS
+2027-01-01T15:39:39.483Z|00248|binding|INFO|Releasing lport 325d2a19-ef2d-4251-9f15-57ff5a66f2d9 from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.483Z|00249|binding|INFO|Setting lport 325d2a19-ef2d-4251-9f15-57ff5a66f2d9 down in Southbound
+2027-01-01T15:39:39.484Z|00250|binding|INFO|Removing iface tap325d2a19-ef ovn-installed in OVS
+2027-01-01T15:39:39.517Z|00251|binding|INFO|Releasing lport 09850c6a-54c9-4b36-9c2a-f6a63f200c2a from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.517Z|00252|binding|INFO|Setting lport 09850c6a-54c9-4b36-9c2a-f6a63f200c2a down in Southbound
+2027-01-01T15:39:39.520Z|00253|binding|INFO|Removing iface tap09850c6a-54 ovn-installed in OVS
+2027-01-01T15:39:39.553Z|00254|binding|INFO|Releasing lport 911e07fa-1d35-45a6-ab0f-300a620dcb9e from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.553Z|00255|binding|INFO|Setting lport 911e07fa-1d35-45a6-ab0f-300a620dcb9e down in Southbound
+2027-01-01T15:39:39.555Z|00256|binding|INFO|Removing iface tap911e07fa-1d ovn-installed in OVS
+2027-01-01T15:39:39.583Z|00257|binding|INFO|Releasing lport f66e351f-068f-4b67-8bd1-3e615357e7c1 from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.583Z|00258|binding|INFO|Setting lport f66e351f-068f-4b67-8bd1-3e615357e7c1 down in Southbound
+2027-01-01T15:39:39.614Z|00259|binding|INFO|Releasing lport 9d800cbd-3540-4de2-ac83-9b243fd75b25 from this chassis (sb_readonly=0)
+2027-01-01T15:39:39.614Z|00260|binding|INFO|Setting lport 9d800cbd-3540-4de2-ac83-9b243fd75b25 down in Southbound
+2027-01-01T15:39:39.616Z|00261|binding|INFO|Removing iface tap9d800cbd-35 ovn-installed in OVS
+2027-01-01T15:39:43.068Z|00262|binding|INFO|Releasing lport 178b7fee-5691-4abf-aafc-e8bf153cf5ab from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.068Z|00263|binding|INFO|Setting lport 178b7fee-5691-4abf-aafc-e8bf153cf5ab down in Southbound
+2027-01-01T15:39:43.070Z|00264|binding|INFO|Removing iface tap178b7fee-56 ovn-installed in OVS
+2027-01-01T15:39:43.097Z|00265|binding|INFO|Releasing lport 2b2406f5-565c-4c84-9051-1d0cf820239c from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.097Z|00266|binding|INFO|Setting lport 2b2406f5-565c-4c84-9051-1d0cf820239c down in Southbound
+2027-01-01T15:39:43.099Z|00267|binding|INFO|Removing iface tap2b2406f5-56 ovn-installed in OVS
+2027-01-01T15:39:43.133Z|00268|binding|INFO|Releasing lport b97a1bf8-ffb8-4a6b-94fc-fb268da86e43 from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.133Z|00269|binding|INFO|Setting lport b97a1bf8-ffb8-4a6b-94fc-fb268da86e43 down in Southbound
+2027-01-01T15:39:43.134Z|00270|binding|INFO|Removing iface tapb97a1bf8-ff ovn-installed in OVS
+2027-01-01T15:39:43.163Z|00271|binding|INFO|Releasing lport cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7 from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.163Z|00272|binding|INFO|Setting lport cc3802b0-c7e9-4f3f-b0ad-5ff1ebbc12a7 down in Southbound
+2027-01-01T15:39:43.165Z|00273|binding|INFO|Removing iface tapcc3802b0-c7 ovn-installed in OVS
+2027-01-01T15:39:43.190Z|00274|binding|INFO|Releasing lport 6a25c11a-5bfa-4079-aae3-1834eaf841f1 from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.191Z|00275|binding|INFO|Setting lport 6a25c11a-5bfa-4079-aae3-1834eaf841f1 down in Southbound
+2027-01-01T15:39:43.192Z|00276|binding|INFO|Removing iface tap6a25c11a-5b ovn-installed in OVS
+2027-01-01T15:39:43.220Z|00277|binding|INFO|Releasing lport efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3 from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.220Z|00278|binding|INFO|Setting lport efb20dc0-f168-4d76-9f2c-5c6d5f7c4bd3 down in Southbound
+2027-01-01T15:39:43.222Z|00279|binding|INFO|Removing iface tapefb20dc0-f1 ovn-installed in OVS
+2027-01-01T15:39:43.246Z|00280|binding|INFO|Releasing lport 7bdeb84c-77f2-412f-a7bb-575e46b013d4 from this chassis (sb_readonly=0)
+2027-01-01T15:39:43.246Z|00281|binding|INFO|Setting lport 7bdeb84c-77f2-412f-a7bb-575e46b013d4 down in Southbound
+2027-01-01T15:39:43.249Z|00282|binding|INFO|Removing iface tap7bdeb84c-77 ovn-installed in OVS
+2027-01-01T15:39:47.954Z|00283|binding|INFO|Claiming lport c851c5a5-8763-4170-8293-48a7cf02cb81 for this chassis.
+2027-01-01T15:39:47.954Z|00284|binding|INFO|c851c5a5-8763-4170-8293-48a7cf02cb81: Claiming fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:39:47.960Z|00285|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 ovn-installed in OVS
+2027-01-01T15:39:47.961Z|00286|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 up in Southbound
+2027-01-01T15:39:48.206Z|00287|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:39:48.785Z|00040|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:92:c0:b5 10.1.0.5
+2027-01-01T15:39:48.794Z|00041|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:92:c0:b5 10.1.0.5
+2027-01-01T15:39:58.009Z|00288|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:39:58.009Z|00289|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:40:00.506Z|00042|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:40:00.514Z|00043|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:40:03.929Z|00290|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:03.929Z|00291|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:40:05.074Z|00292|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:05.074Z|00293|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:40:05.598Z|00294|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:05.599Z|00295|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:40:07.166Z|00296|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:07.166Z|00297|binding|INFO|Releasing lport 96e3cccd-2dc0-4ce2-9bd9-350d66d4513a from this chassis (sb_readonly=0)
+2027-01-01T15:40:08.353Z|00298|binding|INFO|Claiming lport cr-lrp-6d15a4c1-f079-48bf-99de-62ecd32b4063 for this chassis.
+2027-01-01T15:40:08.353Z|00299|binding|INFO|cr-lrp-6d15a4c1-f079-48bf-99de-62ecd32b4063: Claiming fa:16:3e:78:18:7f 172.24.5.131/24 2001:db8::29e/64
+2027-01-01T15:40:08.360Z|00300|binding|INFO|Setting lport cr-lrp-6d15a4c1-f079-48bf-99de-62ecd32b4063 up in Southbound
+2027-01-01T15:40:10.196Z|00301|binding|INFO|Claiming lport cr-lrp-e8969a97-4f50-4f73-bca2-7e2c802d2c15 for this chassis.
+2027-01-01T15:40:10.196Z|00302|binding|INFO|cr-lrp-e8969a97-4f50-4f73-bca2-7e2c802d2c15: Claiming fa:16:3e:d3:70:b1 172.24.5.102/24 2001:db8::3e0/64
+2027-01-01T15:40:10.201Z|00303|binding|INFO|Setting lport cr-lrp-e8969a97-4f50-4f73-bca2-7e2c802d2c15 up in Southbound
+2027-01-01T15:40:12.237Z|00304|binding|INFO|Releasing lport c851c5a5-8763-4170-8293-48a7cf02cb81 from this chassis (sb_readonly=0)
+2027-01-01T15:40:12.237Z|00305|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 down in Southbound
+2027-01-01T15:40:12.239Z|00306|binding|INFO|Removing iface tapc851c5a5-87 ovn-installed in OVS
+2027-01-01T15:40:13.953Z|00307|binding|INFO|Claiming lport b47e4a6e-0f9b-435e-a85f-939a90bed62e for this chassis.
+2027-01-01T15:40:13.953Z|00308|binding|INFO|b47e4a6e-0f9b-435e-a85f-939a90bed62e: Claiming fa:16:3e:98:f0:26 10.1.0.8
+2027-01-01T15:40:13.963Z|00309|binding|INFO|Setting lport b47e4a6e-0f9b-435e-a85f-939a90bed62e ovn-installed in OVS
+2027-01-01T15:40:13.963Z|00310|binding|INFO|Setting lport b47e4a6e-0f9b-435e-a85f-939a90bed62e up in Southbound
+2027-01-01T15:40:14.264Z|00311|binding|INFO|Releasing lport b595419f-9b40-47c3-9a7f-3b33e305a146 from this chassis (sb_readonly=0)
+2027-01-01T15:40:14.936Z|00312|binding|INFO|Claiming lport 03ac83aa-008c-4e89-b708-2ac4e9cca4eb for this chassis.
+2027-01-01T15:40:14.936Z|00313|binding|INFO|03ac83aa-008c-4e89-b708-2ac4e9cca4eb: Claiming fa:16:3e:9d:8f:58 10.1.0.14
+2027-01-01T15:40:14.942Z|00314|binding|INFO|Setting lport 03ac83aa-008c-4e89-b708-2ac4e9cca4eb ovn-installed in OVS
+2027-01-01T15:40:14.942Z|00315|binding|INFO|Setting lport 03ac83aa-008c-4e89-b708-2ac4e9cca4eb up in Southbound
+2027-01-01T15:40:15.173Z|00316|binding|INFO|Releasing lport 86e120c9-1411-4352-9857-e39b82616e35 from this chassis (sb_readonly=0)
+2027-01-01T15:40:15.209Z|00317|binding|INFO|Claiming lport deb2b187-5879-40a8-bd03-0d69e46749be for this chassis.
+2027-01-01T15:40:15.209Z|00318|binding|INFO|deb2b187-5879-40a8-bd03-0d69e46749be: Claiming fa:16:3e:01:8a:18 10.1.0.11
+2027-01-01T15:40:15.214Z|00319|binding|INFO|Setting lport deb2b187-5879-40a8-bd03-0d69e46749be ovn-installed in OVS
+2027-01-01T15:40:15.214Z|00320|binding|INFO|Setting lport deb2b187-5879-40a8-bd03-0d69e46749be up in Southbound
+2027-01-01T15:40:23.590Z|00044|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:92:c0:b5 10.1.0.5
+2027-01-01T15:40:26.603Z|00321|binding|INFO|Claiming lport 1c9409a8-f84f-47e0-b867-35873d1088e6 for this chassis.
+2027-01-01T15:40:26.603Z|00322|binding|INFO|1c9409a8-f84f-47e0-b867-35873d1088e6: Claiming fa:16:3e:f4:53:56 10.1.0.12
+2027-01-01T15:40:26.618Z|00323|binding|INFO|Setting lport 1c9409a8-f84f-47e0-b867-35873d1088e6 ovn-installed in OVS
+2027-01-01T15:40:26.618Z|00324|binding|INFO|Setting lport 1c9409a8-f84f-47e0-b867-35873d1088e6 up in Southbound
+2027-01-01T15:40:27.678Z|00045|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:98:f0:26 10.1.0.8
+2027-01-01T15:40:27.687Z|00046|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:98:f0:26 10.1.0.8
+2027-01-01T15:40:32.374Z|00047|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:01:8a:18 10.1.0.11
+2027-01-01T15:40:32.395Z|00048|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:01:8a:18 10.1.0.11
+2027-01-01T15:40:34.227Z|00049|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:9d:8f:58 10.1.0.14
+2027-01-01T15:40:34.241Z|00050|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:9d:8f:58 10.1.0.14
+2027-01-01T15:40:38.820Z|00325|binding|INFO|Claiming lport c851c5a5-8763-4170-8293-48a7cf02cb81 for this chassis.
+2027-01-01T15:40:38.820Z|00326|binding|INFO|c851c5a5-8763-4170-8293-48a7cf02cb81: Claiming fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:40:38.829Z|00327|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 ovn-installed in OVS
+2027-01-01T15:40:38.829Z|00328|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 up in Southbound
+2027-01-01T15:40:39.190Z|00329|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:39.282Z|00330|binding|INFO|Releasing lport 2b92b8bc-be31-46ab-8c70-63911de06446 from this chassis (sb_readonly=0)
+2027-01-01T15:40:39.282Z|00331|binding|INFO|Setting lport 2b92b8bc-be31-46ab-8c70-63911de06446 down in Southbound
+2027-01-01T15:40:39.283Z|00332|binding|INFO|Removing iface tap2b92b8bc-be ovn-installed in OVS
+2027-01-01T15:40:41.170Z|00051|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:f4:53:56 10.1.0.12
+2027-01-01T15:40:41.182Z|00052|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:f4:53:56 10.1.0.12
+2027-01-01T15:40:41.543Z|00333|binding|INFO|Claiming lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb for this chassis.
+2027-01-01T15:40:41.543Z|00334|binding|INFO|7ced80ff-be62-4c0a-bf90-dea2b7dafccb: Claiming fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:40:41.549Z|00335|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb up in Southbound
+2027-01-01T15:40:41.551Z|00336|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb ovn-installed in OVS
+2027-01-01T15:40:43.372Z|00337|binding|INFO|Releasing lport 86e120c9-1411-4352-9857-e39b82616e35 from this chassis (sb_readonly=0)
+2027-01-01T15:40:43.372Z|00338|binding|INFO|Releasing lport 985d92fb-fe96-4b11-a467-130054935582 from this chassis (sb_readonly=0)
+2027-01-01T15:40:43.372Z|00339|binding|INFO|Releasing lport b595419f-9b40-47c3-9a7f-3b33e305a146 from this chassis (sb_readonly=0)
+2027-01-01T15:40:45.962Z|00340|binding|INFO|Claiming lport cr-lrp-d5b07f1b-1085-466d-9d84-8156bd2aa1a4 for this chassis.
+2027-01-01T15:40:45.962Z|00341|binding|INFO|cr-lrp-d5b07f1b-1085-466d-9d84-8156bd2aa1a4: Claiming fa:16:3e:1b:86:52 172.24.5.46/24 2001:db8::83/64
+2027-01-01T15:40:45.969Z|00342|binding|INFO|Setting lport cr-lrp-d5b07f1b-1085-466d-9d84-8156bd2aa1a4 up in Southbound
+2027-01-01T15:40:50.407Z|00343|binding|INFO|Claiming lport c46e190e-5513-46a9-99c4-52ebe54c8b27 for this chassis.
+2027-01-01T15:40:50.407Z|00344|binding|INFO|c46e190e-5513-46a9-99c4-52ebe54c8b27: Claiming fa:16:3e:17:bd:d5 10.1.0.8
+2027-01-01T15:40:50.419Z|00345|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 ovn-installed in OVS
+2027-01-01T15:40:50.419Z|00346|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 up in Southbound
+2027-01-01T15:40:50.572Z|00053|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:40:50.593Z|00054|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:bc:f2:21 10.1.0.4
+2027-01-01T15:40:50.743Z|00347|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:40:55.958Z|00055|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:40:55.966Z|00056|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:41:01.689Z|00057|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:17:bd:d5 10.1.0.8
+2027-01-01T15:41:01.700Z|00058|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:17:bd:d5 10.1.0.8
+2027-01-01T15:41:02.836Z|00348|binding|INFO|Releasing lport c851c5a5-8763-4170-8293-48a7cf02cb81 from this chassis (sb_readonly=0)
+2027-01-01T15:41:02.836Z|00349|binding|INFO|Setting lport c851c5a5-8763-4170-8293-48a7cf02cb81 down in Southbound
+2027-01-01T15:41:02.837Z|00350|binding|INFO|Removing iface tapc851c5a5-87 ovn-installed in OVS
+2027-01-01T15:41:09.053Z|00059|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:f4:53:56 10.1.0.12
+2027-01-01T15:41:14.527Z|00351|binding|INFO|Releasing lport c46e190e-5513-46a9-99c4-52ebe54c8b27 from this chassis (sb_readonly=0)
+2027-01-01T15:41:14.527Z|00352|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 down in Southbound
+2027-01-01T15:41:14.528Z|00353|binding|INFO|Removing iface tapc46e190e-55 ovn-installed in OVS
+2027-01-01T15:41:26.134Z|00354|binding|INFO|Releasing lport 86e120c9-1411-4352-9857-e39b82616e35 from this chassis (sb_readonly=0)
+2027-01-01T15:41:26.134Z|00355|binding|INFO|Releasing lport b595419f-9b40-47c3-9a7f-3b33e305a146 from this chassis (sb_readonly=0)
+2027-01-01T15:41:27.300Z|00356|binding|INFO|Releasing lport 1c9409a8-f84f-47e0-b867-35873d1088e6 from this chassis (sb_readonly=0)
+2027-01-01T15:41:27.300Z|00357|binding|INFO|Setting lport 1c9409a8-f84f-47e0-b867-35873d1088e6 down in Southbound
+2027-01-01T15:41:27.301Z|00358|binding|INFO|Removing iface tap1c9409a8-f8 ovn-installed in OVS
+2027-01-01T15:41:27.486Z|00359|binding|INFO|Claiming lport c46e190e-5513-46a9-99c4-52ebe54c8b27 for this chassis.
+2027-01-01T15:41:27.486Z|00360|binding|INFO|c46e190e-5513-46a9-99c4-52ebe54c8b27: Claiming fa:16:3e:17:bd:d5 10.1.0.8
+2027-01-01T15:41:27.491Z|00361|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 ovn-installed in OVS
+2027-01-01T15:41:27.491Z|00362|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 up in Southbound
+2027-01-01T15:41:27.762Z|00363|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:41:27.873Z|00364|binding|INFO|Releasing lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb from this chassis (sb_readonly=0)
+2027-01-01T15:41:27.873Z|00365|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb down in Southbound
+2027-01-01T15:41:27.874Z|00366|binding|INFO|Removing iface tap7ced80ff-be ovn-installed in OVS
+2027-01-01T15:41:28.775Z|00367|binding|INFO|Claiming lport cr-lrp-ca86d165-9813-496a-9e58-ebe8a740924f for this chassis.
+2027-01-01T15:41:28.775Z|00368|binding|INFO|cr-lrp-ca86d165-9813-496a-9e58-ebe8a740924f: Claiming fa:16:3e:1c:6d:c3 172.24.5.208/24 2001:db8::f7/64
+2027-01-01T15:41:28.782Z|00369|binding|INFO|Setting lport cr-lrp-ca86d165-9813-496a-9e58-ebe8a740924f up in Southbound
+2027-01-01T15:41:31.109Z|00370|binding|INFO|Releasing lport deb2b187-5879-40a8-bd03-0d69e46749be from this chassis (sb_readonly=0)
+2027-01-01T15:41:31.109Z|00371|binding|INFO|Setting lport deb2b187-5879-40a8-bd03-0d69e46749be down in Southbound
+2027-01-01T15:41:31.644Z|00372|binding|INFO|Claiming lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb for this chassis.
+2027-01-01T15:41:31.644Z|00373|binding|INFO|7ced80ff-be62-4c0a-bf90-dea2b7dafccb: Claiming fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:41:31.654Z|00374|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb ovn-installed in OVS
+2027-01-01T15:41:31.654Z|00375|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb up in Southbound
+2027-01-01T15:41:32.428Z|00376|binding|INFO|Claiming lport 6d15cc49-4c2b-471b-a573-37910fce1ac2 for this chassis.
+2027-01-01T15:41:32.428Z|00377|binding|INFO|6d15cc49-4c2b-471b-a573-37910fce1ac2: Claiming fa:16:3e:5b:0a:67 10.1.0.14
+2027-01-01T15:41:32.441Z|00378|binding|INFO|Setting lport 6d15cc49-4c2b-471b-a573-37910fce1ac2 ovn-installed in OVS
+2027-01-01T15:41:32.441Z|00379|binding|INFO|Setting lport 6d15cc49-4c2b-471b-a573-37910fce1ac2 up in Southbound
+2027-01-01T15:41:32.700Z|00380|binding|INFO|Releasing lport 91fbbc50-8112-4a66-a588-eea1cfe25877 from this chassis (sb_readonly=0)
+2027-01-01T15:41:33.191Z|00381|binding|INFO|Releasing lport 03ac83aa-008c-4e89-b708-2ac4e9cca4eb from this chassis (sb_readonly=0)
+2027-01-01T15:41:33.191Z|00382|binding|INFO|Setting lport 03ac83aa-008c-4e89-b708-2ac4e9cca4eb down in Southbound
+2027-01-01T15:41:33.191Z|00383|binding|INFO|Removing iface tap03ac83aa-00 ovn-installed in OVS
+2027-01-01T15:41:35.464Z|00384|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:41:35.465Z|00385|binding|INFO|Releasing lport b595419f-9b40-47c3-9a7f-3b33e305a146 from this chassis (sb_readonly=0)
+2027-01-01T15:41:35.465Z|00386|binding|INFO|Releasing lport 91fbbc50-8112-4a66-a588-eea1cfe25877 from this chassis (sb_readonly=0)
+2027-01-01T15:41:40.358Z|00060|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:17:bd:d5 10.1.0.8
+2027-01-01T15:41:44.320Z|00387|binding|INFO|Claiming lport f22d5773-72d1-4298-bbd5-ca6f1e407dda for this chassis.
+2027-01-01T15:41:44.320Z|00388|binding|INFO|f22d5773-72d1-4298-bbd5-ca6f1e407dda: Claiming fa:16:3e:87:96:ee 10.1.0.6
+2027-01-01T15:41:44.329Z|00389|binding|INFO|Setting lport f22d5773-72d1-4298-bbd5-ca6f1e407dda ovn-installed in OVS
+2027-01-01T15:41:44.329Z|00390|binding|INFO|Setting lport f22d5773-72d1-4298-bbd5-ca6f1e407dda up in Southbound
+2027-01-01T15:41:44.422Z|00061|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:41:44.440Z|00062|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:73:3e:09 10.1.0.5
+2027-01-01T15:41:45.203Z|00063|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:5b:0a:67 10.1.0.14
+2027-01-01T15:41:45.215Z|00064|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:5b:0a:67 10.1.0.14
+2027-01-01T15:41:51.273Z|00391|binding|INFO|Releasing lport c46e190e-5513-46a9-99c4-52ebe54c8b27 from this chassis (sb_readonly=0)
+2027-01-01T15:41:51.273Z|00392|binding|INFO|Setting lport c46e190e-5513-46a9-99c4-52ebe54c8b27 down in Southbound
+2027-01-01T15:41:51.275Z|00393|binding|INFO|Removing iface tapc46e190e-55 ovn-installed in OVS
+2027-01-01T15:41:51.715Z|00394|binding|INFO|Claiming lport 85f11950-aca8-4aa3-b299-cc108f0f7f9d for this chassis.
+2027-01-01T15:41:51.715Z|00395|binding|INFO|85f11950-aca8-4aa3-b299-cc108f0f7f9d: Claiming fa:16:3e:56:fd:24 10.1.0.7
+2027-01-01T15:41:51.727Z|00396|binding|INFO|Setting lport 85f11950-aca8-4aa3-b299-cc108f0f7f9d ovn-installed in OVS
+2027-01-01T15:41:51.727Z|00397|binding|INFO|Setting lport 85f11950-aca8-4aa3-b299-cc108f0f7f9d up in Southbound
+2027-01-01T15:41:55.275Z|00398|binding|INFO|Claiming lport c3026d38-e982-4415-921a-1469478a1010 for this chassis.
+2027-01-01T15:41:55.275Z|00399|binding|INFO|c3026d38-e982-4415-921a-1469478a1010: Claiming fa:16:3e:d7:9f:90 10.1.0.9
+2027-01-01T15:41:55.283Z|00400|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 ovn-installed in OVS
+2027-01-01T15:41:55.283Z|00401|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 up in Southbound
+2027-01-01T15:41:55.635Z|00402|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:41:56.460Z|00403|binding|INFO|Releasing lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb from this chassis (sb_readonly=0)
+2027-01-01T15:41:56.460Z|00404|binding|INFO|Setting lport 7ced80ff-be62-4c0a-bf90-dea2b7dafccb down in Southbound
+2027-01-01T15:41:56.461Z|00405|binding|INFO|Removing iface tap7ced80ff-be ovn-installed in OVS
+2027-01-01T15:42:03.001Z|00406|binding|INFO|Claiming lport f6dba937-cbef-4567-9baa-ff9e6e3e565b for this chassis.
+2027-01-01T15:42:03.001Z|00407|binding|INFO|f6dba937-cbef-4567-9baa-ff9e6e3e565b: Claiming fa:16:3e:b3:04:a6 10.1.0.10
+2027-01-01T15:42:03.018Z|00408|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b ovn-installed in OVS
+2027-01-01T15:42:03.018Z|00409|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b up in Southbound
+2027-01-01T15:42:05.129Z|00410|binding|INFO|Claiming lport aa5d0665-85b4-4f62-8884-8e65497fdd4d for this chassis.
+2027-01-01T15:42:05.129Z|00411|binding|INFO|aa5d0665-85b4-4f62-8884-8e65497fdd4d: Claiming fa:16:3e:7e:00:bb 10.1.0.12
+2027-01-01T15:42:05.140Z|00412|binding|INFO|Setting lport aa5d0665-85b4-4f62-8884-8e65497fdd4d ovn-installed in OVS
+2027-01-01T15:42:05.140Z|00413|binding|INFO|Setting lport aa5d0665-85b4-4f62-8884-8e65497fdd4d up in Southbound
+2027-01-01T15:42:05.358Z|00065|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:56:fd:24 10.1.0.7
+2027-01-01T15:42:05.377Z|00066|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:56:fd:24 10.1.0.7
+2027-01-01T15:42:06.153Z|00414|binding|INFO|Releasing lport f6dba937-cbef-4567-9baa-ff9e6e3e565b from this chassis (sb_readonly=0)
+2027-01-01T15:42:06.153Z|00415|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b down in Southbound
+2027-01-01T15:42:06.154Z|00416|binding|INFO|Removing iface tapf6dba937-cb ovn-installed in OVS
+2027-01-01T15:42:06.864Z|00067|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:d7:9f:90 10.1.0.9
+2027-01-01T15:42:06.873Z|00068|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:d7:9f:90 10.1.0.9
+2027-01-01T15:42:09.561Z|00417|binding|INFO|Claiming lport f6dba937-cbef-4567-9baa-ff9e6e3e565b for this chassis.
+2027-01-01T15:42:09.561Z|00418|binding|INFO|f6dba937-cbef-4567-9baa-ff9e6e3e565b: Claiming fa:16:3e:b3:04:a6 10.1.0.10
+2027-01-01T15:42:09.567Z|00419|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b ovn-installed in OVS
+2027-01-01T15:42:09.567Z|00420|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b up in Southbound
+2027-01-01T15:42:11.987Z|00421|binding|INFO|Releasing lport aa5d0665-85b4-4f62-8884-8e65497fdd4d from this chassis (sb_readonly=0)
+2027-01-01T15:42:11.987Z|00422|binding|INFO|Setting lport aa5d0665-85b4-4f62-8884-8e65497fdd4d down in Southbound
+2027-01-01T15:42:11.988Z|00423|binding|INFO|Removing iface tapaa5d0665-85 ovn-installed in OVS
+2027-01-01T15:42:14.545Z|00424|binding|INFO|Releasing lport 85f11950-aca8-4aa3-b299-cc108f0f7f9d from this chassis (sb_readonly=0)
+2027-01-01T15:42:14.545Z|00425|binding|INFO|Setting lport 85f11950-aca8-4aa3-b299-cc108f0f7f9d down in Southbound
+2027-01-01T15:42:14.545Z|00426|binding|INFO|Removing iface tap85f11950-ac ovn-installed in OVS
+2027-01-01T15:42:15.722Z|00427|binding|INFO|Releasing lport f22d5773-72d1-4298-bbd5-ca6f1e407dda from this chassis (sb_readonly=0)
+2027-01-01T15:42:15.722Z|00428|binding|INFO|Setting lport f22d5773-72d1-4298-bbd5-ca6f1e407dda down in Southbound
+2027-01-01T15:42:15.723Z|00429|binding|INFO|Removing iface tapf22d5773-72 ovn-installed in OVS
+2027-01-01T15:42:16.976Z|00430|binding|INFO|Releasing lport 6d15cc49-4c2b-471b-a573-37910fce1ac2 from this chassis (sb_readonly=0)
+2027-01-01T15:42:16.976Z|00431|binding|INFO|Setting lport 6d15cc49-4c2b-471b-a573-37910fce1ac2 down in Southbound
+2027-01-01T15:42:16.977Z|00432|binding|INFO|Removing iface tap6d15cc49-4c ovn-installed in OVS
+2027-01-01T15:42:19.385Z|00433|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:42:19.385Z|00434|binding|INFO|Releasing lport b595419f-9b40-47c3-9a7f-3b33e305a146 from this chassis (sb_readonly=0)
+2027-01-01T15:42:21.092Z|00069|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:b3:04:a6 10.1.0.10
+2027-01-01T15:42:21.104Z|00070|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:b3:04:a6 10.1.0.10
+2027-01-01T15:42:21.446Z|00435|binding|INFO|Releasing lport c3026d38-e982-4415-921a-1469478a1010 from this chassis (sb_readonly=0)
+2027-01-01T15:42:21.446Z|00436|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 down in Southbound
+2027-01-01T15:42:21.448Z|00437|binding|INFO|Removing iface tapc3026d38-e9 ovn-installed in OVS
+2027-01-01T15:42:21.907Z|00438|binding|INFO|Claiming lport cr-lrp-944257db-c13c-4db3-a80c-b4b273a48178 for this chassis.
+2027-01-01T15:42:21.907Z|00439|binding|INFO|cr-lrp-944257db-c13c-4db3-a80c-b4b273a48178: Claiming fa:16:3e:57:82:88 172.24.5.114/24 2001:db8::1fb/64
+2027-01-01T15:42:21.913Z|00440|binding|INFO|Setting lport cr-lrp-944257db-c13c-4db3-a80c-b4b273a48178 up in Southbound
+2027-01-01T15:42:25.185Z|00441|binding|INFO|Claiming lport d9f0a016-d016-4961-85b2-b26af14964b2 for this chassis.
+2027-01-01T15:42:25.185Z|00442|binding|INFO|d9f0a016-d016-4961-85b2-b26af14964b2: Claiming fa:16:3e:6d:ef:46 10.1.0.9
+2027-01-01T15:42:25.190Z|00443|binding|INFO|Setting lport d9f0a016-d016-4961-85b2-b26af14964b2 ovn-installed in OVS
+2027-01-01T15:42:25.190Z|00444|binding|INFO|Setting lport d9f0a016-d016-4961-85b2-b26af14964b2 up in Southbound
+2027-01-01T15:42:25.435Z|00445|binding|INFO|Releasing lport 9d8e9116-6bf7-4da3-b1dc-67a08fec2b56 from this chassis (sb_readonly=0)
+2027-01-01T15:42:26.591Z|00446|binding|INFO|Claiming lport c3026d38-e982-4415-921a-1469478a1010 for this chassis.
+2027-01-01T15:42:26.591Z|00447|binding|INFO|c3026d38-e982-4415-921a-1469478a1010: Claiming fa:16:3e:d7:9f:90 10.1.0.9
+2027-01-01T15:42:26.597Z|00448|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 ovn-installed in OVS
+2027-01-01T15:42:26.597Z|00449|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 up in Southbound
+2027-01-01T15:42:26.911Z|00450|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:42:28.670Z|00451|binding|INFO|Claiming lport e152338e-3980-4752-8367-cd0ef7459775 for this chassis.
+2027-01-01T15:42:28.670Z|00452|binding|INFO|e152338e-3980-4752-8367-cd0ef7459775: Claiming fa:16:3e:5b:d5:2b 10.1.0.13
+2027-01-01T15:42:28.675Z|00453|binding|INFO|Setting lport e152338e-3980-4752-8367-cd0ef7459775 ovn-installed in OVS
+2027-01-01T15:42:28.675Z|00454|binding|INFO|Setting lport e152338e-3980-4752-8367-cd0ef7459775 up in Southbound
+2027-01-01T15:42:30.909Z|00455|binding|INFO|Releasing lport e152338e-3980-4752-8367-cd0ef7459775 from this chassis (sb_readonly=0)
+2027-01-01T15:42:30.909Z|00456|binding|INFO|Setting lport e152338e-3980-4752-8367-cd0ef7459775 down in Southbound
+2027-01-01T15:42:30.909Z|00457|binding|INFO|Removing iface tape152338e-39 ovn-installed in OVS
+2027-01-01T15:42:32.076Z|00458|binding|INFO|Releasing lport f6dba937-cbef-4567-9baa-ff9e6e3e565b from this chassis (sb_readonly=0)
+2027-01-01T15:42:32.076Z|00459|binding|INFO|Setting lport f6dba937-cbef-4567-9baa-ff9e6e3e565b down in Southbound
+2027-01-01T15:42:32.077Z|00460|binding|INFO|Removing iface tapf6dba937-cb ovn-installed in OVS
+2027-01-01T15:42:38.232Z|00071|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:d7:9f:90 10.1.0.9
+2027-01-01T15:42:38.306Z|00072|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:6d:ef:46 10.1.0.9
+2027-01-01T15:42:38.318Z|00073|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:6d:ef:46 10.1.0.9
+2027-01-01T15:42:38.817Z|00461|binding|INFO|Releasing lport b47e4a6e-0f9b-435e-a85f-939a90bed62e from this chassis (sb_readonly=0)
+2027-01-01T15:42:38.817Z|00462|binding|INFO|Setting lport b47e4a6e-0f9b-435e-a85f-939a90bed62e down in Southbound
+2027-01-01T15:42:38.818Z|00463|binding|INFO|Removing iface tapb47e4a6e-0f ovn-installed in OVS
+2027-01-01T15:42:41.800Z|00464|binding|INFO|Releasing lport 9d8e9116-6bf7-4da3-b1dc-67a08fec2b56 from this chassis (sb_readonly=0)
+2027-01-01T15:42:41.800Z|00465|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:42:42.281Z|00466|binding|INFO|Releasing lport d9f0a016-d016-4961-85b2-b26af14964b2 from this chassis (sb_readonly=0)
+2027-01-01T15:42:42.281Z|00467|binding|INFO|Setting lport d9f0a016-d016-4961-85b2-b26af14964b2 down in Southbound
+2027-01-01T15:42:42.281Z|00468|binding|INFO|Removing iface tapd9f0a016-d0 ovn-installed in OVS
+2027-01-01T15:42:44.088Z|00469|binding|INFO|Claiming lport cr-lrp-59e8e8c4-f239-436d-ab07-d43c964e6c7c for this chassis.
+2027-01-01T15:42:44.088Z|00470|binding|INFO|cr-lrp-59e8e8c4-f239-436d-ab07-d43c964e6c7c: Claiming fa:16:3e:31:70:c2 172.24.5.185/24 2001:db8::2a1/64
+2027-01-01T15:42:44.093Z|00471|binding|INFO|Setting lport cr-lrp-59e8e8c4-f239-436d-ab07-d43c964e6c7c up in Southbound
+2027-01-01T15:42:44.711Z|00472|binding|INFO|Releasing lport 953d0c7e-d264-45c0-b047-a0749c46d186 from this chassis (sb_readonly=0)
+2027-01-01T15:42:47.563Z|00473|binding|INFO|Claiming lport cr-lrp-34f08c2f-1bb9-4f23-b20d-6e106d7769b0 for this chassis.
+2027-01-01T15:42:47.563Z|00474|binding|INFO|cr-lrp-34f08c2f-1bb9-4f23-b20d-6e106d7769b0: Claiming fa:16:3e:75:b9:0d 172.24.5.230/24 2001:db8::1dd/64
+2027-01-01T15:42:47.568Z|00475|binding|INFO|Setting lport cr-lrp-34f08c2f-1bb9-4f23-b20d-6e106d7769b0 up in Southbound
+2027-01-01T15:42:47.951Z|00476|binding|INFO|Releasing lport c3026d38-e982-4415-921a-1469478a1010 from this chassis (sb_readonly=0)
+2027-01-01T15:42:47.952Z|00477|binding|INFO|Setting lport c3026d38-e982-4415-921a-1469478a1010 down in Southbound
+2027-01-01T15:42:47.953Z|00478|binding|INFO|Removing iface tapc3026d38-e9 ovn-installed in OVS
+2027-01-01T15:42:48.855Z|00479|binding|INFO|Claiming lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb for this chassis.
+2027-01-01T15:42:48.855Z|00480|binding|INFO|4569986f-65b9-46d6-a7f1-4c7c7b61d6bb: Claiming fa:16:3e:e3:55:32 10.1.0.12
+2027-01-01T15:42:48.860Z|00481|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb ovn-installed in OVS
+2027-01-01T15:42:48.860Z|00482|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb up in Southbound
+2027-01-01T15:42:49.146Z|00483|binding|INFO|Releasing lport c5a9b06c-d6b4-4247-9404-f05863105795 from this chassis (sb_readonly=0)
+2027-01-01T15:42:51.151Z|00484|binding|INFO|Claiming lport 9010362b-66e4-4fb7-951d-0e10da757375 for this chassis.
+2027-01-01T15:42:51.151Z|00485|binding|INFO|9010362b-66e4-4fb7-951d-0e10da757375: Claiming fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:42:51.159Z|00486|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 ovn-installed in OVS
+2027-01-01T15:42:51.159Z|00487|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 up in Southbound
+2027-01-01T15:42:51.402Z|00488|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:42:53.534Z|00489|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:42:53.534Z|00490|binding|INFO|Releasing lport c5a9b06c-d6b4-4247-9404-f05863105795 from this chassis (sb_readonly=0)
+2027-01-01T15:42:55.850Z|00491|binding|INFO|Claiming lport cr-lrp-e2e27b84-9a6b-4376-8e20-212ba8aac667 for this chassis.
+2027-01-01T15:42:55.850Z|00492|binding|INFO|cr-lrp-e2e27b84-9a6b-4376-8e20-212ba8aac667: Claiming fa:16:3e:87:71:2e 172.24.5.17/24 2001:db8::44/64
+2027-01-01T15:42:55.855Z|00493|binding|INFO|Setting lport cr-lrp-e2e27b84-9a6b-4376-8e20-212ba8aac667 up in Southbound
+2027-01-01T15:42:59.600Z|00494|binding|INFO|Claiming lport 6e909713-4ae4-4344-bfab-6dd63c271cdb for this chassis.
+2027-01-01T15:42:59.600Z|00495|binding|INFO|6e909713-4ae4-4344-bfab-6dd63c271cdb: Claiming fa:16:3e:c1:1b:1e 10.1.0.3
+2027-01-01T15:42:59.607Z|00496|binding|INFO|Setting lport 6e909713-4ae4-4344-bfab-6dd63c271cdb ovn-installed in OVS
+2027-01-01T15:42:59.608Z|00497|binding|INFO|Setting lport 6e909713-4ae4-4344-bfab-6dd63c271cdb up in Southbound
+2027-01-01T15:42:59.912Z|00498|binding|INFO|Releasing lport db9edaae-673e-4799-817a-3942b32e53a8 from this chassis (sb_readonly=0)
+2027-01-01T15:43:02.037Z|00074|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:e3:55:32 10.1.0.12
+2027-01-01T15:43:02.046Z|00075|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:e3:55:32 10.1.0.12
+2027-01-01T15:43:04.347Z|00076|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:43:04.356Z|00077|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:43:05.917Z|00499|binding|INFO|Claiming lport cr-lrp-6f071510-e49f-4191-9736-40f1c706f39d for this chassis.
+2027-01-01T15:43:05.917Z|00500|binding|INFO|cr-lrp-6f071510-e49f-4191-9736-40f1c706f39d: Claiming fa:16:3e:39:e8:1a 172.24.5.49/24 2001:db8::6b/64
+2027-01-01T15:43:05.922Z|00501|binding|INFO|Setting lport cr-lrp-6f071510-e49f-4191-9736-40f1c706f39d up in Southbound
+2027-01-01T15:43:08.678Z|00502|binding|INFO|Claiming lport cr-lrp-caa254c6-e686-4ed0-a8ea-ed06b368aa1b for this chassis.
+2027-01-01T15:43:08.678Z|00503|binding|INFO|cr-lrp-caa254c6-e686-4ed0-a8ea-ed06b368aa1b: Claiming fa:16:3e:82:a5:04 172.24.5.214/24 2001:db8::1b6/64
+2027-01-01T15:43:08.683Z|00504|binding|INFO|Setting lport cr-lrp-caa254c6-e686-4ed0-a8ea-ed06b368aa1b up in Southbound
+2027-01-01T15:43:12.669Z|00078|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:c1:1b:1e 10.1.0.3
+2027-01-01T15:43:12.686Z|00079|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:c1:1b:1e 10.1.0.3
+2027-01-01T15:43:13.317Z|00505|binding|INFO|Claiming lport 882c313e-26ef-429b-884d-9b0157906a6f for this chassis.
+2027-01-01T15:43:13.318Z|00506|binding|INFO|882c313e-26ef-429b-884d-9b0157906a6f: Claiming fa:16:3e:61:05:8a 10.1.0.8
+2027-01-01T15:43:13.326Z|00507|binding|INFO|Setting lport 882c313e-26ef-429b-884d-9b0157906a6f ovn-installed in OVS
+2027-01-01T15:43:13.326Z|00508|binding|INFO|Setting lport 882c313e-26ef-429b-884d-9b0157906a6f up in Southbound
+2027-01-01T15:43:13.607Z|00509|binding|INFO|Releasing lport 9dae55f4-9f20-4c36-a8cb-512e65096a63 from this chassis (sb_readonly=0)
+2027-01-01T15:43:20.421Z|00510|binding|INFO|Releasing lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb from this chassis (sb_readonly=0)
+2027-01-01T15:43:20.421Z|00511|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb down in Southbound
+2027-01-01T15:43:20.422Z|00512|binding|INFO|Removing iface tap4569986f-65 ovn-installed in OVS
+2027-01-01T15:43:25.213Z|00080|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:61:05:8a 10.1.0.8
+2027-01-01T15:43:25.222Z|00081|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:61:05:8a 10.1.0.8
+2027-01-01T15:43:27.333Z|00513|binding|INFO|Releasing lport 9010362b-66e4-4fb7-951d-0e10da757375 from this chassis (sb_readonly=0)
+2027-01-01T15:43:27.333Z|00514|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 down in Southbound
+2027-01-01T15:43:27.333Z|00515|binding|INFO|Removing iface tap9010362b-66 ovn-installed in OVS
+2027-01-01T15:43:29.018Z|00516|binding|INFO|Claiming lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb for this chassis.
+2027-01-01T15:43:29.018Z|00517|binding|INFO|4569986f-65b9-46d6-a7f1-4c7c7b61d6bb: Claiming fa:16:3e:e3:55:32 10.1.0.12
+2027-01-01T15:43:29.027Z|00518|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb ovn-installed in OVS
+2027-01-01T15:43:29.027Z|00519|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb up in Southbound
+2027-01-01T15:43:29.274Z|00520|binding|INFO|Releasing lport c5a9b06c-d6b4-4247-9404-f05863105795 from this chassis (sb_readonly=0)
+2027-01-01T15:43:31.041Z|00521|binding|INFO|Releasing lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb from this chassis (sb_readonly=0)
+2027-01-01T15:43:31.041Z|00522|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb down in Southbound
+2027-01-01T15:43:31.042Z|00523|binding|INFO|Removing iface tap4569986f-65 ovn-installed in OVS
+2027-01-01T15:43:33.997Z|00524|binding|INFO|Claiming lport 95780b7d-087a-4c53-8702-fa81eb3ceee3 for this chassis.
+2027-01-01T15:43:33.997Z|00525|binding|INFO|95780b7d-087a-4c53-8702-fa81eb3ceee3: Claiming fa:16:3e:64:9a:f4 10.1.0.14
+2027-01-01T15:43:34.004Z|00526|binding|INFO|Setting lport 95780b7d-087a-4c53-8702-fa81eb3ceee3 ovn-installed in OVS
+2027-01-01T15:43:34.004Z|00527|binding|INFO|Setting lport 95780b7d-087a-4c53-8702-fa81eb3ceee3 up in Southbound
+2027-01-01T15:43:39.757Z|00528|binding|INFO|Claiming lport 9010362b-66e4-4fb7-951d-0e10da757375 for this chassis.
+2027-01-01T15:43:39.757Z|00529|binding|INFO|9010362b-66e4-4fb7-951d-0e10da757375: Claiming fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:43:39.764Z|00530|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 ovn-installed in OVS
+2027-01-01T15:43:39.764Z|00531|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 up in Southbound
+2027-01-01T15:43:40.059Z|00532|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:43:41.500Z|00533|binding|INFO|Claiming lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb for this chassis.
+2027-01-01T15:43:41.500Z|00534|binding|INFO|4569986f-65b9-46d6-a7f1-4c7c7b61d6bb: Claiming fa:16:3e:e3:55:32 10.1.0.12
+2027-01-01T15:43:41.506Z|00535|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb ovn-installed in OVS
+2027-01-01T15:43:41.506Z|00536|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb up in Southbound
+2027-01-01T15:43:41.773Z|00537|binding|INFO|Releasing lport c5a9b06c-d6b4-4247-9404-f05863105795 from this chassis (sb_readonly=0)
+2027-01-01T15:43:43.198Z|00538|binding|INFO|Releasing lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb from this chassis (sb_readonly=0)
+2027-01-01T15:43:43.198Z|00539|binding|INFO|Setting lport 4569986f-65b9-46d6-a7f1-4c7c7b61d6bb down in Southbound
+2027-01-01T15:43:43.198Z|00540|binding|INFO|Removing iface tap4569986f-65 ovn-installed in OVS
+2027-01-01T15:43:46.851Z|00082|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:64:9a:f4 10.1.0.14
+2027-01-01T15:43:46.859Z|00083|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:64:9a:f4 10.1.0.14
+2027-01-01T15:43:49.388Z|00541|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:43:49.388Z|00542|binding|INFO|Releasing lport db9edaae-673e-4799-817a-3942b32e53a8 from this chassis (sb_readonly=0)
+2027-01-01T15:43:49.388Z|00543|binding|INFO|Releasing lport 9dae55f4-9f20-4c36-a8cb-512e65096a63 from this chassis (sb_readonly=0)
+2027-01-01T15:43:49.549Z|00084|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:44:02.476Z|00544|binding|INFO|Releasing lport 95780b7d-087a-4c53-8702-fa81eb3ceee3 from this chassis (sb_readonly=0)
+2027-01-01T15:44:02.476Z|00545|binding|INFO|Setting lport 95780b7d-087a-4c53-8702-fa81eb3ceee3 down in Southbound
+2027-01-01T15:44:02.477Z|00546|binding|INFO|Removing iface tap95780b7d-08 ovn-installed in OVS
+2027-01-01T15:44:07.884Z|00547|binding|INFO|Releasing lport 882c313e-26ef-429b-884d-9b0157906a6f from this chassis (sb_readonly=0)
+2027-01-01T15:44:07.884Z|00548|binding|INFO|Setting lport 882c313e-26ef-429b-884d-9b0157906a6f down in Southbound
+2027-01-01T15:44:07.884Z|00549|binding|INFO|Removing iface tap882c313e-26 ovn-installed in OVS
+2027-01-01T15:44:09.167Z|00550|binding|INFO|Releasing lport 9010362b-66e4-4fb7-951d-0e10da757375 from this chassis (sb_readonly=0)
+2027-01-01T15:44:09.167Z|00551|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 down in Southbound
+2027-01-01T15:44:09.168Z|00552|binding|INFO|Removing iface tap9010362b-66 ovn-installed in OVS
+2027-01-01T15:44:09.234Z|00553|binding|INFO|Releasing lport 6e909713-4ae4-4344-bfab-6dd63c271cdb from this chassis (sb_readonly=0)
+2027-01-01T15:44:09.234Z|00554|binding|INFO|Setting lport 6e909713-4ae4-4344-bfab-6dd63c271cdb down in Southbound
+2027-01-01T15:44:09.235Z|00555|binding|INFO|Removing iface tap6e909713-4a ovn-installed in OVS
+2027-01-01T15:44:09.673Z|00556|binding|INFO|Claiming lport 9010362b-66e4-4fb7-951d-0e10da757375 for this chassis.
+2027-01-01T15:44:09.673Z|00557|binding|INFO|9010362b-66e4-4fb7-951d-0e10da757375: Claiming fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:44:09.684Z|00558|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 ovn-installed in OVS
+2027-01-01T15:44:09.684Z|00559|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 up in Southbound
+2027-01-01T15:44:09.918Z|00560|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:44:11.590Z|00561|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:44:13.362Z|00562|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:44:14.730Z|00563|binding|INFO|Claiming lport d17cb877-01de-4e5e-aed6-8a7e0733d4cc for this chassis.
+2027-01-01T15:44:14.730Z|00564|binding|INFO|d17cb877-01de-4e5e-aed6-8a7e0733d4cc: Claiming fa:16:3e:a3:7d:51 10.1.0.14
+2027-01-01T15:44:14.737Z|00565|binding|INFO|Setting lport d17cb877-01de-4e5e-aed6-8a7e0733d4cc ovn-installed in OVS
+2027-01-01T15:44:14.737Z|00566|binding|INFO|Setting lport d17cb877-01de-4e5e-aed6-8a7e0733d4cc up in Southbound
+2027-01-01T15:44:14.987Z|00567|binding|INFO|Releasing lport db9edaae-673e-4799-817a-3942b32e53a8 from this chassis (sb_readonly=0)
+2027-01-01T15:44:20.929Z|00085|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:09:5d:fd 10.1.0.6
+2027-01-01T15:44:28.041Z|00086|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:a3:7d:51 10.1.0.14
+2027-01-01T15:44:28.051Z|00087|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:a3:7d:51 10.1.0.14
+2027-01-01T15:44:30.352Z|00568|binding|INFO|Releasing lport 9010362b-66e4-4fb7-951d-0e10da757375 from this chassis (sb_readonly=0)
+2027-01-01T15:44:30.352Z|00569|binding|INFO|Setting lport 9010362b-66e4-4fb7-951d-0e10da757375 down in Southbound
+2027-01-01T15:44:30.353Z|00570|binding|INFO|Removing iface tap9010362b-66 ovn-installed in OVS
+2027-01-01T15:44:33.788Z|00571|binding|INFO|Claiming lport b81b46d2-54f0-40f9-9c4a-470f04844f38 for this chassis.
+2027-01-01T15:44:33.788Z|00572|binding|INFO|b81b46d2-54f0-40f9-9c4a-470f04844f38: Claiming fa:16:3e:b3:0c:c2 10.1.0.8
+2027-01-01T15:44:33.798Z|00573|binding|INFO|Setting lport b81b46d2-54f0-40f9-9c4a-470f04844f38 ovn-installed in OVS
+2027-01-01T15:44:33.798Z|00574|binding|INFO|Setting lport b81b46d2-54f0-40f9-9c4a-470f04844f38 up in Southbound
+2027-01-01T15:44:34.031Z|00575|binding|INFO|Releasing lport 52e18e1d-5803-4ef7-bb08-5be5dbcd8f2a from this chassis (sb_readonly=0)
+2027-01-01T15:44:44.127Z|00576|binding|INFO|Claiming lport cr-lrp-52911262-5dde-4669-af4f-1d147c53ff30 for this chassis.
+2027-01-01T15:44:44.127Z|00577|binding|INFO|cr-lrp-52911262-5dde-4669-af4f-1d147c53ff30: Claiming fa:16:3e:f9:f2:35 172.24.5.34/24 2001:db8::254/64
+2027-01-01T15:44:44.135Z|00578|binding|INFO|Setting lport cr-lrp-52911262-5dde-4669-af4f-1d147c53ff30 up in Southbound
+2027-01-01T15:44:45.827Z|00579|binding|INFO|Releasing lport d17cb877-01de-4e5e-aed6-8a7e0733d4cc from this chassis (sb_readonly=0)
+2027-01-01T15:44:45.827Z|00580|binding|INFO|Setting lport d17cb877-01de-4e5e-aed6-8a7e0733d4cc down in Southbound
+2027-01-01T15:44:45.828Z|00581|binding|INFO|Removing iface tapd17cb877-01 ovn-installed in OVS
+2027-01-01T15:44:46.858Z|00088|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:b3:0c:c2 10.1.0.8
+2027-01-01T15:44:46.870Z|00089|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:b3:0c:c2 10.1.0.8
+2027-01-01T15:44:49.102Z|00582|binding|INFO|Claiming lport db2561b1-ccd9-4e09-bdaf-b480b31b3f64 for this chassis.
+2027-01-01T15:44:49.102Z|00583|binding|INFO|db2561b1-ccd9-4e09-bdaf-b480b31b3f64: Claiming fa:16:3e:e2:91:ab 10.1.0.13
+2027-01-01T15:44:49.105Z|00584|binding|INFO|Setting lport db2561b1-ccd9-4e09-bdaf-b480b31b3f64 ovn-installed in OVS
+2027-01-01T15:44:49.105Z|00585|binding|INFO|Setting lport db2561b1-ccd9-4e09-bdaf-b480b31b3f64 up in Southbound
+2027-01-01T15:44:49.399Z|00586|binding|INFO|Releasing lport db9edaae-673e-4799-817a-3942b32e53a8 from this chassis (sb_readonly=0)
+2027-01-01T15:44:51.119Z|00587|binding|INFO|Claiming lport 440d1bd2-774b-4365-9fa9-98f485a04f6c for this chassis.
+2027-01-01T15:44:51.119Z|00588|binding|INFO|440d1bd2-774b-4365-9fa9-98f485a04f6c: Claiming fa:16:3e:d8:4e:ef 10.1.0.7
+2027-01-01T15:44:51.127Z|00589|binding|INFO|Setting lport 440d1bd2-774b-4365-9fa9-98f485a04f6c ovn-installed in OVS
+2027-01-01T15:44:51.127Z|00590|binding|INFO|Setting lport 440d1bd2-774b-4365-9fa9-98f485a04f6c up in Southbound
+2027-01-01T15:44:51.380Z|00591|binding|INFO|Releasing lport 4d021464-3723-4406-80d9-69da7a96ffa2 from this chassis (sb_readonly=0)
+2027-01-01T15:44:51.743Z|00592|binding|INFO|Claiming lport cr-lrp-2fb4a922-0a31-4000-b35b-2a476eba7aca for this chassis.
+2027-01-01T15:44:51.743Z|00593|binding|INFO|cr-lrp-2fb4a922-0a31-4000-b35b-2a476eba7aca: Claiming fa:16:3e:5f:88:e0 172.24.5.193/24 2001:db8::255/64
+2027-01-01T15:44:51.747Z|00594|binding|INFO|Setting lport cr-lrp-2fb4a922-0a31-4000-b35b-2a476eba7aca up in Southbound
+2027-01-01T15:44:54.533Z|00595|binding|INFO|Claiming lport cr-lrp-a942b2b3-a95d-4104-8012-d1df67b19fbc for this chassis.
+2027-01-01T15:44:54.533Z|00596|binding|INFO|cr-lrp-a942b2b3-a95d-4104-8012-d1df67b19fbc: Claiming fa:16:3e:ce:48:a9 172.24.5.206/24 2001:db8::287/64
+2027-01-01T15:44:54.543Z|00597|binding|INFO|Setting lport cr-lrp-a942b2b3-a95d-4104-8012-d1df67b19fbc up in Southbound
+2027-01-01T15:44:58.439Z|00598|binding|INFO|Claiming lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd for this chassis.
+2027-01-01T15:44:58.439Z|00599|binding|INFO|2a04a6b9-84bd-421a-a2f9-41f409d035cd: Claiming fa:16:3e:52:9a:f0 10.1.0.8
+2027-01-01T15:44:58.444Z|00600|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd ovn-installed in OVS
+2027-01-01T15:44:58.444Z|00601|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd up in Southbound
+2027-01-01T15:44:58.752Z|00602|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:45:01.718Z|00090|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:e2:91:ab 10.1.0.13
+2027-01-01T15:45:01.728Z|00091|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:e2:91:ab 10.1.0.13
+2027-01-01T15:45:05.952Z|00092|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:d8:4e:ef 10.1.0.7
+2027-01-01T15:45:05.961Z|00093|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:d8:4e:ef 10.1.0.7
+2027-01-01T15:45:10.173Z|00094|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:52:9a:f0 10.1.0.8
+2027-01-01T15:45:10.181Z|00095|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:52:9a:f0 10.1.0.8
+2027-01-01T15:45:15.415Z|00603|binding|INFO|Releasing lport b81b46d2-54f0-40f9-9c4a-470f04844f38 from this chassis (sb_readonly=0)
+2027-01-01T15:45:15.415Z|00604|binding|INFO|Setting lport b81b46d2-54f0-40f9-9c4a-470f04844f38 down in Southbound
+2027-01-01T15:45:15.416Z|00605|binding|INFO|Removing iface tapb81b46d2-54 ovn-installed in OVS
+2027-01-01T15:45:19.345Z|00606|binding|INFO|Releasing lport db2561b1-ccd9-4e09-bdaf-b480b31b3f64 from this chassis (sb_readonly=0)
+2027-01-01T15:45:19.345Z|00607|binding|INFO|Setting lport db2561b1-ccd9-4e09-bdaf-b480b31b3f64 down in Southbound
+2027-01-01T15:45:19.346Z|00608|binding|INFO|Removing iface tapdb2561b1-cc ovn-installed in OVS
+2027-01-01T15:45:22.276Z|00609|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:45:22.276Z|00610|binding|INFO|Releasing lport 4d021464-3723-4406-80d9-69da7a96ffa2 from this chassis (sb_readonly=0)
+2027-01-01T15:45:25.410Z|00611|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:45:25.410Z|00612|binding|INFO|Releasing lport 4d021464-3723-4406-80d9-69da7a96ffa2 from this chassis (sb_readonly=0)
+2027-01-01T15:45:29.012Z|00613|binding|INFO|Releasing lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd from this chassis (sb_readonly=0)
+2027-01-01T15:45:29.012Z|00614|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd down in Southbound
+2027-01-01T15:45:29.013Z|00615|binding|INFO|Removing iface tap2a04a6b9-84 ovn-installed in OVS
+2027-01-01T15:45:31.637Z|00616|binding|INFO|Releasing lport 440d1bd2-774b-4365-9fa9-98f485a04f6c from this chassis (sb_readonly=0)
+2027-01-01T15:45:31.637Z|00617|binding|INFO|Setting lport 440d1bd2-774b-4365-9fa9-98f485a04f6c down in Southbound
+2027-01-01T15:45:31.638Z|00618|binding|INFO|Removing iface tap440d1bd2-77 ovn-installed in OVS
+2027-01-01T15:45:33.661Z|00619|binding|INFO|Claiming lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd for this chassis.
+2027-01-01T15:45:33.661Z|00620|binding|INFO|2a04a6b9-84bd-421a-a2f9-41f409d035cd: Claiming fa:16:3e:52:9a:f0 10.1.0.8
+2027-01-01T15:45:33.665Z|00621|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd ovn-installed in OVS
+2027-01-01T15:45:33.666Z|00622|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd up in Southbound
+2027-01-01T15:45:33.930Z|00623|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:45:38.314Z|00624|binding|INFO|Claiming lport f3ec834a-a652-404a-9e34-f89374aab038 for this chassis.
+2027-01-01T15:45:38.314Z|00625|binding|INFO|f3ec834a-a652-404a-9e34-f89374aab038: Claiming fa:16:3e:2a:e2:f9 192.168.233.59
+2027-01-01T15:45:38.330Z|00626|binding|INFO|Setting lport f3ec834a-a652-404a-9e34-f89374aab038 ovn-installed in OVS
+2027-01-01T15:45:38.330Z|00627|binding|INFO|Setting lport f3ec834a-a652-404a-9e34-f89374aab038 up in Southbound
+2027-01-01T15:45:38.572Z|00628|binding|INFO|Releasing lport edecc070-4183-4d74-a25f-5867f8d7b5ba from this chassis (sb_readonly=0)
+2027-01-01T15:45:41.723Z|00629|binding|INFO|Claiming lport ca533b27-f245-4803-89a9-9ccf267c8bfe for this chassis.
+2027-01-01T15:45:41.723Z|00630|binding|INFO|ca533b27-f245-4803-89a9-9ccf267c8bfe: Claiming fa:16:3e:bc:4f:26 10.1.0.9
+2027-01-01T15:45:41.731Z|00631|binding|INFO|Setting lport ca533b27-f245-4803-89a9-9ccf267c8bfe up in Southbound
+2027-01-01T15:45:41.733Z|00632|binding|INFO|Setting lport ca533b27-f245-4803-89a9-9ccf267c8bfe ovn-installed in OVS
+2027-01-01T15:45:41.969Z|00633|binding|INFO|Releasing lport 4d021464-3723-4406-80d9-69da7a96ffa2 from this chassis (sb_readonly=0)
+2027-01-01T15:45:45.339Z|00096|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:52:9a:f0 10.1.0.8
+2027-01-01T15:45:45.365Z|00634|binding|INFO|Releasing lport f3ec834a-a652-404a-9e34-f89374aab038 from this chassis (sb_readonly=0)
+2027-01-01T15:45:45.365Z|00635|binding|INFO|Setting lport f3ec834a-a652-404a-9e34-f89374aab038 down in Southbound
+2027-01-01T15:45:45.366Z|00636|binding|INFO|Removing iface tapf3ec834a-a6 ovn-installed in OVS
+2027-01-01T15:45:55.873Z|00097|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:bc:4f:26 10.1.0.9
+2027-01-01T15:45:55.882Z|00098|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:bc:4f:26 10.1.0.9
+2027-01-01T15:45:57.759Z|00637|binding|INFO|Releasing lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd from this chassis (sb_readonly=0)
+2027-01-01T15:45:57.759Z|00638|binding|INFO|Setting lport 2a04a6b9-84bd-421a-a2f9-41f409d035cd down in Southbound
+2027-01-01T15:45:57.761Z|00639|binding|INFO|Removing iface tap2a04a6b9-84 ovn-installed in OVS
+2027-01-01T15:46:01.051Z|00640|binding|INFO|Claiming lport cdc9f397-9563-4963-8697-968d7b7a023b for this chassis.
+2027-01-01T15:46:01.051Z|00641|binding|INFO|cdc9f397-9563-4963-8697-968d7b7a023b: Claiming fa:16:3e:00:a2:3f 10.1.0.4
+2027-01-01T15:46:01.059Z|00642|binding|INFO|Setting lport cdc9f397-9563-4963-8697-968d7b7a023b ovn-installed in OVS
+2027-01-01T15:46:01.059Z|00643|binding|INFO|Setting lport cdc9f397-9563-4963-8697-968d7b7a023b up in Southbound
+2027-01-01T15:46:01.323Z|00644|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:46:09.075Z|00645|binding|INFO|Claiming lport cr-lrp-f4fc1449-47d3-4f4b-a3c3-26958218485a for this chassis.
+2027-01-01T15:46:09.075Z|00646|binding|INFO|cr-lrp-f4fc1449-47d3-4f4b-a3c3-26958218485a: Claiming fa:16:3e:91:7f:6f 172.24.5.127/24 2001:db8::30b/64
+2027-01-01T15:46:09.081Z|00647|binding|INFO|Setting lport cr-lrp-f4fc1449-47d3-4f4b-a3c3-26958218485a up in Southbound
+2027-01-01T15:46:11.959Z|00648|binding|INFO|Claiming lport cr-lrp-e18ea8c0-efba-411c-8a21-eac671d55301 for this chassis.
+2027-01-01T15:46:11.959Z|00649|binding|INFO|cr-lrp-e18ea8c0-efba-411c-8a21-eac671d55301: Claiming fa:16:3e:b6:58:dd 172.24.5.77/24 2001:db8::1d5/64
+2027-01-01T15:46:11.969Z|00650|binding|INFO|Setting lport cr-lrp-e18ea8c0-efba-411c-8a21-eac671d55301 up in Southbound
+2027-01-01T15:46:14.309Z|00099|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:00:a2:3f 10.1.0.4
+2027-01-01T15:46:14.319Z|00100|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:00:a2:3f 10.1.0.4
+2027-01-01T15:46:14.791Z|00651|binding|INFO|Claiming lport c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3 for this chassis.
+2027-01-01T15:46:14.791Z|00652|binding|INFO|c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3: Claiming fa:16:3e:7f:1d:b3 10.1.0.12
+2027-01-01T15:46:14.800Z|00653|binding|INFO|Setting lport c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3 ovn-installed in OVS
+2027-01-01T15:46:14.800Z|00654|binding|INFO|Setting lport c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3 up in Southbound
+2027-01-01T15:46:15.077Z|00655|binding|INFO|Releasing lport 842319d4-f297-4111-83b9-1561ba879fdc from this chassis (sb_readonly=0)
+2027-01-01T15:46:19.999Z|00656|binding|INFO|Releasing lport c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3 from this chassis (sb_readonly=0)
+2027-01-01T15:46:19.999Z|00657|binding|INFO|Setting lport c0e97e35-7c9e-47ee-8eb8-f0de3ea217b3 down in Southbound
+2027-01-01T15:46:20.000Z|00658|binding|INFO|Removing iface tapc0e97e35-7c ovn-installed in OVS
+2027-01-01T15:46:24.228Z|00659|binding|INFO|Releasing lport ca533b27-f245-4803-89a9-9ccf267c8bfe from this chassis (sb_readonly=0)
+2027-01-01T15:46:24.228Z|00660|binding|INFO|Setting lport ca533b27-f245-4803-89a9-9ccf267c8bfe down in Southbound
+2027-01-01T15:46:24.228Z|00661|binding|INFO|Removing iface tapca533b27-f2 ovn-installed in OVS
+2027-01-01T15:46:33.996Z|00662|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:46:35.899Z|00663|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:46:45.139Z|00101|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:00:a2:3f 10.1.0.4
+2027-01-01T15:46:49.030Z|00664|binding|INFO|Releasing lport 84ec947b-a558-45c3-ac7e-49be56ec7f48 from this chassis (sb_readonly=0)
+2027-01-01T15:46:49.518Z|00665|binding|INFO|Claiming lport cr-lrp-5dad3aa7-76fb-42a6-9a28-04157f18e455 for this chassis.
+2027-01-01T15:46:49.518Z|00666|binding|INFO|cr-lrp-5dad3aa7-76fb-42a6-9a28-04157f18e455: Claiming fa:16:3e:de:d3:9c 172.24.5.238/24 2001:db8::26c/64
+2027-01-01T15:46:49.522Z|00667|binding|INFO|Setting lport cr-lrp-5dad3aa7-76fb-42a6-9a28-04157f18e455 up in Southbound
+2027-01-01T15:46:51.943Z|00668|binding|INFO|Claiming lport cr-lrp-f7575910-87a5-4a93-b497-0c1f446fade7 for this chassis.
+2027-01-01T15:46:51.943Z|00669|binding|INFO|cr-lrp-f7575910-87a5-4a93-b497-0c1f446fade7: Claiming fa:16:3e:e0:fd:6e 172.24.5.41/24 2001:db8::3dc/64
+2027-01-01T15:46:51.950Z|00670|binding|INFO|Setting lport cr-lrp-f7575910-87a5-4a93-b497-0c1f446fade7 up in Southbound
+2027-01-01T15:46:54.486Z|00671|binding|INFO|Claiming lport 2d9d302f-cde0-46c0-85ec-ed2038add7fb for this chassis.
+2027-01-01T15:46:54.486Z|00672|binding|INFO|2d9d302f-cde0-46c0-85ec-ed2038add7fb: Claiming fa:16:3e:02:33:fc 10.1.0.11
+2027-01-01T15:46:54.492Z|00673|binding|INFO|Setting lport 2d9d302f-cde0-46c0-85ec-ed2038add7fb ovn-installed in OVS
+2027-01-01T15:46:54.492Z|00674|binding|INFO|Setting lport 2d9d302f-cde0-46c0-85ec-ed2038add7fb up in Southbound
+2027-01-01T15:46:54.770Z|00675|binding|INFO|Releasing lport 035567e9-4f1c-475c-9390-b816529c189b from this chassis (sb_readonly=0)
+2027-01-01T15:46:55.071Z|00676|binding|INFO|Claiming lport cr-lrp-74560e39-ab40-4979-874a-67594ecd8fa8 for this chassis.
+2027-01-01T15:46:55.071Z|00677|binding|INFO|cr-lrp-74560e39-ab40-4979-874a-67594ecd8fa8: Claiming fa:16:3e:52:01:5b 172.24.5.121/24 2001:db8::194/64
+2027-01-01T15:46:55.077Z|00678|binding|INFO|Setting lport cr-lrp-74560e39-ab40-4979-874a-67594ecd8fa8 up in Southbound
+2027-01-01T15:46:57.793Z|00679|binding|INFO|Claiming lport 82dd9132-98c9-454a-9e7d-7c575516cc58 for this chassis.
+2027-01-01T15:46:57.794Z|00680|binding|INFO|82dd9132-98c9-454a-9e7d-7c575516cc58: Claiming fa:16:3e:fb:6f:e0 192.168.233.97
+2027-01-01T15:46:57.808Z|00681|binding|INFO|Setting lport 82dd9132-98c9-454a-9e7d-7c575516cc58 up in Southbound
+2027-01-01T15:46:57.810Z|00682|binding|INFO|Setting lport 82dd9132-98c9-454a-9e7d-7c575516cc58 ovn-installed in OVS
+2027-01-01T15:46:58.084Z|00683|binding|INFO|Releasing lport 2d9d302f-cde0-46c0-85ec-ed2038add7fb from this chassis (sb_readonly=0)
+2027-01-01T15:46:58.084Z|00684|binding|INFO|Setting lport 2d9d302f-cde0-46c0-85ec-ed2038add7fb down in Southbound
+2027-01-01T15:46:58.086Z|00685|binding|INFO|Removing iface tap2d9d302f-cd ovn-installed in OVS
+2027-01-01T15:46:58.115Z|00686|binding|INFO|Releasing lport edecc070-4183-4d74-a25f-5867f8d7b5ba from this chassis (sb_readonly=0)
+2027-01-01T15:46:58.954Z|00687|binding|INFO|Releasing lport 82dd9132-98c9-454a-9e7d-7c575516cc58 from this chassis (sb_readonly=0)
+2027-01-01T15:46:58.954Z|00688|binding|INFO|Setting lport 82dd9132-98c9-454a-9e7d-7c575516cc58 down in Southbound
+2027-01-01T15:46:58.955Z|00689|binding|INFO|Removing iface tap82dd9132-98 ovn-installed in OVS
+2027-01-01T15:46:59.752Z|00690|binding|INFO|Claiming lport c28b7011-d07f-4f27-aa05-b78811d8dcf0 for this chassis.
+2027-01-01T15:46:59.752Z|00691|binding|INFO|c28b7011-d07f-4f27-aa05-b78811d8dcf0: Claiming fa:16:3e:a0:bf:be 10.1.0.6
+2027-01-01T15:46:59.758Z|00692|binding|INFO|Setting lport c28b7011-d07f-4f27-aa05-b78811d8dcf0 ovn-installed in OVS
+2027-01-01T15:46:59.758Z|00693|binding|INFO|Setting lport c28b7011-d07f-4f27-aa05-b78811d8dcf0 up in Southbound
+2027-01-01T15:47:00.059Z|00694|binding|INFO|Releasing lport 40954fd3-619d-4b24-9132-77c2c3960dc8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:00.533Z|00695|binding|INFO|Releasing lport cdc9f397-9563-4963-8697-968d7b7a023b from this chassis (sb_readonly=0)
+2027-01-01T15:47:00.533Z|00696|binding|INFO|Setting lport cdc9f397-9563-4963-8697-968d7b7a023b down in Southbound
+2027-01-01T15:47:00.533Z|00697|binding|INFO|Removing iface tapcdc9f397-95 ovn-installed in OVS
+2027-01-01T15:47:00.871Z|00698|binding|INFO|Claiming lport 0ac25b6b-7364-4201-9816-7338f2fc186a for this chassis.
+2027-01-01T15:47:00.871Z|00699|binding|INFO|0ac25b6b-7364-4201-9816-7338f2fc186a: Claiming fa:16:3e:a8:a3:00 10.1.0.3
+2027-01-01T15:47:00.876Z|00700|binding|INFO|Setting lport 0ac25b6b-7364-4201-9816-7338f2fc186a ovn-installed in OVS
+2027-01-01T15:47:00.876Z|00701|binding|INFO|Setting lport 0ac25b6b-7364-4201-9816-7338f2fc186a up in Southbound
+2027-01-01T15:47:01.266Z|00702|binding|INFO|Releasing lport 035567e9-4f1c-475c-9390-b816529c189b from this chassis (sb_readonly=0)
+2027-01-01T15:47:02.999Z|00703|binding|INFO|Releasing lport 40954fd3-619d-4b24-9132-77c2c3960dc8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:02.999Z|00704|binding|INFO|Releasing lport 035567e9-4f1c-475c-9390-b816529c189b from this chassis (sb_readonly=0)
+2027-01-01T15:47:03.408Z|00705|binding|INFO|Releasing lport 0ac25b6b-7364-4201-9816-7338f2fc186a from this chassis (sb_readonly=0)
+2027-01-01T15:47:03.408Z|00706|binding|INFO|Setting lport 0ac25b6b-7364-4201-9816-7338f2fc186a down in Southbound
+2027-01-01T15:47:03.409Z|00707|binding|INFO|Removing iface tap0ac25b6b-73 ovn-installed in OVS
+2027-01-01T15:47:04.880Z|00708|binding|INFO|Releasing lport 40954fd3-619d-4b24-9132-77c2c3960dc8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:07.306Z|00709|binding|INFO|Claiming lport cr-lrp-230b2a8e-7545-4883-914d-fc9c20aa72a9 for this chassis.
+2027-01-01T15:47:07.306Z|00710|binding|INFO|cr-lrp-230b2a8e-7545-4883-914d-fc9c20aa72a9: Claiming fa:16:3e:2a:5b:3f 172.24.5.185/24 2001:db8::c9/64
+2027-01-01T15:47:07.312Z|00711|binding|INFO|Setting lport cr-lrp-230b2a8e-7545-4883-914d-fc9c20aa72a9 up in Southbound
+2027-01-01T15:47:10.217Z|00712|binding|INFO|Claiming lport cr-lrp-0401085f-e63a-4d2d-93e5-65025bee7e18 for this chassis.
+2027-01-01T15:47:10.217Z|00713|binding|INFO|cr-lrp-0401085f-e63a-4d2d-93e5-65025bee7e18: Claiming fa:16:3e:a2:df:34 172.24.5.72/24 2001:db8::33b/64
+2027-01-01T15:47:10.225Z|00714|binding|INFO|Setting lport cr-lrp-0401085f-e63a-4d2d-93e5-65025bee7e18 up in Southbound
+2027-01-01T15:47:12.121Z|00102|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:a0:bf:be 10.1.0.6
+2027-01-01T15:47:12.134Z|00103|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:a0:bf:be 10.1.0.6
+2027-01-01T15:47:12.303Z|00715|binding|INFO|Claiming lport cr-lrp-44ca61e2-7578-4cb1-8c6f-45f7eb6967c9 for this chassis.
+2027-01-01T15:47:12.303Z|00716|binding|INFO|cr-lrp-44ca61e2-7578-4cb1-8c6f-45f7eb6967c9: Claiming fa:16:3e:d9:e0:25 172.24.5.250/24 2001:db8::33c/64
+2027-01-01T15:47:12.309Z|00717|binding|INFO|Setting lport cr-lrp-44ca61e2-7578-4cb1-8c6f-45f7eb6967c9 up in Southbound
+2027-01-01T15:47:15.278Z|00718|binding|INFO|Claiming lport db5f4c4d-78fe-4b03-8e58-34ce46811377 for this chassis.
+2027-01-01T15:47:15.278Z|00719|binding|INFO|db5f4c4d-78fe-4b03-8e58-34ce46811377: Claiming fa:16:3e:c1:12:95 10.1.0.5
+2027-01-01T15:47:15.282Z|00720|binding|INFO|Setting lport db5f4c4d-78fe-4b03-8e58-34ce46811377 ovn-installed in OVS
+2027-01-01T15:47:15.283Z|00721|binding|INFO|Setting lport db5f4c4d-78fe-4b03-8e58-34ce46811377 up in Southbound
+2027-01-01T15:47:15.575Z|00722|binding|INFO|Releasing lport 4b46bc6d-708d-4629-b5d6-7b3527bcc6c1 from this chassis (sb_readonly=0)
+2027-01-01T15:47:15.940Z|00723|binding|INFO|Claiming lport cr-lrp-b3a52d89-e910-4920-8ae6-8bbbf18d0662 for this chassis.
+2027-01-01T15:47:15.940Z|00724|binding|INFO|cr-lrp-b3a52d89-e910-4920-8ae6-8bbbf18d0662: Claiming fa:16:3e:51:3a:2d 172.24.5.150/24 2001:db8::305/64
+2027-01-01T15:47:15.946Z|00725|binding|INFO|Setting lport cr-lrp-b3a52d89-e910-4920-8ae6-8bbbf18d0662 up in Southbound
+2027-01-01T15:47:26.282Z|00726|binding|INFO|Releasing lport 4b46bc6d-708d-4629-b5d6-7b3527bcc6c1 from this chassis (sb_readonly=0)
+2027-01-01T15:47:26.282Z|00727|binding|INFO|Releasing lport 40954fd3-619d-4b24-9132-77c2c3960dc8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:27.691Z|00728|binding|INFO|Claiming lport dd74d5ee-52d5-4d8d-8bb5-610984ca2823 for this chassis.
+2027-01-01T15:47:27.691Z|00729|binding|INFO|dd74d5ee-52d5-4d8d-8bb5-610984ca2823: Claiming fa:16:3e:54:2e:ca 10.1.0.5
+2027-01-01T15:47:27.697Z|00730|binding|INFO|Setting lport dd74d5ee-52d5-4d8d-8bb5-610984ca2823 ovn-installed in OVS
+2027-01-01T15:47:27.697Z|00731|binding|INFO|Setting lport dd74d5ee-52d5-4d8d-8bb5-610984ca2823 up in Southbound
+2027-01-01T15:47:28.056Z|00732|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:29.321Z|00104|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:c1:12:95 10.1.0.5
+2027-01-01T15:47:29.332Z|00105|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:c1:12:95 10.1.0.5
+2027-01-01T15:47:35.212Z|00733|binding|INFO|Releasing lport c28b7011-d07f-4f27-aa05-b78811d8dcf0 from this chassis (sb_readonly=0)
+2027-01-01T15:47:35.212Z|00734|binding|INFO|Setting lport c28b7011-d07f-4f27-aa05-b78811d8dcf0 down in Southbound
+2027-01-01T15:47:35.213Z|00735|binding|INFO|Removing iface tapc28b7011-d0 ovn-installed in OVS
+2027-01-01T15:47:37.879Z|00736|binding|INFO|Releasing lport 4b46bc6d-708d-4629-b5d6-7b3527bcc6c1 from this chassis (sb_readonly=0)
+2027-01-01T15:47:37.880Z|00737|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:39.151Z|00738|binding|INFO|Claiming lport cr-lrp-b318b63a-71a4-4726-b3fc-a4ccd829a555 for this chassis.
+2027-01-01T15:47:39.151Z|00739|binding|INFO|cr-lrp-b318b63a-71a4-4726-b3fc-a4ccd829a555: Claiming fa:16:3e:d0:72:1c 172.24.5.89/24 2001:db8::166/64
+2027-01-01T15:47:39.157Z|00740|binding|INFO|Setting lport cr-lrp-b318b63a-71a4-4726-b3fc-a4ccd829a555 up in Southbound
+2027-01-01T15:47:39.203Z|00106|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:54:2e:ca 10.1.0.5
+2027-01-01T15:47:39.214Z|00107|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:54:2e:ca 10.1.0.5
+2027-01-01T15:47:40.171Z|00741|binding|INFO|Releasing lport 4b46bc6d-708d-4629-b5d6-7b3527bcc6c1 from this chassis (sb_readonly=0)
+2027-01-01T15:47:40.171Z|00742|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:47:41.607Z|00743|binding|INFO|Claiming lport cr-lrp-e16d70d3-3306-4e95-9b75-c57867315282 for this chassis.
+2027-01-01T15:47:41.607Z|00744|binding|INFO|cr-lrp-e16d70d3-3306-4e95-9b75-c57867315282: Claiming fa:16:3e:ea:86:d8 172.24.5.238/24 2001:db8::3c6/64
+2027-01-01T15:47:41.617Z|00745|binding|INFO|Setting lport cr-lrp-e16d70d3-3306-4e95-9b75-c57867315282 up in Southbound
+2027-01-01T15:47:59.133Z|00746|binding|INFO|Releasing lport dd74d5ee-52d5-4d8d-8bb5-610984ca2823 from this chassis (sb_readonly=0)
+2027-01-01T15:47:59.133Z|00747|binding|INFO|Setting lport dd74d5ee-52d5-4d8d-8bb5-610984ca2823 down in Southbound
+2027-01-01T15:47:59.134Z|00748|binding|INFO|Removing iface tapdd74d5ee-52 ovn-installed in OVS
+2027-01-01T15:48:17.175Z|00749|binding|INFO|Claiming lport 897420e4-f316-4e47-837d-ece26206196b for this chassis.
+2027-01-01T15:48:17.175Z|00750|binding|INFO|897420e4-f316-4e47-837d-ece26206196b: Claiming fa:16:3e:19:cb:91 10.1.0.6
+2027-01-01T15:48:17.181Z|00751|binding|INFO|Setting lport 897420e4-f316-4e47-837d-ece26206196b ovn-installed in OVS
+2027-01-01T15:48:17.182Z|00752|binding|INFO|Setting lport 897420e4-f316-4e47-837d-ece26206196b up in Southbound
+2027-01-01T15:48:17.490Z|00753|binding|INFO|Releasing lport 9bb6db7d-aea2-4830-8d75-08693a2e4947 from this chassis (sb_readonly=0)
+2027-01-01T15:48:22.382Z|00754|binding|INFO|Releasing lport db5f4c4d-78fe-4b03-8e58-34ce46811377 from this chassis (sb_readonly=0)
+2027-01-01T15:48:22.382Z|00755|binding|INFO|Setting lport db5f4c4d-78fe-4b03-8e58-34ce46811377 down in Southbound
+2027-01-01T15:48:22.383Z|00756|binding|INFO|Removing iface tapdb5f4c4d-78 ovn-installed in OVS
+2027-01-01T15:48:23.477Z|00757|binding|INFO|Claiming lport c186f61a-c655-4746-b84f-ef843008ab7a for this chassis.
+2027-01-01T15:48:23.477Z|00758|binding|INFO|c186f61a-c655-4746-b84f-ef843008ab7a: Claiming fa:16:3e:14:a7:8b 10.1.0.13
+2027-01-01T15:48:23.487Z|00759|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a ovn-installed in OVS
+2027-01-01T15:48:23.487Z|00760|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a up in Southbound
+2027-01-01T15:48:23.789Z|00761|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:48:29.328Z|00762|binding|INFO|Releasing lport 9bb6db7d-aea2-4830-8d75-08693a2e4947 from this chassis (sb_readonly=0)
+2027-01-01T15:48:29.328Z|00763|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:48:30.118Z|00108|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:19:cb:91 10.1.0.6
+2027-01-01T15:48:30.126Z|00109|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:19:cb:91 10.1.0.6
+2027-01-01T15:48:30.981Z|00764|binding|INFO|Releasing lport 9bb6db7d-aea2-4830-8d75-08693a2e4947 from this chassis (sb_readonly=0)
+2027-01-01T15:48:30.981Z|00765|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:48:33.704Z|00766|binding|INFO|Claiming lport cr-lrp-daba0625-0d36-4fa2-b312-b3fee10bad3f for this chassis.
+2027-01-01T15:48:33.705Z|00767|binding|INFO|cr-lrp-daba0625-0d36-4fa2-b312-b3fee10bad3f: Claiming fa:16:3e:db:81:60 172.24.5.177/24 2001:db8::187/64
+2027-01-01T15:48:33.714Z|00768|binding|INFO|Setting lport cr-lrp-daba0625-0d36-4fa2-b312-b3fee10bad3f up in Southbound
+2027-01-01T15:48:36.240Z|00769|binding|INFO|Claiming lport cr-lrp-7b50a4a9-e825-4b4f-9745-95d2fb3ba55d for this chassis.
+2027-01-01T15:48:36.240Z|00770|binding|INFO|cr-lrp-7b50a4a9-e825-4b4f-9745-95d2fb3ba55d: Claiming fa:16:3e:44:f6:c2 172.24.5.192/24 2001:db8::19a/64
+2027-01-01T15:48:36.248Z|00771|binding|INFO|Setting lport cr-lrp-7b50a4a9-e825-4b4f-9745-95d2fb3ba55d up in Southbound
+2027-01-01T15:48:36.353Z|00110|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:14:a7:8b 10.1.0.13
+2027-01-01T15:48:36.370Z|00111|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:14:a7:8b 10.1.0.13
+2027-01-01T15:48:43.034Z|00772|binding|INFO|Claiming lport 0e559b39-2588-427d-85f5-dc3b00a53034 for this chassis.
+2027-01-01T15:48:43.034Z|00773|binding|INFO|0e559b39-2588-427d-85f5-dc3b00a53034: Claiming fa:16:3e:93:e8:69 10.1.0.14
+2027-01-01T15:48:43.039Z|00774|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 ovn-installed in OVS
+2027-01-01T15:48:43.041Z|00775|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 up in Southbound
+2027-01-01T15:48:43.365Z|00776|binding|INFO|Releasing lport 503aa773-22ad-4411-b438-9d110d6f6a42 from this chassis (sb_readonly=0)
+2027-01-01T15:48:51.143Z|00777|binding|INFO|Releasing lport c186f61a-c655-4746-b84f-ef843008ab7a from this chassis (sb_readonly=0)
+2027-01-01T15:48:51.143Z|00778|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a down in Southbound
+2027-01-01T15:48:51.143Z|00779|binding|INFO|Removing iface tapc186f61a-c6 ovn-installed in OVS
+2027-01-01T15:48:53.436Z|00780|binding|INFO|Claiming lport c186f61a-c655-4746-b84f-ef843008ab7a for this chassis.
+2027-01-01T15:48:53.436Z|00781|binding|INFO|c186f61a-c655-4746-b84f-ef843008ab7a: Claiming fa:16:3e:14:a7:8b 10.1.0.13
+2027-01-01T15:48:53.445Z|00782|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a ovn-installed in OVS
+2027-01-01T15:48:53.446Z|00783|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a up in Southbound
+2027-01-01T15:48:53.772Z|00784|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:48:54.874Z|00112|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:93:e8:69 10.1.0.14
+2027-01-01T15:48:54.885Z|00113|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:93:e8:69 10.1.0.14
+2027-01-01T15:48:55.857Z|00785|binding|INFO|Releasing lport c186f61a-c655-4746-b84f-ef843008ab7a from this chassis (sb_readonly=0)
+2027-01-01T15:48:55.857Z|00786|binding|INFO|Setting lport c186f61a-c655-4746-b84f-ef843008ab7a down in Southbound
+2027-01-01T15:48:55.858Z|00787|binding|INFO|Removing iface tapc186f61a-c6 ovn-installed in OVS
+2027-01-01T15:48:59.965Z|00788|binding|INFO|Releasing lport 897420e4-f316-4e47-837d-ece26206196b from this chassis (sb_readonly=0)
+2027-01-01T15:48:59.965Z|00789|binding|INFO|Setting lport 897420e4-f316-4e47-837d-ece26206196b down in Southbound
+2027-01-01T15:48:59.966Z|00790|binding|INFO|Removing iface tap897420e4-f3 ovn-installed in OVS
+2027-01-01T15:49:12.352Z|00791|binding|INFO|Releasing lport 0e559b39-2588-427d-85f5-dc3b00a53034 from this chassis (sb_readonly=0)
+2027-01-01T15:49:12.352Z|00792|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 down in Southbound
+2027-01-01T15:49:12.353Z|00793|binding|INFO|Removing iface tap0e559b39-25 ovn-installed in OVS
+2027-01-01T15:49:22.284Z|00794|binding|INFO|Claiming lport 553c3ff8-3e39-45c2-8651-142fe6e6d1e2 for this chassis.
+2027-01-01T15:49:22.284Z|00795|binding|INFO|553c3ff8-3e39-45c2-8651-142fe6e6d1e2: Claiming fa:16:3e:6c:70:8e 10.1.0.7
+2027-01-01T15:49:22.291Z|00796|binding|INFO|Setting lport 553c3ff8-3e39-45c2-8651-142fe6e6d1e2 ovn-installed in OVS
+2027-01-01T15:49:22.291Z|00797|binding|INFO|Setting lport 553c3ff8-3e39-45c2-8651-142fe6e6d1e2 up in Southbound
+2027-01-01T15:49:22.608Z|00798|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:49:24.267Z|00799|binding|INFO|Releasing lport 553c3ff8-3e39-45c2-8651-142fe6e6d1e2 from this chassis (sb_readonly=0)
+2027-01-01T15:49:24.267Z|00800|binding|INFO|Setting lport 553c3ff8-3e39-45c2-8651-142fe6e6d1e2 down in Southbound
+2027-01-01T15:49:24.267Z|00801|binding|INFO|Removing iface tap553c3ff8-3e ovn-installed in OVS
+2027-01-01T15:49:46.632Z|00802|binding|INFO|Claiming lport 0e559b39-2588-427d-85f5-dc3b00a53034 for this chassis.
+2027-01-01T15:49:46.632Z|00803|binding|INFO|0e559b39-2588-427d-85f5-dc3b00a53034: Claiming fa:16:3e:93:e8:69 10.1.0.14
+2027-01-01T15:49:46.635Z|00804|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 ovn-installed in OVS
+2027-01-01T15:49:46.635Z|00805|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 up in Southbound
+2027-01-01T15:49:46.890Z|00806|binding|INFO|Releasing lport 503aa773-22ad-4411-b438-9d110d6f6a42 from this chassis (sb_readonly=0)
+2027-01-01T15:49:53.679Z|00807|binding|INFO|Claiming lport c45c0e3b-736e-4055-919e-7cc9d32dc868 for this chassis.
+2027-01-01T15:49:53.679Z|00808|binding|INFO|c45c0e3b-736e-4055-919e-7cc9d32dc868: Claiming fa:16:3e:5d:93:52 10.1.0.11
+2027-01-01T15:49:53.687Z|00809|binding|INFO|Setting lport c45c0e3b-736e-4055-919e-7cc9d32dc868 ovn-installed in OVS
+2027-01-01T15:49:53.687Z|00810|binding|INFO|Setting lport c45c0e3b-736e-4055-919e-7cc9d32dc868 up in Southbound
+2027-01-01T15:49:54.012Z|00811|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:49:57.169Z|00114|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:93:e8:69 10.1.0.14
+2027-01-01T15:50:05.331Z|00115|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:5d:93:52 10.1.0.11
+2027-01-01T15:50:05.340Z|00116|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:5d:93:52 10.1.0.11
+2027-01-01T15:50:07.661Z|00812|binding|INFO|Releasing lport 0e559b39-2588-427d-85f5-dc3b00a53034 from this chassis (sb_readonly=0)
+2027-01-01T15:50:07.661Z|00813|binding|INFO|Setting lport 0e559b39-2588-427d-85f5-dc3b00a53034 down in Southbound
+2027-01-01T15:50:07.662Z|00814|binding|INFO|Removing iface tap0e559b39-25 ovn-installed in OVS
+2027-01-01T15:50:29.951Z|00815|binding|INFO|Claiming lport 86134a74-f756-4cfa-aff8-336278cc1933 for this chassis.
+2027-01-01T15:50:29.951Z|00816|binding|INFO|86134a74-f756-4cfa-aff8-336278cc1933: Claiming fa:16:3e:7b:9a:93 10.1.0.4
+2027-01-01T15:50:29.960Z|00817|binding|INFO|Setting lport 86134a74-f756-4cfa-aff8-336278cc1933 ovn-installed in OVS
+2027-01-01T15:50:29.960Z|00818|binding|INFO|Setting lport 86134a74-f756-4cfa-aff8-336278cc1933 up in Southbound
+2027-01-01T15:50:30.072Z|00819|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:50:31.886Z|00820|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:50:34.224Z|00821|binding|INFO|Claiming lport cr-lrp-78a9ea4e-ba52-4568-85a5-c97339157bc4 for this chassis.
+2027-01-01T15:50:34.224Z|00822|binding|INFO|cr-lrp-78a9ea4e-ba52-4568-85a5-c97339157bc4: Claiming fa:16:3e:bf:54:1b 172.24.5.205/24 2001:db8::2c6/64
+2027-01-01T15:50:34.231Z|00823|binding|INFO|Setting lport cr-lrp-78a9ea4e-ba52-4568-85a5-c97339157bc4 up in Southbound
+2027-01-01T15:50:37.262Z|00824|binding|INFO|Claiming lport cr-lrp-24b0a66a-c88f-490e-a8b2-88cda3156656 for this chassis.
+2027-01-01T15:50:37.262Z|00825|binding|INFO|cr-lrp-24b0a66a-c88f-490e-a8b2-88cda3156656: Claiming fa:16:3e:d8:f2:3a 172.24.5.180/24 2001:db8::9c/64
+2027-01-01T15:50:37.267Z|00826|binding|INFO|Setting lport cr-lrp-24b0a66a-c88f-490e-a8b2-88cda3156656 up in Southbound
+2027-01-01T15:50:40.482Z|00117|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.11 does not match offer 10.1.0.4
+2027-01-01T15:50:40.482Z|00118|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:7b:9a:93 10.1.0.4
+2027-01-01T15:50:43.518Z|00119|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.11 does not match offer 10.1.0.4
+2027-01-01T15:50:43.518Z|00120|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:7b:9a:93 10.1.0.4
+2027-01-01T15:50:45.573Z|00121|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:7b:9a:93 10.1.0.4
+2027-01-01T15:50:45.577Z|00122|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:7b:9a:93 10.1.0.4
+2027-01-01T15:50:52.032Z|00827|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:50:53.590Z|00828|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:50:55.774Z|00829|binding|INFO|Claiming lport cr-lrp-fe6f158a-dd2b-47f3-a36e-66eec4caa6a4 for this chassis.
+2027-01-01T15:50:55.774Z|00830|binding|INFO|cr-lrp-fe6f158a-dd2b-47f3-a36e-66eec4caa6a4: Claiming fa:16:3e:c9:50:e8 172.24.5.57/24 2001:db8::a5/64
+2027-01-01T15:50:55.780Z|00831|binding|INFO|Setting lport cr-lrp-fe6f158a-dd2b-47f3-a36e-66eec4caa6a4 up in Southbound
+2027-01-01T15:50:57.806Z|00832|binding|INFO|Releasing lport 86134a74-f756-4cfa-aff8-336278cc1933 from this chassis (sb_readonly=0)
+2027-01-01T15:50:57.806Z|00833|binding|INFO|Setting lport 86134a74-f756-4cfa-aff8-336278cc1933 down in Southbound
+2027-01-01T15:50:57.808Z|00834|binding|INFO|Removing iface tap86134a74-f7 ovn-installed in OVS
+2027-01-01T15:50:58.711Z|00835|binding|INFO|Claiming lport cr-lrp-00146061-9780-4f0b-af3a-827c47143f3f for this chassis.
+2027-01-01T15:50:58.711Z|00836|binding|INFO|cr-lrp-00146061-9780-4f0b-af3a-827c47143f3f: Claiming fa:16:3e:54:11:84 172.24.5.126/24 2001:db8::5e/64
+2027-01-01T15:50:58.716Z|00837|binding|INFO|Setting lport cr-lrp-00146061-9780-4f0b-af3a-827c47143f3f up in Southbound
+2027-01-01T15:51:01.109Z|00838|binding|INFO|Releasing lport c45c0e3b-736e-4055-919e-7cc9d32dc868 from this chassis (sb_readonly=0)
+2027-01-01T15:51:01.109Z|00839|binding|INFO|Setting lport c45c0e3b-736e-4055-919e-7cc9d32dc868 down in Southbound
+2027-01-01T15:51:01.110Z|00840|binding|INFO|Removing iface tapc45c0e3b-73 ovn-installed in OVS
+2027-01-01T15:51:03.115Z|00841|binding|INFO|Claiming lport a2662055-f446-42e0-afa7-e03c351a3b51 for this chassis.
+2027-01-01T15:51:03.115Z|00842|binding|INFO|a2662055-f446-42e0-afa7-e03c351a3b51: Claiming fa:16:3e:a7:9d:41 10.1.0.12
+2027-01-01T15:51:03.121Z|00843|binding|INFO|Setting lport a2662055-f446-42e0-afa7-e03c351a3b51 ovn-installed in OVS
+2027-01-01T15:51:03.121Z|00844|binding|INFO|Setting lport a2662055-f446-42e0-afa7-e03c351a3b51 up in Southbound
+2027-01-01T15:51:03.380Z|00845|binding|INFO|Releasing lport 0730af96-7fab-455b-aac3-139aaabf3109 from this chassis (sb_readonly=0)
+2027-01-01T15:51:13.620Z|00123|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:a7:9d:41 10.1.0.12
+2027-01-01T15:51:13.629Z|00124|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:a7:9d:41 10.1.0.12
+2027-01-01T15:51:32.036Z|00846|binding|INFO|Claiming lport 48efe933-99f5-4746-9138-de1968d37326 for this chassis.
+2027-01-01T15:51:32.036Z|00847|binding|INFO|48efe933-99f5-4746-9138-de1968d37326: Claiming fa:16:3e:54:ef:df 10.1.0.12
+2027-01-01T15:51:32.041Z|00848|binding|INFO|Setting lport 48efe933-99f5-4746-9138-de1968d37326 ovn-installed in OVS
+2027-01-01T15:51:32.041Z|00849|binding|INFO|Setting lport 48efe933-99f5-4746-9138-de1968d37326 up in Southbound
+2027-01-01T15:51:32.325Z|00850|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:51:38.672Z|00851|binding|INFO|Claiming lport 2f65201d-c826-45a4-bca2-d170ea0c7018 for this chassis.
+2027-01-01T15:51:38.672Z|00852|binding|INFO|2f65201d-c826-45a4-bca2-d170ea0c7018: Claiming fa:16:3e:46:bf:cd 10.1.0.6
+2027-01-01T15:51:38.680Z|00853|binding|INFO|Setting lport 2f65201d-c826-45a4-bca2-d170ea0c7018 ovn-installed in OVS
+2027-01-01T15:51:38.680Z|00854|binding|INFO|Setting lport 2f65201d-c826-45a4-bca2-d170ea0c7018 up in Southbound
+2027-01-01T15:51:44.579Z|00125|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:54:ef:df 10.1.0.12
+2027-01-01T15:51:44.588Z|00126|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:54:ef:df 10.1.0.12
+2027-01-01T15:51:48.816Z|00127|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.12 does not match offer 10.1.0.6
+2027-01-01T15:51:48.816Z|00128|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:46:bf:cd 10.1.0.6
+2027-01-01T15:51:52.274Z|00129|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.12 does not match offer 10.1.0.6
+2027-01-01T15:51:52.274Z|00130|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:46:bf:cd 10.1.0.6
+2027-01-01T15:51:53.902Z|00131|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:46:bf:cd 10.1.0.6
+2027-01-01T15:51:53.907Z|00132|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:46:bf:cd 10.1.0.6
+2027-01-01T15:51:56.584Z|00855|binding|INFO|Releasing lport 48efe933-99f5-4746-9138-de1968d37326 from this chassis (sb_readonly=0)
+2027-01-01T15:51:56.584Z|00856|binding|INFO|Setting lport 48efe933-99f5-4746-9138-de1968d37326 down in Southbound
+2027-01-01T15:51:56.585Z|00857|binding|INFO|Removing iface tap48efe933-99 ovn-installed in OVS
+2027-01-01T15:52:22.660Z|00858|binding|INFO|Releasing lport 2f65201d-c826-45a4-bca2-d170ea0c7018 from this chassis (sb_readonly=0)
+2027-01-01T15:52:22.660Z|00859|binding|INFO|Setting lport 2f65201d-c826-45a4-bca2-d170ea0c7018 down in Southbound
+2027-01-01T15:52:22.660Z|00860|binding|INFO|Removing iface tap2f65201d-c8 ovn-installed in OVS
+2027-01-01T15:52:23.905Z|00861|binding|INFO|Claiming lport ef9bcc0e-d3f3-448b-952d-5a8dc8050963 for this chassis.
+2027-01-01T15:52:23.905Z|00862|binding|INFO|ef9bcc0e-d3f3-448b-952d-5a8dc8050963: Claiming fa:16:3e:4f:3c:cf 10.1.0.8
+2027-01-01T15:52:23.911Z|00863|binding|INFO|Setting lport ef9bcc0e-d3f3-448b-952d-5a8dc8050963 ovn-installed in OVS
+2027-01-01T15:52:23.911Z|00864|binding|INFO|Setting lport ef9bcc0e-d3f3-448b-952d-5a8dc8050963 up in Southbound
+2027-01-01T15:52:24.130Z|00865|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:52:26.375Z|00866|binding|INFO|Releasing lport a2662055-f446-42e0-afa7-e03c351a3b51 from this chassis (sb_readonly=0)
+2027-01-01T15:52:26.375Z|00867|binding|INFO|Setting lport a2662055-f446-42e0-afa7-e03c351a3b51 down in Southbound
+2027-01-01T15:52:26.375Z|00868|binding|INFO|Removing iface tapa2662055-f4 ovn-installed in OVS
+2027-01-01T15:52:29.823Z|00869|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:52:31.449Z|00870|binding|INFO|Releasing lport d93392d7-14ff-4950-86da-960b4bc835a8 from this chassis (sb_readonly=0)
+2027-01-01T15:52:33.621Z|00133|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.12 does not match offer 10.1.0.8
+2027-01-01T15:52:33.621Z|00134|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:4f:3c:cf 10.1.0.8
+2027-01-01T15:52:36.893Z|00135|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.12 does not match offer 10.1.0.8
+2027-01-01T15:52:36.893Z|00136|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:4f:3c:cf 10.1.0.8
+2027-01-01T15:52:38.703Z|00137|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:4f:3c:cf 10.1.0.8
+2027-01-01T15:52:38.709Z|00138|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:4f:3c:cf 10.1.0.8
+2027-01-01T15:52:57.940Z|00871|binding|INFO|Claiming lport f803f141-3f75-4f39-8014-195607a48b17 for this chassis.
+2027-01-01T15:52:57.941Z|00872|binding|INFO|f803f141-3f75-4f39-8014-195607a48b17: Claiming fa:16:3e:da:45:74 10.1.0.14
+2027-01-01T15:52:57.946Z|00873|binding|INFO|Setting lport f803f141-3f75-4f39-8014-195607a48b17 ovn-installed in OVS
+2027-01-01T15:52:57.946Z|00874|binding|INFO|Setting lport f803f141-3f75-4f39-8014-195607a48b17 up in Southbound
+2027-01-01T15:53:07.234Z|00139|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.8 does not match offer 10.1.0.14
+2027-01-01T15:53:07.234Z|00140|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:da:45:74 10.1.0.14
+2027-01-01T15:53:10.607Z|00141|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:da:45:74 10.1.0.14
+2027-01-01T15:53:12.324Z|00142|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:da:45:74 10.1.0.14
+2027-01-01T15:53:12.329Z|00143|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:da:45:74 10.1.0.14
+2027-01-01T15:53:25.806Z|00875|binding|INFO|Releasing lport f803f141-3f75-4f39-8014-195607a48b17 from this chassis (sb_readonly=0)
+2027-01-01T15:53:25.806Z|00876|binding|INFO|Setting lport f803f141-3f75-4f39-8014-195607a48b17 down in Southbound
+2027-01-01T15:53:25.806Z|00877|binding|INFO|Removing iface tapf803f141-3f ovn-installed in OVS
+2027-01-01T15:53:40.017Z|00878|binding|INFO|Claiming lport cr-lrp-875fe8d0-f852-449b-91a6-ebd53192077a for this chassis.
+2027-01-01T15:53:40.017Z|00879|binding|INFO|cr-lrp-875fe8d0-f852-449b-91a6-ebd53192077a: Claiming fa:16:3e:51:0e:7a 172.24.5.126/24 2001:db8::ff/64
+2027-01-01T15:53:40.026Z|00880|binding|INFO|Setting lport cr-lrp-875fe8d0-f852-449b-91a6-ebd53192077a up in Southbound
+2027-01-01T15:53:42.390Z|00881|binding|INFO|Claiming lport cr-lrp-ce72dc70-20b0-4cfe-9bc1-9e4e6a8c24b5 for this chassis.
+2027-01-01T15:53:42.390Z|00882|binding|INFO|cr-lrp-ce72dc70-20b0-4cfe-9bc1-9e4e6a8c24b5: Claiming fa:16:3e:d5:8d:03 172.24.5.20/24 2001:db8::328/64
+2027-01-01T15:53:42.395Z|00883|binding|INFO|Setting lport cr-lrp-ce72dc70-20b0-4cfe-9bc1-9e4e6a8c24b5 up in Southbound
+2027-01-01T15:53:47.205Z|00884|binding|INFO|Claiming lport a1100382-207f-4e42-a183-f6aaa87e76d9 for this chassis.
+2027-01-01T15:53:47.205Z|00885|binding|INFO|a1100382-207f-4e42-a183-f6aaa87e76d9: Claiming fa:16:3e:de:78:3d 10.1.0.4
+2027-01-01T15:53:47.214Z|00886|binding|INFO|Setting lport a1100382-207f-4e42-a183-f6aaa87e76d9 ovn-installed in OVS
+2027-01-01T15:53:47.214Z|00887|binding|INFO|Setting lport a1100382-207f-4e42-a183-f6aaa87e76d9 up in Southbound
+2027-01-01T15:53:47.470Z|00888|binding|INFO|Releasing lport 1d50feb6-3311-4898-b2d9-1cb705f0e318 from this chassis (sb_readonly=0)
+2027-01-01T15:53:49.925Z|00889|binding|INFO|Releasing lport ef9bcc0e-d3f3-448b-952d-5a8dc8050963 from this chassis (sb_readonly=0)
+2027-01-01T15:53:49.925Z|00890|binding|INFO|Setting lport ef9bcc0e-d3f3-448b-952d-5a8dc8050963 down in Southbound
+2027-01-01T15:53:49.926Z|00891|binding|INFO|Removing iface tapef9bcc0e-d3 ovn-installed in OVS
+2027-01-01T15:53:57.488Z|00144|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:de:78:3d 10.1.0.4
+2027-01-01T15:53:57.496Z|00145|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:de:78:3d 10.1.0.4
+2027-01-01T15:54:14.222Z|00892|binding|INFO|Releasing lport 1d50feb6-3311-4898-b2d9-1cb705f0e318 from this chassis (sb_readonly=0)
+2027-01-01T15:54:15.834Z|00893|binding|INFO|Releasing lport 1d50feb6-3311-4898-b2d9-1cb705f0e318 from this chassis (sb_readonly=0)
+2027-01-01T15:54:18.068Z|00894|binding|INFO|Claiming lport cr-lrp-7a24a67a-2892-45b6-9260-b5d715f6b437 for this chassis.
+2027-01-01T15:54:18.068Z|00895|binding|INFO|cr-lrp-7a24a67a-2892-45b6-9260-b5d715f6b437: Claiming fa:16:3e:b4:28:ef 172.24.5.149/24 2001:db8::142/64
+2027-01-01T15:54:18.072Z|00896|binding|INFO|Setting lport cr-lrp-7a24a67a-2892-45b6-9260-b5d715f6b437 up in Southbound
+2027-01-01T15:54:20.541Z|00897|binding|INFO|Claiming lport cr-lrp-ab92fb71-ebeb-4f83-9b1a-1c6a8b8b50b0 for this chassis.
+2027-01-01T15:54:20.541Z|00898|binding|INFO|cr-lrp-ab92fb71-ebeb-4f83-9b1a-1c6a8b8b50b0: Claiming fa:16:3e:94:f3:ea 172.24.5.7/24 2001:db8::3da/64
+2027-01-01T15:54:20.546Z|00899|binding|INFO|Setting lport cr-lrp-ab92fb71-ebeb-4f83-9b1a-1c6a8b8b50b0 up in Southbound
+2027-01-01T15:54:29.376Z|00900|binding|INFO|Claiming lport ecc706f1-0d5a-4e36-9085-e8f7bd43da72 for this chassis.
+2027-01-01T15:54:29.376Z|00901|binding|INFO|ecc706f1-0d5a-4e36-9085-e8f7bd43da72: Claiming fa:16:3e:e8:fa:b6 10.1.0.3
+2027-01-01T15:54:29.379Z|00902|binding|INFO|Setting lport ecc706f1-0d5a-4e36-9085-e8f7bd43da72 ovn-installed in OVS
+2027-01-01T15:54:29.379Z|00903|binding|INFO|Setting lport ecc706f1-0d5a-4e36-9085-e8f7bd43da72 up in Southbound
+2027-01-01T15:54:29.681Z|00904|binding|INFO|Releasing lport d6159c51-8686-4828-a785-cea78ca80496 from this chassis (sb_readonly=0)
+2027-01-01T15:54:41.164Z|00146|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:e8:fa:b6 10.1.0.3
+2027-01-01T15:54:41.173Z|00147|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:e8:fa:b6 10.1.0.3
+2027-01-01T15:55:00.005Z|00905|binding|INFO|Claiming lport 367492ee-17dd-4fab-81fe-a44afdcf36ad for this chassis.
+2027-01-01T15:55:00.005Z|00906|binding|INFO|367492ee-17dd-4fab-81fe-a44afdcf36ad: Claiming fa:16:3e:ad:94:10 10.1.0.4
+2027-01-01T15:55:00.008Z|00907|binding|INFO|Setting lport 367492ee-17dd-4fab-81fe-a44afdcf36ad ovn-installed in OVS
+2027-01-01T15:55:00.008Z|00908|binding|INFO|Setting lport 367492ee-17dd-4fab-81fe-a44afdcf36ad up in Southbound
+2027-01-01T15:55:02.780Z|00909|binding|INFO|Releasing lport a1100382-207f-4e42-a183-f6aaa87e76d9 from this chassis (sb_readonly=0)
+2027-01-01T15:55:02.780Z|00910|binding|INFO|Setting lport a1100382-207f-4e42-a183-f6aaa87e76d9 down in Southbound
+2027-01-01T15:55:02.781Z|00911|binding|INFO|Removing iface tapa1100382-20 ovn-installed in OVS
+2027-01-01T15:55:05.372Z|00912|binding|INFO|Releasing lport d6159c51-8686-4828-a785-cea78ca80496 from this chassis (sb_readonly=0)
+2027-01-01T15:55:07.443Z|00913|binding|INFO|Releasing lport d6159c51-8686-4828-a785-cea78ca80496 from this chassis (sb_readonly=0)
+2027-01-01T15:55:10.240Z|00148|pinctrl(ovn_pinctrl0)|WARN|Dropped 1 log messages in last 119 seconds (most recently, 119 seconds ago) due to excessive rate
+2027-01-01T15:55:10.240Z|00149|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.3 does not match offer 10.1.0.4
+2027-01-01T15:55:10.240Z|00150|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:ad:94:10 10.1.0.4
+2027-01-01T15:55:14.924Z|00151|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.3 does not match offer 10.1.0.4
+2027-01-01T15:55:14.924Z|00152|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:ad:94:10 10.1.0.4
+2027-01-01T15:55:15.326Z|00153|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:ad:94:10 10.1.0.4
+2027-01-01T15:55:15.331Z|00154|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:ad:94:10 10.1.0.4
+2027-01-01T15:55:33.596Z|00914|binding|INFO|Claiming lport 0dd02351-bf5f-4fc1-b31d-2acf11761f49 for this chassis.
+2027-01-01T15:55:33.596Z|00915|binding|INFO|0dd02351-bf5f-4fc1-b31d-2acf11761f49: Claiming fa:16:3e:aa:16:e5 10.1.0.13
+2027-01-01T15:55:33.600Z|00916|binding|INFO|Setting lport 0dd02351-bf5f-4fc1-b31d-2acf11761f49 ovn-installed in OVS
+2027-01-01T15:55:33.600Z|00917|binding|INFO|Setting lport 0dd02351-bf5f-4fc1-b31d-2acf11761f49 up in Southbound
+2027-01-01T15:55:42.965Z|00155|pinctrl(ovn_pinctrl0)|WARN|DHCPREQUEST requested IP 10.1.0.3 does not match offer 10.1.0.13
+2027-01-01T15:55:42.965Z|00156|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:aa:16:e5 10.1.0.13
+2027-01-01T15:55:46.094Z|00157|pinctrl(ovn_pinctrl0)|INFO|DHCPNAK fa:16:3e:aa:16:e5 10.1.0.13
+2027-01-01T15:55:48.042Z|00158|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:aa:16:e5 10.1.0.13
+2027-01-01T15:55:48.046Z|00159|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:aa:16:e5 10.1.0.13
+2027-01-01T15:55:57.849Z|00918|binding|INFO|Releasing lport 0dd02351-bf5f-4fc1-b31d-2acf11761f49 from this chassis (sb_readonly=0)
+2027-01-01T15:55:57.849Z|00919|binding|INFO|Setting lport 0dd02351-bf5f-4fc1-b31d-2acf11761f49 down in Southbound
+2027-01-01T15:55:57.850Z|00920|binding|INFO|Removing iface tap0dd02351-bf ovn-installed in OVS
+2027-01-01T15:56:22.063Z|00921|binding|INFO|Releasing lport 367492ee-17dd-4fab-81fe-a44afdcf36ad from this chassis (sb_readonly=0)
+2027-01-01T15:56:22.063Z|00922|binding|INFO|Setting lport 367492ee-17dd-4fab-81fe-a44afdcf36ad down in Southbound
+2027-01-01T15:56:22.064Z|00923|binding|INFO|Removing iface tap367492ee-17 ovn-installed in OVS
+2027-01-01T15:56:46.132Z|00924|binding|INFO|Releasing lport ecc706f1-0d5a-4e36-9085-e8f7bd43da72 from this chassis (sb_readonly=0)
+2027-01-01T15:56:46.132Z|00925|binding|INFO|Setting lport ecc706f1-0d5a-4e36-9085-e8f7bd43da72 down in Southbound
+2027-01-01T15:56:46.133Z|00926|binding|INFO|Removing iface tapecc706f1-0d ovn-installed in OVS
+2027-01-01T15:57:42.001Z|00927|memory_trim|INFO|Detected inactivity (last active 30005 ms ago): trimming memory
+2027-01-01T15:58:39.125Z|00928|binding|INFO|Claiming lport cr-lrp-ba6f50d9-4ffa-4b68-97e6-d022b9c03416 for this chassis.
+2027-01-01T15:58:39.125Z|00929|binding|INFO|cr-lrp-ba6f50d9-4ffa-4b68-97e6-d022b9c03416: Claiming fa:16:3e:f4:dd:17 172.24.5.140/24 2001:db8::201/64
+2027-01-01T15:58:39.130Z|00930|binding|INFO|Setting lport cr-lrp-ba6f50d9-4ffa-4b68-97e6-d022b9c03416 up in Southbound
+2027-01-01T15:58:41.577Z|00931|binding|INFO|Claiming lport cr-lrp-fcfa375d-6923-4d4a-97c8-d17bb73ef0d9 for this chassis.
+2027-01-01T15:58:41.577Z|00932|binding|INFO|cr-lrp-fcfa375d-6923-4d4a-97c8-d17bb73ef0d9: Claiming fa:16:3e:56:39:d2 172.24.5.232/24 2001:db8::2c0/64
+2027-01-01T15:58:41.582Z|00933|binding|INFO|Setting lport cr-lrp-fcfa375d-6923-4d4a-97c8-d17bb73ef0d9 up in Southbound
+2027-01-01T15:59:23.249Z|00934|memory_trim|INFO|Detected inactivity (last active 30005 ms ago): trimming memory
