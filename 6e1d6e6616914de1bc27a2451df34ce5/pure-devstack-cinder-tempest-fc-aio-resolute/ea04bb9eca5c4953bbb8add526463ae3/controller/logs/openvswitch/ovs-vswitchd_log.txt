@@ -1,0 +1,569 @@
+2027-01-02T18:08:52.851Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovs-vswitchd.log
+2027-01-02T18:08:52.852Z|00002|ovs_numa|INFO|Discovered 8 CPU cores on NUMA node 0
+2027-01-02T18:08:52.852Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 8 CPU cores
+2027-01-02T18:08:52.852Z|00004|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-02T18:08:52.853Z|00005|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-02T18:08:52.856Z|00006|bridge|INFO|ovs-vswitchd (Open vSwitch) 3.7.1
+2027-01-02T18:08:57.014Z|00007|dpif_netlink|INFO|Datapath dispatch mode: per-cpu
+2027-01-02T18:08:57.015Z|00008|ofproto_dpif|INFO|system@ovs-system: Datapath supports recirculation
+2027-01-02T18:08:57.015Z|00009|ofproto_dpif|INFO|system@ovs-system: VLAN header stack length probed as 2
+2027-01-02T18:08:57.015Z|00010|ofproto_dpif|INFO|system@ovs-system: MPLS label stack length probed as 3
+2027-01-02T18:08:57.015Z|00011|ofproto_dpif|INFO|system@ovs-system: Datapath supports truncate action
+2027-01-02T18:08:57.015Z|00012|ofproto_dpif|INFO|system@ovs-system: Datapath supports unique flow ids
+2027-01-02T18:08:57.015Z|00013|ofproto_dpif|INFO|system@ovs-system: Datapath supports clone action
+2027-01-02T18:08:57.015Z|00014|ofproto_dpif|INFO|system@ovs-system: Max sample nesting level probed as 10
+2027-01-02T18:08:57.015Z|00015|ofproto_dpif|INFO|system@ovs-system: Datapath supports eventmask in conntrack action
+2027-01-02T18:08:57.015Z|00016|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_clear action
+2027-01-02T18:08:57.015Z|00017|ofproto_dpif|INFO|system@ovs-system: Max dp_hash algorithm probed to be 1
+2027-01-02T18:08:57.015Z|00018|ofproto_dpif|INFO|system@ovs-system: Datapath supports check_pkt_len action
+2027-01-02T18:08:57.015Z|00019|ofproto_dpif|INFO|system@ovs-system: Datapath supports timeout policy in conntrack action
+2027-01-02T18:08:57.015Z|00020|ofproto_dpif|INFO|system@ovs-system: Datapath supports explicit drop action
+2027-01-02T18:08:57.015Z|00021|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zero_snat
+2027-01-02T18:08:57.015Z|00022|ofproto_dpif|INFO|system@ovs-system: Datapath supports add_mpls action
+2027-01-02T18:08:57.015Z|00023|ofproto_dpif|INFO|system@ovs-system: Datapath supports psample action
+2027-01-02T18:08:57.015Z|00024|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state
+2027-01-02T18:08:57.015Z|00025|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zone
+2027-01-02T18:08:57.015Z|00026|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_mark
+2027-01-02T18:08:57.015Z|00027|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_label
+2027-01-02T18:08:57.015Z|00028|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state_nat
+2027-01-02T18:08:57.015Z|00029|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple
+2027-01-02T18:08:57.015Z|00030|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple6
+2027-01-02T18:08:57.015Z|00031|ofproto_dpif|INFO|system@ovs-system: Datapath does not support IPv6 ND Extensions
+2027-01-02T18:08:57.015Z|00032|ofproto_dpif_upcall|INFO|Overriding n-handler-threads to 8, setting n-revalidator-threads to 3
+2027-01-02T18:08:57.015Z|00033|ofproto_dpif_upcall|INFO|Starting 11 threads
+2027-01-02T18:08:57.027Z|00034|bridge|INFO|bridge br-int: added interface br-int on port 65534
+2027-01-02T18:08:57.027Z|00035|bridge|INFO|bridge br-int: using datapath ID 0000c2935e8cb326
+2027-01-02T18:08:57.027Z|00036|connmgr|INFO|br-int: added service controller "punix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T18:09:02.857Z|00037|memory|INFO|12772 kB peak resident set size after 10.0 seconds
+2027-01-02T18:09:02.857Z|00038|memory|INFO|handlers:8 idl-cells-Open_vSwitch:107 ofconns:2 ports:1 revalidators:3 rules:4
+2027-01-02T18:11:57.151Z|00039|bridge|INFO|bridge br-int: deleted interface br-int on port 65534
+2027-01-02T18:11:57.933Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovs-vswitchd.log
+2027-01-02T18:11:57.934Z|00002|ovs_numa|INFO|Discovered 8 CPU cores on NUMA node 0
+2027-01-02T18:11:57.934Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 8 CPU cores
+2027-01-02T18:11:57.934Z|00004|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-02T18:11:57.934Z|00005|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-02T18:11:57.938Z|00006|ofproto_dpif|INFO|system@ovs-system: Datapath supports recirculation
+2027-01-02T18:11:57.938Z|00007|ofproto_dpif|INFO|system@ovs-system: VLAN header stack length probed as 2
+2027-01-02T18:11:57.938Z|00008|ofproto_dpif|INFO|system@ovs-system: MPLS label stack length probed as 3
+2027-01-02T18:11:57.938Z|00009|ofproto_dpif|INFO|system@ovs-system: Datapath supports truncate action
+2027-01-02T18:11:57.938Z|00010|ofproto_dpif|INFO|system@ovs-system: Datapath supports unique flow ids
+2027-01-02T18:11:57.938Z|00011|ofproto_dpif|INFO|system@ovs-system: Datapath supports clone action
+2027-01-02T18:11:57.938Z|00012|ofproto_dpif|INFO|system@ovs-system: Max sample nesting level probed as 10
+2027-01-02T18:11:57.938Z|00013|ofproto_dpif|INFO|system@ovs-system: Datapath supports eventmask in conntrack action
+2027-01-02T18:11:57.938Z|00014|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_clear action
+2027-01-02T18:11:57.938Z|00015|ofproto_dpif|INFO|system@ovs-system: Max dp_hash algorithm probed to be 1
+2027-01-02T18:11:57.938Z|00016|ofproto_dpif|INFO|system@ovs-system: Datapath supports check_pkt_len action
+2027-01-02T18:11:57.938Z|00017|ofproto_dpif|INFO|system@ovs-system: Datapath supports timeout policy in conntrack action
+2027-01-02T18:11:57.938Z|00018|ofproto_dpif|INFO|system@ovs-system: Datapath supports explicit drop action
+2027-01-02T18:11:57.938Z|00019|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zero_snat
+2027-01-02T18:11:57.938Z|00020|ofproto_dpif|INFO|system@ovs-system: Datapath supports add_mpls action
+2027-01-02T18:11:57.938Z|00021|ofproto_dpif|INFO|system@ovs-system: Datapath supports psample action
+2027-01-02T18:11:57.938Z|00022|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state
+2027-01-02T18:11:57.938Z|00023|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zone
+2027-01-02T18:11:57.938Z|00024|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_mark
+2027-01-02T18:11:57.938Z|00025|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_label
+2027-01-02T18:11:57.938Z|00026|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state_nat
+2027-01-02T18:11:57.938Z|00027|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple
+2027-01-02T18:11:57.938Z|00028|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple6
+2027-01-02T18:11:57.938Z|00029|ofproto_dpif|INFO|system@ovs-system: Datapath does not support IPv6 ND Extensions
+2027-01-02T18:11:57.938Z|00030|ofproto_dpif_upcall|INFO|Overriding n-handler-threads to 8, setting n-revalidator-threads to 3
+2027-01-02T18:11:57.938Z|00031|ofproto_dpif_upcall|INFO|Starting 11 threads
+2027-01-02T18:11:57.940Z|00032|bridge|INFO|bridge br-int: added interface br-int on port 65534
+2027-01-02T18:11:57.940Z|00033|bridge|INFO|bridge br-int: using datapath ID 0000c2935e8cb326
+2027-01-02T18:11:57.940Z|00034|connmgr|INFO|br-int: added service controller "punix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T18:11:57.941Z|00035|bridge|INFO|ovs-vswitchd (Open vSwitch) 3.7.1
+2027-01-02T18:11:58.112Z|00036|bridge|INFO|bridge br-ex: added interface br-ex on port 65534
+2027-01-02T18:11:58.112Z|00037|bridge|INFO|bridge br-ex: using datapath ID 000052b9ee508845
+2027-01-02T18:11:58.112Z|00038|connmgr|INFO|br-ex: added service controller "punix:/var/run/openvswitch/br-ex.mgmt"
+2027-01-02T18:12:07.941Z|00039|memory|INFO|14096 kB peak resident set size after 10.0 seconds
+2027-01-02T18:12:07.941Z|00040|memory|INFO|handlers:8 idl-cells-Open_vSwitch:199 ofconns:4 ports:2 revalidators:3 rules:34
+2027-01-02T18:12:10.335Z|00041|connmgr|INFO|br-int<->unix#5: 26 flow_mods 10 s ago (25 adds, 1 deletes)
+2027-01-02T18:12:14.509Z|00042|bridge|INFO|bridge br-int: added interface patch-br-int-to-provnet-1788dd02-7976-4347-91fd-d76a9bdef7aa on port 1
+2027-01-02T18:12:14.509Z|00043|bridge|INFO|bridge br-ex: added interface patch-provnet-1788dd02-7976-4347-91fd-d76a9bdef7aa-to-br-int on port 1
+2027-01-02T18:13:10.335Z|00044|connmgr|INFO|br-int<->unix#5: 689 flow_mods in the 2 s starting 55 s ago (669 adds, 18 deletes, 2 modifications)
+2027-01-02T18:13:55.200Z|00045|bridge|WARN|could not open network device tapa0c6a16b-63 (No such device)
+2027-01-02T18:13:55.207Z|00046|bridge|INFO|bridge br-int: added interface tapa0c6a16b-63 on port 2
+2027-01-02T18:13:56.285Z|00047|bridge|INFO|bridge br-int: added interface tapcf0772a9-50 on port 3
+2027-01-02T18:13:56.931Z|00048|bridge|WARN|could not open network device tap1e77a358-55 (No such device)
+2027-01-02T18:13:56.941Z|00049|bridge|INFO|bridge br-int: added interface tap1e77a358-55 on port 4
+2027-01-02T18:13:57.193Z|00050|bridge|INFO|bridge br-int: added interface tap809edfb9-10 on port 5
+2027-01-02T18:13:57.360Z|00051|bridge|WARN|could not open network device tapb2d25bca-88 (No such device)
+2027-01-02T18:13:57.366Z|00052|bridge|INFO|bridge br-int: added interface tapb2d25bca-88 on port 6
+2027-01-02T18:13:57.577Z|00053|bridge|INFO|bridge br-int: added interface tap327350f5-60 on port 7
+2027-01-02T18:13:58.413Z|00054|bridge|WARN|could not open network device tap54e3ece1-df (No such device)
+2027-01-02T18:13:58.418Z|00055|bridge|INFO|bridge br-int: added interface tap54e3ece1-df on port 8
+2027-01-02T18:13:58.638Z|00056|bridge|INFO|bridge br-int: added interface tap1a0e7ddc-50 on port 9
+2027-01-02T18:14:02.096Z|00057|bridge|INFO|bridge br-int: deleted interface tapa0c6a16b-63 on port 2
+2027-01-02T18:14:02.099Z|00058|bridge|WARN|could not open network device tapa0c6a16b-63 (No such device)
+2027-01-02T18:14:02.121Z|00059|bridge|INFO|bridge br-int: deleted interface tapcf0772a9-50 on port 3
+2027-01-02T18:14:02.501Z|00060|bridge|INFO|bridge br-int: deleted interface tap1e77a358-55 on port 4
+2027-01-02T18:14:02.504Z|00061|bridge|WARN|could not open network device tap1e77a358-55 (No such device)
+2027-01-02T18:14:02.528Z|00062|bridge|INFO|bridge br-int: deleted interface tap809edfb9-10 on port 5
+2027-01-02T18:14:10.335Z|00063|connmgr|INFO|br-int<->unix#5: 6863 flow_mods in the 28 s starting 29 s ago (4711 adds, 2122 deletes, 30 modifications)
+2027-01-02T18:14:45.964Z|00064|bridge|INFO|bridge br-int: deleted interface tap54e3ece1-df on port 8
+2027-01-02T18:14:45.968Z|00065|bridge|WARN|could not open network device tap54e3ece1-df (No such device)
+2027-01-02T18:14:45.987Z|00066|bridge|INFO|bridge br-int: deleted interface tap1a0e7ddc-50 on port 9
+2027-01-02T18:14:50.444Z|00067|bridge|INFO|bridge br-int: deleted interface tapb2d25bca-88 on port 6
+2027-01-02T18:14:50.448Z|00068|bridge|WARN|could not open network device tapb2d25bca-88 (No such device)
+2027-01-02T18:14:50.472Z|00069|bridge|INFO|bridge br-int: deleted interface tap327350f5-60 on port 7
+2027-01-02T18:15:01.538Z|00070|bridge|WARN|could not open network device tap5703957d-6b (No such device)
+2027-01-02T18:15:01.545Z|00071|bridge|INFO|bridge br-int: added interface tap5703957d-6b on port 10
+2027-01-02T18:15:01.747Z|00072|bridge|INFO|bridge br-int: added interface tap1457e736-50 on port 11
+2027-01-02T18:15:04.500Z|00073|bridge|WARN|could not open network device tap25d8ce65-f6 (No such device)
+2027-01-02T18:15:04.510Z|00074|bridge|INFO|bridge br-int: added interface tap25d8ce65-f6 on port 12
+2027-01-02T18:15:04.531Z|00075|bridge|WARN|could not open network device tapb188055a-82 (No such device)
+2027-01-02T18:15:04.537Z|00076|bridge|INFO|bridge br-int: added interface tapb188055a-82 on port 13
+2027-01-02T18:15:04.603Z|00077|bridge|WARN|could not open network device tap2d7322dc-ba (No such device)
+2027-01-02T18:15:04.613Z|00078|bridge|INFO|bridge br-int: added interface tap2d7322dc-ba on port 14
+2027-01-02T18:15:04.658Z|00079|bridge|WARN|could not open network device tap34b99c1b-e2 (No such device)
+2027-01-02T18:15:04.667Z|00080|bridge|INFO|bridge br-int: added interface tap34b99c1b-e2 on port 15
+2027-01-02T18:15:04.705Z|00081|bridge|WARN|could not open network device tape484a13b-14 (No such device)
+2027-01-02T18:15:04.713Z|00082|bridge|WARN|could not open network device tape484a13b-14 (No such device)
+2027-01-02T18:15:04.726Z|00083|bridge|INFO|bridge br-int: added interface tape484a13b-14 on port 16
+2027-01-02T18:15:04.764Z|00084|bridge|WARN|could not open network device tap0f191c40-22 (No such device)
+2027-01-02T18:15:04.771Z|00085|bridge|INFO|bridge br-int: added interface tap0f191c40-22 on port 17
+2027-01-02T18:15:04.812Z|00086|bridge|WARN|could not open network device tap599b2912-a6 (No such device)
+2027-01-02T18:15:04.816Z|00087|bridge|INFO|bridge br-int: added interface tap599b2912-a6 on port 18
+2027-01-02T18:15:04.884Z|00088|bridge|INFO|bridge br-int: added interface tap5c8a18b0-90 on port 19
+2027-01-02T18:15:05.149Z|00089|bridge|INFO|bridge br-int: added interface tap88703b5b-20 on port 20
+2027-01-02T18:15:05.748Z|00090|bridge|INFO|bridge br-int: added interface tap3c23d6fb-00 on port 21
+2027-01-02T18:15:06.561Z|00091|bridge|WARN|could not open network device tapde44ea31-93 (No such device)
+2027-01-02T18:15:06.565Z|00092|bridge|INFO|bridge br-int: added interface tapde44ea31-93 on port 22
+2027-01-02T18:15:06.588Z|00093|bridge|WARN|could not open network device tap13cb7ffd-6f (No such device)
+2027-01-02T18:15:06.594Z|00094|bridge|INFO|bridge br-int: added interface tap13cb7ffd-6f on port 23
+2027-01-02T18:15:06.624Z|00095|bridge|WARN|could not open network device tapcf676003-ce (No such device)
+2027-01-02T18:15:06.632Z|00096|bridge|INFO|bridge br-int: added interface tapcf676003-ce on port 24
+2027-01-02T18:15:06.660Z|00097|bridge|WARN|could not open network device tap614eee6a-5f (No such device)
+2027-01-02T18:15:06.665Z|00098|bridge|WARN|could not open network device tap614eee6a-5f (No such device)
+2027-01-02T18:15:06.667Z|00099|bridge|INFO|bridge br-int: added interface tap614eee6a-5f on port 25
+2027-01-02T18:15:06.699Z|00100|bridge|WARN|could not open network device tap1faf54f2-9a (No such device)
+2027-01-02T18:15:06.702Z|00101|bridge|WARN|could not open network device tap1faf54f2-9a (No such device)
+2027-01-02T18:15:06.705Z|00102|bridge|INFO|bridge br-int: added interface tap1faf54f2-9a on port 26
+2027-01-02T18:15:06.735Z|00103|bridge|WARN|could not open network device tap39c996ce-f5 (No such device)
+2027-01-02T18:15:06.739Z|00104|bridge|INFO|bridge br-int: added interface tap39c996ce-f5 on port 27
+2027-01-02T18:15:06.773Z|00105|bridge|WARN|could not open network device tapc3f6cde6-ec (No such device)
+2027-01-02T18:15:06.776Z|00106|bridge|INFO|bridge br-int: added interface tapc3f6cde6-ec on port 28
+2027-01-02T18:15:06.872Z|00107|bridge|INFO|bridge br-int: added interface tap208e0ecf-40 on port 29
+2027-01-02T18:15:07.202Z|00108|bridge|INFO|bridge br-int: added interface tapeb759ca0-f0 on port 30
+2027-01-02T18:15:08.007Z|00109|memory|INFO|peak resident set size grew 52% in last 180.1 seconds, from 14096 kB to 21392 kB
+2027-01-02T18:15:08.007Z|00110|memory|INFO|handlers:8 idl-cells-Open_vSwitch:1570 ofconns:4 ports:25 revalidators:3 rules:5632 udpif keys:12
+2027-01-02T18:15:08.026Z|00111|bridge|INFO|bridge br-int: added interface tap1b9c72dc-20 on port 31
+2027-01-02T18:15:10.335Z|00112|connmgr|INFO|br-int<->unix#5: 7678 flow_mods in the last 59 s (5034 adds, 2626 deletes, 18 modifications)
+2027-01-02T18:15:12.147Z|00113|bridge|WARN|could not open network device tap9eebdf52-a2 (No such device)
+2027-01-02T18:15:12.152Z|00114|bridge|INFO|bridge br-int: added interface tap9eebdf52-a2 on port 32
+2027-01-02T18:15:12.394Z|00115|bridge|INFO|bridge br-int: added interface tap92d72231-50 on port 33
+2027-01-02T18:15:32.429Z|00116|bridge|WARN|could not open network device tapa66c8f94-65 (No such device)
+2027-01-02T18:15:32.436Z|00117|bridge|INFO|bridge br-int: added interface tapa66c8f94-65 on port 34
+2027-01-02T18:15:37.735Z|00118|bridge|WARN|could not open network device tap41efa7ca-55 (No such device)
+2027-01-02T18:15:37.739Z|00119|bridge|INFO|bridge br-int: added interface tap41efa7ca-55 on port 35
+2027-01-02T18:15:38.056Z|00120|bridge|INFO|bridge br-int: added interface tap220d30a3-70 on port 36
+2027-01-02T18:15:43.336Z|00121|bridge|INFO|bridge br-int: deleted interface tap41efa7ca-55 on port 35
+2027-01-02T18:15:43.339Z|00122|bridge|WARN|could not open network device tap41efa7ca-55 (No such device)
+2027-01-02T18:15:43.368Z|00123|bridge|INFO|bridge br-int: deleted interface tap220d30a3-70 on port 36
+2027-01-02T18:15:43.371Z|00124|bridge|WARN|could not open network device tap41efa7ca-55 (No such device)
+2027-01-02T18:15:43.377Z|00125|bridge|WARN|could not open network device tap41efa7ca-55 (No such device)
+2027-01-02T18:15:43.386Z|00126|bridge|WARN|could not open network device tap41efa7ca-55 (No such device)
+2027-01-02T18:15:44.859Z|00127|bridge|INFO|bridge br-int: deleted interface tap9eebdf52-a2 on port 32
+2027-01-02T18:15:44.863Z|00128|bridge|WARN|could not open network device tap9eebdf52-a2 (No such device)
+2027-01-02T18:15:44.892Z|00129|bridge|INFO|bridge br-int: deleted interface tap92d72231-50 on port 33
+2027-01-02T18:15:46.955Z|00130|bridge|INFO|bridge br-int: deleted interface tap25d8ce65-f6 on port 12
+2027-01-02T18:15:46.958Z|00131|bridge|WARN|could not open network device tap25d8ce65-f6 (No such device)
+2027-01-02T18:15:47.005Z|00132|bridge|INFO|bridge br-int: deleted interface tapb188055a-82 on port 13
+2027-01-02T18:15:47.010Z|00133|bridge|WARN|could not open network device tapb188055a-82 (No such device)
+2027-01-02T18:15:47.028Z|00134|bridge|INFO|bridge br-int: deleted interface tap5c8a18b0-90 on port 19
+2027-01-02T18:15:47.047Z|00135|bridge|INFO|bridge br-int: deleted interface tap2d7322dc-ba on port 14
+2027-01-02T18:15:47.051Z|00136|bridge|WARN|could not open network device tap2d7322dc-ba (No such device)
+2027-01-02T18:15:47.075Z|00137|bridge|INFO|bridge br-int: deleted interface tap34b99c1b-e2 on port 15
+2027-01-02T18:15:47.078Z|00138|bridge|WARN|could not open network device tap34b99c1b-e2 (No such device)
+2027-01-02T18:15:47.105Z|00139|bridge|INFO|bridge br-int: deleted interface tape484a13b-14 on port 16
+2027-01-02T18:15:47.108Z|00140|bridge|WARN|could not open network device tape484a13b-14 (No such device)
+2027-01-02T18:15:47.136Z|00141|bridge|INFO|bridge br-int: deleted interface tap0f191c40-22 on port 17
+2027-01-02T18:15:47.140Z|00142|bridge|WARN|could not open network device tap0f191c40-22 (No such device)
+2027-01-02T18:15:47.165Z|00143|bridge|INFO|bridge br-int: deleted interface tap599b2912-a6 on port 18
+2027-01-02T18:15:47.170Z|00144|bridge|WARN|could not open network device tap599b2912-a6 (No such device)
+2027-01-02T18:15:47.247Z|00145|bridge|INFO|bridge br-int: deleted interface tap88703b5b-20 on port 20
+2027-01-02T18:15:47.324Z|00146|bridge|INFO|bridge br-int: deleted interface tap3c23d6fb-00 on port 21
+2027-01-02T18:15:48.965Z|00147|bridge|INFO|bridge br-int: deleted interface tapde44ea31-93 on port 22
+2027-01-02T18:15:48.968Z|00148|bridge|WARN|could not open network device tapde44ea31-93 (No such device)
+2027-01-02T18:15:48.998Z|00149|bridge|INFO|bridge br-int: deleted interface tap13cb7ffd-6f on port 23
+2027-01-02T18:15:49.003Z|00150|bridge|WARN|could not open network device tap13cb7ffd-6f (No such device)
+2027-01-02T18:15:49.007Z|00151|bridge|INFO|bridge br-int: deleted interface tap208e0ecf-40 on port 29
+2027-01-02T18:15:49.011Z|00152|bridge|WARN|could not open network device tap13cb7ffd-6f (No such device)
+2027-01-02T18:15:49.036Z|00153|bridge|INFO|bridge br-int: deleted interface tapcf676003-ce on port 24
+2027-01-02T18:15:49.040Z|00154|bridge|WARN|could not open network device tapcf676003-ce (No such device)
+2027-01-02T18:15:49.065Z|00155|bridge|INFO|bridge br-int: deleted interface tap614eee6a-5f on port 25
+2027-01-02T18:15:49.068Z|00156|bridge|WARN|could not open network device tap614eee6a-5f (No such device)
+2027-01-02T18:15:49.094Z|00157|bridge|INFO|bridge br-int: deleted interface tap1faf54f2-9a on port 26
+2027-01-02T18:15:49.098Z|00158|bridge|WARN|could not open network device tap1faf54f2-9a (No such device)
+2027-01-02T18:15:49.123Z|00159|ofproto|WARN|br-int: cannot get STP status on nonexistent port 27
+2027-01-02T18:15:49.123Z|00160|ofproto|WARN|br-int: cannot get RSTP status on nonexistent port 27
+2027-01-02T18:15:49.125Z|00161|bridge|INFO|bridge br-int: deleted interface tap39c996ce-f5 on port 27
+2027-01-02T18:15:49.129Z|00162|bridge|WARN|could not open network device tap39c996ce-f5 (No such device)
+2027-01-02T18:15:49.161Z|00163|bridge|INFO|bridge br-int: deleted interface tapc3f6cde6-ec on port 28
+2027-01-02T18:15:49.165Z|00164|bridge|WARN|could not open network device tapc3f6cde6-ec (No such device)
+2027-01-02T18:15:49.253Z|00165|bridge|INFO|bridge br-int: deleted interface tapeb759ca0-f0 on port 30
+2027-01-02T18:15:49.334Z|00166|bridge|INFO|bridge br-int: deleted interface tap1b9c72dc-20 on port 31
+2027-01-02T18:16:00.340Z|00167|bridge|INFO|bridge br-int: deleted interface tapa66c8f94-65 on port 34
+2027-01-02T18:16:00.343Z|00168|bridge|WARN|could not open network device tapa66c8f94-65 (No such device)
+2027-01-02T18:16:00.831Z|00169|bridge|WARN|could not open network device tap0758ef7d-44 (No such device)
+2027-01-02T18:16:00.835Z|00170|bridge|INFO|bridge br-int: added interface tap0758ef7d-44 on port 37
+2027-01-02T18:16:01.082Z|00171|bridge|INFO|bridge br-int: added interface tapb5e6524e-c0 on port 38
+2027-01-02T18:16:02.327Z|00172|bridge|WARN|could not open network device tapa66c8f94-65 (No such device)
+2027-01-02T18:16:02.332Z|00173|bridge|INFO|bridge br-int: added interface tapa66c8f94-65 on port 39
+2027-01-02T18:16:07.631Z|00174|bridge|WARN|could not open network device tap910b2dd9-42 (No such device)
+2027-01-02T18:16:07.639Z|00175|bridge|INFO|bridge br-int: added interface tap910b2dd9-42 on port 40
+2027-01-02T18:16:07.928Z|00176|bridge|INFO|bridge br-int: added interface tap29bfe547-f0 on port 41
+2027-01-02T18:16:10.334Z|00177|connmgr|INFO|br-int<->unix#5: 7579 flow_mods in the last 58 s (2390 adds, 5180 deletes, 9 modifications)
+2027-01-02T18:16:10.420Z|00178|bridge|WARN|could not open network device tapb2e9c7ce-10 (No such device)
+2027-01-02T18:16:10.424Z|00179|bridge|INFO|bridge br-int: added interface tapb2e9c7ce-10 on port 42
+2027-01-02T18:16:11.584Z|00180|bridge|INFO|bridge br-int: deleted interface tapb2e9c7ce-10 on port 42
+2027-01-02T18:16:11.588Z|00181|bridge|WARN|could not open network device tapb2e9c7ce-10 (No such device)
+2027-01-02T18:16:13.269Z|00182|bridge|WARN|could not open network device tapd6319b9e-37 (No such device)
+2027-01-02T18:16:13.273Z|00183|bridge|INFO|bridge br-int: added interface tapd6319b9e-37 on port 43
+2027-01-02T18:16:13.575Z|00184|bridge|INFO|bridge br-int: added interface tapb3076daf-70 on port 44
+2027-01-02T18:16:17.905Z|00185|bridge|INFO|bridge br-int: deleted interface tap910b2dd9-42 on port 40
+2027-01-02T18:16:17.909Z|00186|bridge|WARN|could not open network device tap910b2dd9-42 (No such device)
+2027-01-02T18:16:17.936Z|00187|bridge|INFO|bridge br-int: deleted interface tap29bfe547-f0 on port 41
+2027-01-02T18:16:26.130Z|00188|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:16:26.134Z|00189|bridge|INFO|bridge br-int: added interface tape3de4ead-b6 on port 45
+2027-01-02T18:16:26.565Z|00190|bridge|INFO|bridge br-int: added interface tap1466db4e-80 on port 46
+2027-01-02T18:16:29.948Z|00191|bridge|INFO|bridge br-int: deleted interface tapa66c8f94-65 on port 39
+2027-01-02T18:16:29.952Z|00192|bridge|WARN|could not open network device tapa66c8f94-65 (No such device)
+2027-01-02T18:16:37.204Z|00193|bridge|WARN|could not open network device tap8b3378f4-2c (No such device)
+2027-01-02T18:16:37.209Z|00194|bridge|INFO|bridge br-int: added interface tap8b3378f4-2c on port 47
+2027-01-02T18:16:40.468Z|00195|bridge|INFO|bridge br-int: deleted interface tap8b3378f4-2c on port 47
+2027-01-02T18:16:40.471Z|00196|bridge|WARN|could not open network device tap8b3378f4-2c (No such device)
+2027-01-02T18:16:41.357Z|00197|bridge|INFO|bridge br-int: deleted interface tapd6319b9e-37 on port 43
+2027-01-02T18:16:41.360Z|00198|bridge|WARN|could not open network device tapd6319b9e-37 (No such device)
+2027-01-02T18:16:41.399Z|00199|bridge|INFO|bridge br-int: deleted interface tapb3076daf-70 on port 44
+2027-01-02T18:17:03.863Z|00200|bridge|WARN|could not open network device tap8b3378f4-2c (No such device)
+2027-01-02T18:17:03.866Z|00201|bridge|INFO|bridge br-int: added interface tap8b3378f4-2c on port 48
+2027-01-02T18:17:07.954Z|00202|bridge|INFO|bridge br-int: deleted interface tap0758ef7d-44 on port 37
+2027-01-02T18:17:07.957Z|00203|bridge|WARN|could not open network device tap0758ef7d-44 (No such device)
+2027-01-02T18:17:07.984Z|00204|bridge|INFO|bridge br-int: deleted interface tapb5e6524e-c0 on port 38
+2027-01-02T18:17:08.386Z|00205|bridge|INFO|bridge br-int: deleted interface tape3de4ead-b6 on port 45
+2027-01-02T18:17:08.389Z|00206|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:17:08.412Z|00207|bridge|INFO|bridge br-int: deleted interface tap1466db4e-80 on port 46
+2027-01-02T18:17:10.335Z|00208|connmgr|INFO|br-int<->unix#5: 2187 flow_mods in the 58 s starting 59 s ago (1040 adds, 1144 deletes, 3 modifications)
+2027-01-02T18:17:12.020Z|00209|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:17:12.024Z|00210|bridge|INFO|bridge br-int: added interface tape3de4ead-b6 on port 49
+2027-01-02T18:17:12.331Z|00211|bridge|INFO|bridge br-int: added interface tap1466db4e-80 on port 50
+2027-01-02T18:17:15.197Z|00212|bridge|WARN|could not open network device tapd6319b9e-37 (No such device)
+2027-01-02T18:17:15.201Z|00213|bridge|INFO|bridge br-int: added interface tapd6319b9e-37 on port 51
+2027-01-02T18:17:15.489Z|00214|bridge|INFO|bridge br-int: added interface tapb3076daf-70 on port 52
+2027-01-02T18:17:19.076Z|00215|bridge|WARN|could not open network device tapdd47e419-0b (No such device)
+2027-01-02T18:17:19.080Z|00216|bridge|INFO|bridge br-int: added interface tapdd47e419-0b on port 53
+2027-01-02T18:17:19.378Z|00217|bridge|INFO|bridge br-int: added interface tapad812b92-10 on port 54
+2027-01-02T18:17:32.668Z|00218|bridge|INFO|bridge br-int: deleted interface tap8b3378f4-2c on port 48
+2027-01-02T18:17:32.672Z|00219|bridge|WARN|could not open network device tap8b3378f4-2c (No such device)
+2027-01-02T18:17:39.596Z|00220|bridge|INFO|bridge br-int: deleted interface tapd6319b9e-37 on port 51
+2027-01-02T18:17:39.599Z|00221|bridge|WARN|could not open network device tapd6319b9e-37 (No such device)
+2027-01-02T18:17:39.622Z|00222|bridge|INFO|bridge br-int: deleted interface tapb3076daf-70 on port 52
+2027-01-02T18:17:54.099Z|00223|bridge|INFO|bridge br-int: deleted interface tapdd47e419-0b on port 53
+2027-01-02T18:17:54.102Z|00224|bridge|WARN|could not open network device tapdd47e419-0b (No such device)
+2027-01-02T18:17:54.120Z|00225|bridge|INFO|bridge br-int: deleted interface tapad812b92-10 on port 54
+2027-01-02T18:17:55.598Z|00226|bridge|INFO|bridge br-int: deleted interface tap5703957d-6b on port 10
+2027-01-02T18:17:55.601Z|00227|bridge|WARN|could not open network device tap5703957d-6b (No such device)
+2027-01-02T18:17:55.631Z|00228|bridge|INFO|bridge br-int: deleted interface tap1457e736-50 on port 11
+2027-01-02T18:17:56.042Z|00229|bridge|INFO|bridge br-int: deleted interface tape3de4ead-b6 on port 49
+2027-01-02T18:17:56.045Z|00230|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:17:56.066Z|00231|bridge|INFO|bridge br-int: deleted interface tap1466db4e-80 on port 50
+2027-01-02T18:17:56.528Z|00232|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:17:56.531Z|00233|bridge|INFO|bridge br-int: added interface tape3de4ead-b6 on port 55
+2027-01-02T18:17:56.794Z|00234|bridge|INFO|bridge br-int: added interface tap1466db4e-80 on port 56
+2027-01-02T18:17:59.403Z|00235|bridge|WARN|could not open network device tapdd47e419-0b (No such device)
+2027-01-02T18:17:59.408Z|00236|bridge|INFO|bridge br-int: added interface tapdd47e419-0b on port 57
+2027-01-02T18:17:59.715Z|00237|bridge|INFO|bridge br-int: added interface tapad812b92-10 on port 58
+2027-01-02T18:18:03.221Z|00238|bridge|WARN|could not open network device tap46fdd576-d6 (No such device)
+2027-01-02T18:18:03.227Z|00239|bridge|INFO|bridge br-int: added interface tap46fdd576-d6 on port 59
+2027-01-02T18:18:03.502Z|00240|bridge|INFO|bridge br-int: added interface tap21a59f0b-80 on port 60
+2027-01-02T18:18:06.959Z|00241|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:06.974Z|00242|bridge|INFO|bridge br-int: added interface tap6ef959cc-66 on port 61
+2027-01-02T18:18:07.285Z|00243|bridge|INFO|bridge br-int: added interface tap9b4cf8e6-40 on port 62
+2027-01-02T18:18:10.335Z|00244|connmgr|INFO|br-int<->unix#5: 3956 flow_mods in the last 58 s (2075 adds, 1872 deletes, 9 modifications)
+2027-01-02T18:18:15.707Z|00245|bridge|WARN|could not open network device tapb63ec63c-42 (No such device)
+2027-01-02T18:18:15.713Z|00246|bridge|INFO|bridge br-int: added interface tapb63ec63c-42 on port 63
+2027-01-02T18:18:18.998Z|00247|bridge|INFO|bridge br-int: deleted interface tape3de4ead-b6 on port 55
+2027-01-02T18:18:19.001Z|00248|bridge|WARN|could not open network device tape3de4ead-b6 (No such device)
+2027-01-02T18:18:19.035Z|00249|bridge|INFO|bridge br-int: deleted interface tap1466db4e-80 on port 56
+2027-01-02T18:18:21.583Z|00250|bridge|INFO|bridge br-int: deleted interface tapdd47e419-0b on port 57
+2027-01-02T18:18:21.586Z|00251|bridge|WARN|could not open network device tapdd47e419-0b (No such device)
+2027-01-02T18:18:21.624Z|00252|bridge|INFO|bridge br-int: deleted interface tapad812b92-10 on port 58
+2027-01-02T18:18:22.833Z|00253|bridge|WARN|could not open network device tap87ed2187-cb (No such device)
+2027-01-02T18:18:22.845Z|00254|bridge|INFO|bridge br-int: added interface tap87ed2187-cb on port 64
+2027-01-02T18:18:22.883Z|00255|bridge|WARN|could not open network device tap3a0221b0-99 (No such device)
+2027-01-02T18:18:22.887Z|00256|bridge|INFO|bridge br-int: added interface tap3a0221b0-99 on port 65
+2027-01-02T18:18:23.106Z|00257|bridge|INFO|bridge br-int: added interface tap1466db4e-80 on port 66
+2027-01-02T18:18:25.743Z|00258|bridge|WARN|could not open network device tap96f18e10-8e (No such device)
+2027-01-02T18:18:25.760Z|00259|bridge|INFO|bridge br-int: added interface tap96f18e10-8e on port 67
+2027-01-02T18:18:26.115Z|00260|bridge|INFO|bridge br-int: added interface tapad812b92-10 on port 68
+2027-01-02T18:18:34.453Z|00261|bridge|WARN|could not open network device tapb431e73f-4e (No such device)
+2027-01-02T18:18:34.461Z|00262|bridge|INFO|bridge br-int: added interface tapb431e73f-4e on port 69
+2027-01-02T18:18:38.456Z|00263|bridge|INFO|bridge br-int: deleted interface tap6ef959cc-66 on port 61
+2027-01-02T18:18:38.459Z|00264|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:38.493Z|00265|bridge|INFO|bridge br-int: deleted interface tap9b4cf8e6-40 on port 62
+2027-01-02T18:18:40.000Z|00266|bridge|INFO|bridge br-int: deleted interface tapb431e73f-4e on port 69
+2027-01-02T18:18:40.003Z|00267|bridge|WARN|could not open network device tapb431e73f-4e (No such device)
+2027-01-02T18:18:42.363Z|00268|bridge|INFO|bridge br-int: deleted interface tap3a0221b0-99 on port 65
+2027-01-02T18:18:42.366Z|00269|bridge|WARN|could not open network device tap3a0221b0-99 (No such device)
+2027-01-02T18:18:42.822Z|00270|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:42.826Z|00271|bridge|INFO|bridge br-int: added interface tap6ef959cc-66 on port 70
+2027-01-02T18:18:43.121Z|00272|bridge|INFO|bridge br-int: added interface tap9b4cf8e6-40 on port 71
+2027-01-02T18:18:43.603Z|00273|bridge|INFO|bridge br-int: deleted interface tapb63ec63c-42 on port 63
+2027-01-02T18:18:43.606Z|00274|bridge|WARN|could not open network device tapb63ec63c-42 (No such device)
+2027-01-02T18:18:44.817Z|00275|bridge|INFO|bridge br-int: deleted interface tap6ef959cc-66 on port 70
+2027-01-02T18:18:44.821Z|00276|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:44.854Z|00277|bridge|INFO|bridge br-int: deleted interface tap9b4cf8e6-40 on port 71
+2027-01-02T18:18:45.951Z|00278|bridge|INFO|bridge br-int: deleted interface tap46fdd576-d6 on port 59
+2027-01-02T18:18:45.955Z|00279|bridge|WARN|could not open network device tap46fdd576-d6 (No such device)
+2027-01-02T18:18:45.982Z|00280|bridge|INFO|bridge br-int: deleted interface tap21a59f0b-80 on port 60
+2027-01-02T18:18:47.286Z|00281|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:47.300Z|00282|bridge|INFO|bridge br-int: added interface tap6ef959cc-66 on port 72
+2027-01-02T18:18:47.545Z|00283|bridge|INFO|bridge br-int: added interface tap9b4cf8e6-40 on port 73
+2027-01-02T18:18:49.320Z|00284|bridge|INFO|bridge br-int: deleted interface tap6ef959cc-66 on port 72
+2027-01-02T18:18:49.323Z|00285|bridge|WARN|could not open network device tap6ef959cc-66 (No such device)
+2027-01-02T18:18:49.350Z|00286|bridge|INFO|bridge br-int: deleted interface tap9b4cf8e6-40 on port 73
+2027-01-02T18:18:55.103Z|00287|bridge|WARN|could not open network device tapbda6fafe-75 (No such device)
+2027-01-02T18:18:55.109Z|00288|bridge|INFO|bridge br-int: added interface tapbda6fafe-75 on port 74
+2027-01-02T18:18:55.379Z|00289|bridge|INFO|bridge br-int: added interface tap945271d3-60 on port 75
+2027-01-02T18:18:55.626Z|00290|bridge|WARN|could not open network device tapf2f311d7-74 (No such device)
+2027-01-02T18:18:55.630Z|00291|bridge|INFO|bridge br-int: added interface tapf2f311d7-74 on port 76
+2027-01-02T18:18:56.425Z|00292|bridge|INFO|bridge br-int: deleted interface tap96f18e10-8e on port 67
+2027-01-02T18:18:56.428Z|00293|bridge|WARN|could not open network device tap96f18e10-8e (No such device)
+2027-01-02T18:18:56.455Z|00294|bridge|INFO|bridge br-int: deleted interface tapad812b92-10 on port 68
+2027-01-02T18:19:01.476Z|00295|bridge|WARN|could not open network device tap96f18e10-8e (No such device)
+2027-01-02T18:19:01.485Z|00296|bridge|INFO|bridge br-int: added interface tap96f18e10-8e on port 77
+2027-01-02T18:19:02.006Z|00297|bridge|INFO|bridge br-int: added interface tapad812b92-10 on port 78
+2027-01-02T18:19:02.271Z|00298|bridge|INFO|bridge br-int: deleted interface tap87ed2187-cb on port 64
+2027-01-02T18:19:02.275Z|00299|bridge|WARN|could not open network device tap87ed2187-cb (No such device)
+2027-01-02T18:19:02.303Z|00300|bridge|INFO|bridge br-int: deleted interface tap1466db4e-80 on port 66
+2027-01-02T18:19:05.004Z|00301|bridge|WARN|could not open network device tapb8c65fb1-06 (No such device)
+2027-01-02T18:19:05.015Z|00302|bridge|INFO|bridge br-int: added interface tapb8c65fb1-06 on port 79
+2027-01-02T18:19:06.060Z|00303|bridge|WARN|could not open network device tap901b25c3-2a (No such device)
+2027-01-02T18:19:06.064Z|00304|bridge|INFO|bridge br-int: added interface tap901b25c3-2a on port 80
+2027-01-02T18:19:06.353Z|00305|bridge|INFO|bridge br-int: added interface tap57f06857-90 on port 81
+2027-01-02T18:19:09.902Z|00306|bridge|INFO|bridge br-int: deleted interface tap901b25c3-2a on port 80
+2027-01-02T18:19:09.908Z|00307|bridge|WARN|could not open network device tap901b25c3-2a (No such device)
+2027-01-02T18:19:09.937Z|00308|bridge|INFO|bridge br-int: deleted interface tap57f06857-90 on port 81
+2027-01-02T18:19:10.335Z|00309|connmgr|INFO|br-int<->unix#5: 4465 flow_mods in the last 54 s (1838 adds, 2624 deletes, 3 modifications)
+2027-01-02T18:19:22.948Z|00310|bridge|INFO|bridge br-int: deleted interface tap96f18e10-8e on port 77
+2027-01-02T18:19:22.951Z|00311|bridge|WARN|could not open network device tap96f18e10-8e (No such device)
+2027-01-02T18:19:22.989Z|00312|bridge|INFO|bridge br-int: deleted interface tapad812b92-10 on port 78
+2027-01-02T18:19:57.898Z|00313|bridge|INFO|bridge br-int: deleted interface tapb8c65fb1-06 on port 79
+2027-01-02T18:19:57.901Z|00314|bridge|WARN|could not open network device tapb8c65fb1-06 (No such device)
+2027-01-02T18:20:01.506Z|00315|bridge|INFO|bridge br-int: deleted interface tapf2f311d7-74 on port 76
+2027-01-02T18:20:01.509Z|00316|bridge|WARN|could not open network device tapf2f311d7-74 (No such device)
+2027-01-02T18:20:02.776Z|00317|bridge|INFO|bridge br-int: deleted interface tapbda6fafe-75 on port 74
+2027-01-02T18:20:02.779Z|00318|bridge|WARN|could not open network device tapbda6fafe-75 (No such device)
+2027-01-02T18:20:02.818Z|00319|bridge|INFO|bridge br-int: deleted interface tap945271d3-60 on port 75
+2027-01-02T18:20:08.628Z|00320|bridge|WARN|could not open network device tapb84566d9-ba (No such device)
+2027-01-02T18:20:08.634Z|00321|bridge|INFO|bridge br-int: added interface tapb84566d9-ba on port 82
+2027-01-02T18:20:08.978Z|00322|bridge|INFO|bridge br-int: added interface tap95c1c3c2-d0 on port 83
+2027-01-02T18:20:10.317Z|00323|bridge|WARN|could not open network device tapbe4960b3-15 (No such device)
+2027-01-02T18:20:10.320Z|00324|bridge|INFO|bridge br-int: added interface tapbe4960b3-15 on port 84
+2027-01-02T18:20:10.334Z|00325|connmgr|INFO|br-int<->unix#5: 3494 flow_mods in the last 53 s (1848 adds, 1634 deletes, 12 modifications)
+2027-01-02T18:20:10.370Z|00326|bridge|INFO|bridge br-int: deleted interface tapb84566d9-ba on port 82
+2027-01-02T18:20:10.374Z|00327|bridge|WARN|could not open network device tapb84566d9-ba (No such device)
+2027-01-02T18:20:10.381Z|00328|bridge|WARN|could not open network device tapb84566d9-ba (No such device)
+2027-01-02T18:20:10.593Z|00329|bridge|INFO|bridge br-int: added interface tap9935c030-60 on port 85
+2027-01-02T18:20:10.661Z|00330|bridge|INFO|bridge br-int: deleted interface tap95c1c3c2-d0 on port 83
+2027-01-02T18:20:12.885Z|00331|bridge|WARN|could not open network device tap4a3bed1c-cf (No such device)
+2027-01-02T18:20:12.910Z|00332|bridge|INFO|bridge br-int: added interface tap4a3bed1c-cf on port 86
+2027-01-02T18:20:13.205Z|00333|bridge|INFO|bridge br-int: added interface tap95c1c3c2-d0 on port 87
+2027-01-02T18:20:13.967Z|00334|bridge|WARN|could not open network device tapc29a4efe-2e (No such device)
+2027-01-02T18:20:13.971Z|00335|bridge|INFO|bridge br-int: added interface tapc29a4efe-2e on port 88
+2027-01-02T18:20:14.202Z|00336|bridge|INFO|bridge br-int: added interface tap99f8e16d-50 on port 89
+2027-01-02T18:20:15.924Z|00337|bridge|INFO|bridge br-int: deleted interface tap4a3bed1c-cf on port 86
+2027-01-02T18:20:15.927Z|00338|bridge|WARN|could not open network device tap4a3bed1c-cf (No such device)
+2027-01-02T18:20:15.954Z|00339|bridge|INFO|bridge br-int: deleted interface tap95c1c3c2-d0 on port 87
+2027-01-02T18:20:44.265Z|00340|bridge|INFO|bridge br-int: deleted interface tapbe4960b3-15 on port 84
+2027-01-02T18:20:44.269Z|00341|bridge|WARN|could not open network device tapbe4960b3-15 (No such device)
+2027-01-02T18:20:44.295Z|00342|bridge|INFO|bridge br-int: deleted interface tap9935c030-60 on port 85
+2027-01-02T18:20:44.713Z|00343|bridge|WARN|could not open network device tap1e1a938b-64 (No such device)
+2027-01-02T18:20:44.716Z|00344|bridge|INFO|bridge br-int: added interface tap1e1a938b-64 on port 90
+2027-01-02T18:20:58.195Z|00345|bridge|WARN|could not open network device tap3d03475a-fb (No such device)
+2027-01-02T18:20:58.199Z|00346|bridge|INFO|bridge br-int: added interface tap3d03475a-fb on port 91
+2027-01-02T18:20:58.454Z|00347|bridge|INFO|bridge br-int: added interface tap796212d7-80 on port 92
+2027-01-02T18:21:03.454Z|00348|bridge|WARN|could not open network device tap245aeec8-e1 (No such device)
+2027-01-02T18:21:03.457Z|00349|bridge|INFO|bridge br-int: added interface tap245aeec8-e1 on port 93
+2027-01-02T18:21:03.740Z|00350|bridge|INFO|bridge br-int: added interface tap92e6b87c-a0 on port 94
+2027-01-02T18:21:10.335Z|00351|connmgr|INFO|br-int<->unix#5: 4618 flow_mods in the 54 s starting 59 s ago (2761 adds, 1845 deletes, 12 modifications)
+2027-01-02T18:21:14.902Z|00352|bridge|INFO|bridge br-int: deleted interface tap1e1a938b-64 on port 90
+2027-01-02T18:21:14.907Z|00353|bridge|WARN|could not open network device tap1e1a938b-64 (No such device)
+2027-01-02T18:21:17.636Z|00354|bridge|INFO|bridge br-int: deleted interface tapc29a4efe-2e on port 88
+2027-01-02T18:21:17.640Z|00355|bridge|WARN|could not open network device tapc29a4efe-2e (No such device)
+2027-01-02T18:21:17.669Z|00356|bridge|INFO|bridge br-int: deleted interface tap99f8e16d-50 on port 89
+2027-01-02T18:21:19.311Z|00357|bridge|WARN|could not open network device tap94a8422d-be (No such device)
+2027-01-02T18:21:19.315Z|00358|bridge|INFO|bridge br-int: added interface tap94a8422d-be on port 95
+2027-01-02T18:21:19.603Z|00359|bridge|INFO|bridge br-int: added interface tap2251eb62-a0 on port 96
+2027-01-02T18:21:21.213Z|00360|bridge|WARN|could not open network device tap16bfb045-fb (No such device)
+2027-01-02T18:21:21.221Z|00361|bridge|INFO|bridge br-int: added interface tap16bfb045-fb on port 97
+2027-01-02T18:21:21.500Z|00362|bridge|INFO|bridge br-int: added interface tap99f8e16d-50 on port 98
+2027-01-02T18:21:27.401Z|00363|bridge|INFO|bridge br-int: deleted interface tap3d03475a-fb on port 91
+2027-01-02T18:21:27.405Z|00364|bridge|WARN|could not open network device tap3d03475a-fb (No such device)
+2027-01-02T18:21:27.445Z|00365|bridge|INFO|bridge br-int: deleted interface tap796212d7-80 on port 92
+2027-01-02T18:21:36.925Z|00366|bridge|WARN|could not open network device tapd9e36c0e-bb (No such device)
+2027-01-02T18:21:36.929Z|00367|bridge|INFO|bridge br-int: added interface tapd9e36c0e-bb on port 99
+2027-01-02T18:21:47.232Z|00368|bridge|WARN|could not open network device tapdcc26028-e4 (No such device)
+2027-01-02T18:21:47.236Z|00369|bridge|INFO|bridge br-int: added interface tapdcc26028-e4 on port 100
+2027-01-02T18:21:47.509Z|00370|bridge|INFO|bridge br-int: added interface tap57f06857-90 on port 101
+2027-01-02T18:21:48.140Z|00371|bridge|INFO|bridge br-int: deleted interface tapdcc26028-e4 on port 100
+2027-01-02T18:21:48.144Z|00372|bridge|WARN|could not open network device tapdcc26028-e4 (No such device)
+2027-01-02T18:21:48.170Z|00373|bridge|INFO|bridge br-int: deleted interface tap57f06857-90 on port 101
+2027-01-02T18:21:51.863Z|00374|bridge|INFO|bridge br-int: deleted interface tap16bfb045-fb on port 97
+2027-01-02T18:21:51.866Z|00375|bridge|WARN|could not open network device tap16bfb045-fb (No such device)
+2027-01-02T18:21:51.885Z|00376|bridge|INFO|bridge br-int: deleted interface tap99f8e16d-50 on port 98
+2027-01-02T18:21:54.139Z|00377|bridge|INFO|bridge br-int: deleted interface tap94a8422d-be on port 95
+2027-01-02T18:21:54.142Z|00378|bridge|WARN|could not open network device tap94a8422d-be (No such device)
+2027-01-02T18:21:54.161Z|00379|bridge|INFO|bridge br-int: deleted interface tap2251eb62-a0 on port 96
+2027-01-02T18:21:55.364Z|00380|bridge|WARN|could not open network device tap9595c74b-5c (No such device)
+2027-01-02T18:21:55.367Z|00381|bridge|INFO|bridge br-int: added interface tap9595c74b-5c on port 102
+2027-01-02T18:21:55.622Z|00382|bridge|INFO|bridge br-int: added interface tap99f8e16d-50 on port 103
+2027-01-02T18:22:02.958Z|00383|bridge|WARN|could not open network device tape529fbcb-37 (No such device)
+2027-01-02T18:22:02.965Z|00384|bridge|INFO|bridge br-int: added interface tape529fbcb-37 on port 104
+2027-01-02T18:22:03.281Z|00385|bridge|INFO|bridge br-int: added interface tap2251eb62-a0 on port 105
+2027-01-02T18:22:10.335Z|00386|connmgr|INFO|br-int<->unix#5: 3409 flow_mods in the 53 s starting 57 s ago (1584 adds, 1822 deletes, 3 modifications)
+2027-01-02T18:22:15.029Z|00387|bridge|WARN|could not open network device tap8bda537c-76 (No such device)
+2027-01-02T18:22:15.033Z|00388|bridge|INFO|bridge br-int: added interface tap8bda537c-76 on port 106
+2027-01-02T18:22:28.080Z|00389|bridge|WARN|could not open network device tapf33ad9ed-7e (No such device)
+2027-01-02T18:22:28.085Z|00390|bridge|INFO|bridge br-int: added interface tapf33ad9ed-7e on port 107
+2027-01-02T18:22:28.414Z|00391|bridge|INFO|bridge br-int: added interface tapfc2c40c2-20 on port 108
+2027-01-02T18:22:28.779Z|00392|bridge|INFO|bridge br-int: deleted interface tap9595c74b-5c on port 102
+2027-01-02T18:22:28.782Z|00393|bridge|WARN|could not open network device tap9595c74b-5c (No such device)
+2027-01-02T18:22:28.807Z|00394|bridge|INFO|bridge br-int: deleted interface tap99f8e16d-50 on port 103
+2027-01-02T18:22:38.133Z|00395|bridge|INFO|bridge br-int: deleted interface tape529fbcb-37 on port 104
+2027-01-02T18:22:38.136Z|00396|bridge|WARN|could not open network device tape529fbcb-37 (No such device)
+2027-01-02T18:22:38.180Z|00397|bridge|INFO|bridge br-int: deleted interface tap2251eb62-a0 on port 105
+2027-01-02T18:22:52.796Z|00398|bridge|INFO|bridge br-int: deleted interface tap8bda537c-76 on port 106
+2027-01-02T18:22:52.801Z|00399|bridge|WARN|could not open network device tap8bda537c-76 (No such device)
+2027-01-02T18:23:10.336Z|00400|connmgr|INFO|br-int<->unix#5: 3477 flow_mods in the 55 s starting 58 s ago (2001 adds, 1464 deletes, 12 modifications)
+2027-01-02T18:23:17.542Z|00401|bridge|WARN|could not open network device tap355a7f54-ad (No such device)
+2027-01-02T18:23:17.545Z|00402|bridge|INFO|bridge br-int: added interface tap355a7f54-ad on port 109
+2027-01-02T18:23:17.695Z|00403|bridge|INFO|bridge br-int: deleted interface tapd9e36c0e-bb on port 99
+2027-01-02T18:23:17.699Z|00404|bridge|WARN|could not open network device tapd9e36c0e-bb (No such device)
+2027-01-02T18:23:17.706Z|00405|bridge|WARN|could not open network device tapd9e36c0e-bb (No such device)
+2027-01-02T18:23:18.001Z|00406|bridge|INFO|bridge br-int: added interface tapb6245502-10 on port 110
+2027-01-02T18:23:21.406Z|00407|bridge|INFO|bridge br-int: deleted interface tap355a7f54-ad on port 109
+2027-01-02T18:23:21.409Z|00408|bridge|WARN|could not open network device tap355a7f54-ad (No such device)
+2027-01-02T18:23:21.432Z|00409|bridge|INFO|bridge br-int: deleted interface tapb6245502-10 on port 110
+2027-01-02T18:23:22.411Z|00410|bridge|INFO|bridge br-int: deleted interface tap245aeec8-e1 on port 93
+2027-01-02T18:23:22.414Z|00411|bridge|WARN|could not open network device tap245aeec8-e1 (No such device)
+2027-01-02T18:23:22.460Z|00412|bridge|INFO|bridge br-int: deleted interface tap92e6b87c-a0 on port 94
+2027-01-02T18:23:41.644Z|00413|bridge|WARN|could not open network device tapd8e89e6f-c0 (No such device)
+2027-01-02T18:23:41.648Z|00414|bridge|INFO|bridge br-int: added interface tapd8e89e6f-c0 on port 111
+2027-01-02T18:23:41.961Z|00415|bridge|INFO|bridge br-int: added interface tap377c3acd-70 on port 112
+2027-01-02T18:24:10.335Z|00416|connmgr|INFO|br-int<->unix#5: 3412 flow_mods in the 50 s starting 59 s ago (1250 adds, 2156 deletes, 6 modifications)
+2027-01-02T18:24:23.753Z|00417|bridge|INFO|bridge br-int: deleted interface tapf33ad9ed-7e on port 107
+2027-01-02T18:24:23.757Z|00418|bridge|WARN|could not open network device tapf33ad9ed-7e (No such device)
+2027-01-02T18:24:23.780Z|00419|bridge|INFO|bridge br-int: deleted interface tapfc2c40c2-20 on port 108
+2027-01-02T18:24:25.034Z|00420|bridge|INFO|bridge br-int: deleted interface tapd8e89e6f-c0 on port 111
+2027-01-02T18:24:25.038Z|00421|bridge|WARN|could not open network device tapd8e89e6f-c0 (No such device)
+2027-01-02T18:24:25.065Z|00422|bridge|INFO|bridge br-int: deleted interface tap377c3acd-70 on port 112
+2027-01-02T18:24:28.568Z|00423|bridge|WARN|could not open network device tap84cd1e81-43 (No such device)
+2027-01-02T18:24:28.586Z|00424|bridge|INFO|bridge br-int: added interface tap84cd1e81-43 on port 113
+2027-01-02T18:24:28.855Z|00425|bridge|INFO|bridge br-int: added interface tapd3089ff8-90 on port 114
+2027-01-02T18:24:42.905Z|00426|bridge|WARN|could not open network device tapf4dbc121-24 (No such device)
+2027-01-02T18:24:42.910Z|00427|bridge|INFO|bridge br-int: added interface tapf4dbc121-24 on port 115
+2027-01-02T18:24:43.176Z|00428|bridge|INFO|bridge br-int: added interface tap5f86b4cc-20 on port 116
+2027-01-02T18:24:57.443Z|00429|bridge|INFO|bridge br-int: deleted interface tap84cd1e81-43 on port 113
+2027-01-02T18:24:57.446Z|00430|bridge|WARN|could not open network device tap84cd1e81-43 (No such device)
+2027-01-02T18:24:57.466Z|00431|bridge|INFO|bridge br-int: deleted interface tapd3089ff8-90 on port 114
+2027-01-02T18:25:02.455Z|00432|bridge|WARN|could not open network device tap84cd1e81-43 (No such device)
+2027-01-02T18:25:02.458Z|00433|bridge|INFO|bridge br-int: added interface tap84cd1e81-43 on port 117
+2027-01-02T18:25:02.732Z|00434|bridge|INFO|bridge br-int: added interface tapd3089ff8-90 on port 118
+2027-01-02T18:25:07.687Z|00435|bridge|INFO|bridge br-int: deleted interface tapf4dbc121-24 on port 115
+2027-01-02T18:25:07.690Z|00436|bridge|WARN|could not open network device tapf4dbc121-24 (No such device)
+2027-01-02T18:25:07.714Z|00437|bridge|INFO|bridge br-int: deleted interface tap5f86b4cc-20 on port 116
+2027-01-02T18:25:10.336Z|00438|connmgr|INFO|br-int<->unix#5: 6210 flow_mods in the 47 s starting 50 s ago (3071 adds, 3121 deletes, 18 modifications)
+2027-01-02T18:25:10.465Z|00439|bridge|WARN|could not open network device tapf4dbc121-24 (No such device)
+2027-01-02T18:25:10.468Z|00440|bridge|INFO|bridge br-int: added interface tapf4dbc121-24 on port 119
+2027-01-02T18:25:10.753Z|00441|bridge|INFO|bridge br-int: added interface tap5f86b4cc-20 on port 120
+2027-01-02T18:25:23.811Z|00442|bridge|INFO|bridge br-int: deleted interface tap84cd1e81-43 on port 117
+2027-01-02T18:25:23.814Z|00443|bridge|WARN|could not open network device tap84cd1e81-43 (No such device)
+2027-01-02T18:25:23.835Z|00444|bridge|INFO|bridge br-int: deleted interface tapd3089ff8-90 on port 118
+2027-01-02T18:25:35.686Z|00445|bridge|INFO|bridge br-int: deleted interface tapf4dbc121-24 on port 119
+2027-01-02T18:25:35.689Z|00446|bridge|WARN|could not open network device tapf4dbc121-24 (No such device)
+2027-01-02T18:25:35.707Z|00447|bridge|INFO|bridge br-int: deleted interface tap5f86b4cc-20 on port 120
+2027-01-02T18:25:38.605Z|00448|bridge|WARN|could not open network device tap583d4487-5e (No such device)
+2027-01-02T18:25:38.608Z|00449|bridge|INFO|bridge br-int: added interface tap583d4487-5e on port 121
+2027-01-02T18:25:38.853Z|00450|bridge|INFO|bridge br-int: added interface tap5f86b4cc-20 on port 122
+2027-01-02T18:25:59.842Z|00451|bridge|WARN|could not open network device tapddcd3d74-d6 (No such device)
+2027-01-02T18:25:59.847Z|00452|bridge|INFO|bridge br-int: added interface tapddcd3d74-d6 on port 123
+2027-01-02T18:26:00.192Z|00453|bridge|INFO|bridge br-int: added interface tap6ea2c8fb-80 on port 124
+2027-01-02T18:26:10.334Z|00454|connmgr|INFO|br-int<->unix#5: 4323 flow_mods in the 50 s starting 59 s ago (2192 adds, 2119 deletes, 12 modifications)
+2027-01-02T18:26:32.462Z|00455|bridge|INFO|bridge br-int: deleted interface tap583d4487-5e on port 121
+2027-01-02T18:26:32.466Z|00456|bridge|WARN|could not open network device tap583d4487-5e (No such device)
+2027-01-02T18:26:32.486Z|00457|bridge|INFO|bridge br-int: deleted interface tap5f86b4cc-20 on port 122
+2027-01-02T18:26:36.670Z|00458|bridge|WARN|could not open network device tap1dbb7fa2-09 (No such device)
+2027-01-02T18:26:36.722Z|00459|bridge|INFO|bridge br-int: added interface tap1dbb7fa2-09 on port 125
+2027-01-02T18:26:46.444Z|00460|bridge|WARN|could not open network device tap92dd5e3c-a9 (No such device)
+2027-01-02T18:26:46.449Z|00461|bridge|INFO|bridge br-int: added interface tap92dd5e3c-a9 on port 126
+2027-01-02T18:26:46.767Z|00462|bridge|INFO|bridge br-int: added interface tap4895c9b1-90 on port 127
+2027-01-02T18:27:10.336Z|00463|connmgr|INFO|br-int<->unix#5: 2263 flow_mods in the 45 s starting 50 s ago (1167 adds, 1090 deletes, 6 modifications)
+2027-01-02T18:27:14.089Z|00464|bridge|INFO|bridge br-int: deleted interface tap1dbb7fa2-09 on port 125
+2027-01-02T18:27:14.092Z|00465|bridge|WARN|could not open network device tap1dbb7fa2-09 (No such device)
+2027-01-02T18:27:17.811Z|00466|bridge|INFO|bridge br-int: deleted interface tapddcd3d74-d6 on port 123
+2027-01-02T18:27:17.814Z|00467|bridge|WARN|could not open network device tapddcd3d74-d6 (No such device)
+2027-01-02T18:27:17.837Z|00468|bridge|INFO|bridge br-int: deleted interface tap6ea2c8fb-80 on port 124
+2027-01-02T18:27:20.003Z|00469|bridge|INFO|bridge br-int: deleted interface tap92dd5e3c-a9 on port 126
+2027-01-02T18:27:20.007Z|00470|bridge|WARN|could not open network device tap92dd5e3c-a9 (No such device)
+2027-01-02T18:27:20.031Z|00471|bridge|INFO|bridge br-int: deleted interface tap4895c9b1-90 on port 127
+2027-01-02T18:27:35.801Z|00472|bridge|WARN|could not open network device tap57040a0a-5d (No such device)
+2027-01-02T18:27:35.805Z|00473|bridge|INFO|bridge br-int: added interface tap57040a0a-5d on port 128
+2027-01-02T18:27:36.102Z|00474|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 129
+2027-01-02T18:28:08.043Z|00475|bridge|INFO|bridge br-int: deleted interface tap57040a0a-5d on port 128
+2027-01-02T18:28:08.046Z|00476|bridge|WARN|could not open network device tap57040a0a-5d (No such device)
+2027-01-02T18:28:08.069Z|00477|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 129
+2027-01-02T18:28:10.335Z|00478|connmgr|INFO|br-int<->unix#5: 3487 flow_mods in the 54 s starting 56 s ago (1123 adds, 2358 deletes, 6 modifications)
+2027-01-02T18:28:15.122Z|00479|bridge|WARN|could not open network device tapccfabf2a-45 (No such device)
+2027-01-02T18:28:15.127Z|00480|bridge|INFO|bridge br-int: added interface tapccfabf2a-45 on port 130
+2027-01-02T18:28:15.378Z|00481|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 131
+2027-01-02T18:28:38.767Z|00482|ofproto|WARN|br-int: cannot get STP status on nonexistent port 130
+2027-01-02T18:28:38.767Z|00483|ofproto|WARN|br-int: cannot get RSTP status on nonexistent port 130
+2027-01-02T18:28:38.769Z|00484|bridge|INFO|bridge br-int: deleted interface tapccfabf2a-45 on port 130
+2027-01-02T18:28:38.772Z|00485|bridge|WARN|could not open network device tapccfabf2a-45 (No such device)
+2027-01-02T18:28:38.789Z|00486|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 131
+2027-01-02T18:28:41.270Z|00487|bridge|WARN|could not open network device tapccfabf2a-45 (No such device)
+2027-01-02T18:28:41.273Z|00488|bridge|INFO|bridge br-int: added interface tapccfabf2a-45 on port 132
+2027-01-02T18:28:41.504Z|00489|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 133
+2027-01-02T18:28:43.396Z|00490|bridge|INFO|bridge br-int: deleted interface tapccfabf2a-45 on port 132
+2027-01-02T18:28:43.398Z|00491|bridge|WARN|could not open network device tapccfabf2a-45 (No such device)
+2027-01-02T18:28:43.416Z|00492|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 133
+2027-01-02T18:29:10.335Z|00493|connmgr|INFO|br-int<->unix#5: 596 flow_mods in the 54 s starting 55 s ago (341 adds, 255 deletes)
+2027-01-02T18:29:13.226Z|00494|bridge|WARN|could not open network device tapb134a238-fd (No such device)
+2027-01-02T18:29:13.230Z|00495|bridge|INFO|bridge br-int: added interface tapb134a238-fd on port 134
+2027-01-02T18:29:13.496Z|00496|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 135
+2027-01-02T18:29:15.061Z|00497|bridge|INFO|bridge br-int: deleted interface tapb134a238-fd on port 134
+2027-01-02T18:29:15.064Z|00498|bridge|WARN|could not open network device tapb134a238-fd (No such device)
+2027-01-02T18:29:15.083Z|00499|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 135
+2027-01-02T18:29:22.520Z|00500|bridge|WARN|could not open network device tap877ca3d8-01 (No such device)
+2027-01-02T18:29:22.523Z|00501|bridge|INFO|bridge br-int: added interface tap877ca3d8-01 on port 136
+2027-01-02T18:29:22.759Z|00502|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 137
+2027-01-02T18:29:57.467Z|00503|bridge|WARN|could not open network device tapf34626db-c3 (No such device)
+2027-01-02T18:29:57.470Z|00504|bridge|INFO|bridge br-int: added interface tapf34626db-c3 on port 138
+2027-01-02T18:30:10.334Z|00505|connmgr|INFO|br-int<->unix#5: 488 flow_mods in the 45 s starting 57 s ago (316 adds, 172 deletes)
+2027-01-02T18:30:24.802Z|00506|bridge|INFO|bridge br-int: deleted interface tapf34626db-c3 on port 138
+2027-01-02T18:30:24.805Z|00507|bridge|WARN|could not open network device tapf34626db-c3 (No such device)
+2027-01-02T18:30:47.413Z|00508|bridge|INFO|bridge br-int: deleted interface tap877ca3d8-01 on port 136
+2027-01-02T18:30:47.416Z|00509|bridge|WARN|could not open network device tap877ca3d8-01 (No such device)
+2027-01-02T18:30:47.442Z|00510|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 137
+2027-01-02T18:31:10.335Z|00511|connmgr|INFO|br-int<->unix#5: 264 flow_mods in the 43 s starting 45 s ago (17 adds, 247 deletes)
+2027-01-02T18:31:13.853Z|00512|bridge|WARN|could not open network device tapff4f777d-20 (No such device)
+2027-01-02T18:31:13.856Z|00513|bridge|INFO|bridge br-int: added interface tapff4f777d-20 on port 139
+2027-01-02T18:31:14.097Z|00514|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 140
+2027-01-02T18:31:36.239Z|00515|bridge|INFO|bridge br-int: deleted interface tapff4f777d-20 on port 139
+2027-01-02T18:31:36.242Z|00516|bridge|WARN|could not open network device tapff4f777d-20 (No such device)
+2027-01-02T18:31:36.262Z|00517|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 140
+2027-01-02T18:32:00.420Z|00518|bridge|WARN|could not open network device tap6abcb3b2-e7 (No such device)
+2027-01-02T18:32:00.423Z|00519|bridge|INFO|bridge br-int: added interface tap6abcb3b2-e7 on port 141
+2027-01-02T18:32:00.719Z|00520|bridge|INFO|bridge br-int: added interface tap91618743-30 on port 142
+2027-01-02T18:32:10.335Z|00521|connmgr|INFO|br-int<->unix#5: 576 flow_mods in the 48 s starting 57 s ago (372 adds, 204 deletes)
+2027-01-02T18:32:33.917Z|00522|bridge|WARN|could not open network device tap80262123-46 (No such device)
+2027-01-02T18:32:33.920Z|00523|bridge|INFO|bridge br-int: added interface tap80262123-46 on port 143
+2027-01-02T18:33:02.330Z|00524|bridge|INFO|bridge br-int: deleted interface tap80262123-46 on port 143
+2027-01-02T18:33:02.333Z|00525|bridge|WARN|could not open network device tap80262123-46 (No such device)
+2027-01-02T18:33:05.890Z|00526|bridge|INFO|bridge br-int: deleted interface tap6abcb3b2-e7 on port 141
+2027-01-02T18:33:05.893Z|00527|bridge|WARN|could not open network device tap6abcb3b2-e7 (No such device)
+2027-01-02T18:33:05.912Z|00528|bridge|INFO|bridge br-int: deleted interface tap91618743-30 on port 142
+2027-01-02T18:33:10.335Z|00529|connmgr|INFO|br-int<->unix#5: 264 flow_mods in the 34 s starting 39 s ago (91 adds, 173 deletes)
+2027-01-02T18:34:10.334Z|00530|connmgr|INFO|br-int<->unix#5: 970 flow_mods in the 5 s starting 43 s ago (27 adds, 943 deletes)
