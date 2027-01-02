@@ -1,0 +1,773 @@
+{
+  "services": [
+    {
+      "service": "devstack@n-sch.service",
+      "MemoryCurrent": 189132800
+    },
+    {
+      "service": "devstack@dstat.service",
+      "MemoryCurrent": 30797824
+    },
+    {
+      "service": "devstack@g-api.service",
+      "MemoryCurrent": 375226368
+    },
+    {
+      "service": "devstack@placement-api.service",
+      "MemoryCurrent": 219762688
+    },
+    {
+      "service": "devstack@openstack-cli-server.service",
+      "MemoryCurrent": 110084096
+    },
+    {
+      "service": "devstack@neutron-ovn-maintenance-worker.service",
+      "MemoryCurrent": 265314304
+    },
+    {
+      "service": "devstack@file_tracker.service",
+      "MemoryCurrent": 1941504
+    },
+    {
+      "service": "devstack@etcd.service",
+      "MemoryCurrent": 140820480
+    },
+    {
+      "service": "devstack@memory_tracker.service",
+      "MemoryCurrent": 2834432
+    },
+    {
+      "service": "devstack@c-vol.service",
+      "MemoryCurrent": "[not set]"
+    },
+    {
+      "service": "devstack@c-sch.service",
+      "MemoryCurrent": 137240576
+    },
+    {
+      "service": "devstack@c-api.service",
+      "MemoryCurrent": 289579008
+    },
+    {
+      "service": "devstack@n-cond-cell1.service",
+      "MemoryCurrent": 200773632
+    },
+    {
+      "service": "devstack@n-cpu.service",
+      "MemoryCurrent": 172290048
+    },
+    {
+      "service": "devstack@n-super-cond.service",
+      "MemoryCurrent": 190476288
+    },
+    {
+      "service": "devstack@n-api.service",
+      "MemoryCurrent": 334602240
+    },
+    {
+      "service": "devstack@neutron-rpc-server.service",
+      "MemoryCurrent": 161976320
+    },
+    {
+      "service": "devstack@neutron-api.service",
+      "MemoryCurrent": 432934912
+    },
+    {
+      "service": "devstack@n-api-meta.service",
+      "MemoryCurrent": 293064704
+    },
+    {
+      "service": "devstack@n-novnc-cell1.service",
+      "MemoryCurrent": 127471616
+    },
+    {
+      "service": "devstack@keystone.service",
+      "MemoryCurrent": 349843456
+    },
+    {
+      "service": "devstack@neutron-periodic-workers.service",
+      "MemoryCurrent": 193134592
+    },
+    {
+      "service": "devstack@q-ovn-agent.service",
+      "MemoryCurrent": 261857280
+    },
+    {
+      "service": "apache2.service",
+      "MemoryCurrent": 20475904
+    }
+  ],
+  "db": [
+    {
+      "db": "keystone",
+      "op": "SELECT",
+      "count": 19458
+    },
+    {
+      "db": "keystone",
+      "op": "UPDATE",
+      "count": 7
+    },
+    {
+      "db": "keystone",
+      "op": "INSERT",
+      "count": 87
+    },
+    {
+      "db": "nova_api",
+      "op": "SELECT",
+      "count": 52
+    },
+    {
+      "db": "nova_cell0",
+      "op": "SELECT",
+      "count": 31
+    },
+    {
+      "db": "nova_cell1",
+      "op": "SELECT",
+      "count": 23
+    },
+    {
+      "db": "nova_cell0",
+      "op": "INSERT",
+      "count": 7
+    },
+    {
+      "db": "neutron",
+      "op": "SELECT",
+      "count": 5007
+    },
+    {
+      "db": "neutron",
+      "op": "DELETE",
+      "count": 26
+    },
+    {
+      "db": "neutron",
+      "op": "UPDATE",
+      "count": 106
+    },
+    {
+      "db": "placement",
+      "op": "SELECT",
+      "count": 15
+    },
+    {
+      "db": "placement",
+      "op": "INSERT",
+      "count": 78
+    },
+    {
+      "db": "placement",
+      "op": "SET",
+      "count": 1
+    },
+    {
+      "db": "neutron",
+      "op": "INSERT",
+      "count": 145
+    },
+    {
+      "db": "nova_cell0",
+      "op": "UPDATE",
+      "count": 4
+    },
+    {
+      "db": "nova_api",
+      "op": "SAVEPOINT",
+      "count": 10
+    },
+    {
+      "db": "nova_api",
+      "op": "INSERT",
+      "count": 20
+    },
+    {
+      "db": "nova_api",
+      "op": "RELEASE",
+      "count": 10
+    },
+    {
+      "db": "cinder",
+      "op": "SELECT",
+      "count": 31
+    },
+    {
+      "db": "cinder",
+      "op": "INSERT",
+      "count": 3
+    },
+    {
+      "db": "placement",
+      "op": "UPDATE",
+      "count": 3
+    },
+    {
+      "db": "glance",
+      "op": "INSERT",
+      "count": 26
+    },
+    {
+      "db": "glance",
+      "op": "SELECT",
+      "count": 54
+    },
+    {
+      "db": "glance",
+      "op": "UPDATE",
+      "count": 6
+    },
+    {
+      "db": "nova_cell1",
+      "op": "INSERT",
+      "count": 1
+    },
+    {
+      "db": "nova_cell1",
+      "op": "UPDATE",
+      "count": 3
+    }
+  ],
+  "processes": [
+    {
+      "cmd": "/usr/lib/erlang/erts-15.2.7.4/bin/beam.smp",
+      "pid": 20629,
+      "args": "-W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-15.2.7.4/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false --",
+      "rss": 112607232,
+      "rss_peak": 133038080,
+      "rss_anon": 67301376,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/memsup",
+      "pid": 20672,
+      "args": "",
+      "rss": 1728512,
+      "rss_peak": 1728512,
+      "rss_anon": 98304,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/lib/erlang/lib/os_mon-2.10.1/priv/bin/cpu_sup",
+      "pid": 20673,
+      "args": "",
+      "rss": 1728512,
+      "rss_peak": 1728512,
+      "rss_anon": 98304,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost",
+      "pid": 20675,
+      "args": "4",
+      "rss": 2285568,
+      "rss_peak": 2285568,
+      "rss_anon": 110592,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/lib/erlang/erts-15.2.7.4/bin/inet_gethost",
+      "pid": 20676,
+      "args": "4",
+      "rss": 1609728,
+      "rss_peak": 1609728,
+      "rss_anon": 131072,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/sbin/mysqld",
+      "pid": 47518,
+      "args": "",
+      "rss": 673652736,
+      "rss_peak": 673652736,
+      "rss_anon": 625704960,
+      "swap": 0
+    },
+    {
+      "cmd": "/opt/stack/bin/etcd",
+      "pid": 49946,
+      "args": "--name np0000056629 --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster np0000056629=http://10.241.128.130:2380 --initial-advertise-peer-urls http://10.241.128.130:2380 --advertise-client-urls http://10.241.128.130:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.241.128.130:2379 --log-level=debug",
+      "rss": 28684288,
+      "rss_peak": 28684288,
+      "rss_anon": 7671808,
+      "swap": 0
+    },
+    {
+      "cmd": "keystoneuWSGI",
+      "pid": 51255,
+      "args": "master",
+      "rss": 19341312,
+      "rss_peak": 19341312,
+      "rss_anon": 6668288,
+      "swap": 0
+    },
+    {
+      "cmd": "keystoneuWSGI",
+      "pid": 51256,
+      "args": "worker 1",
+      "rss": 197459968,
+      "rss_peak": 197459968,
+      "rss_anon": 167641088,
+      "swap": 0
+    },
+    {
+      "cmd": "keystoneuWSGI",
+      "pid": 51257,
+      "args": "worker 2",
+      "rss": 198746112,
+      "rss_peak": 198746112,
+      "rss_anon": 168919040,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-apiuWSGI",
+      "pid": 70898,
+      "args": "master",
+      "rss": 19243008,
+      "rss_peak": 19243008,
+      "rss_anon": 6672384,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-apiuWSGI",
+      "pid": 70899,
+      "args": "worker 1",
+      "rss": 195055616,
+      "rss_peak": 195055616,
+      "rss_anon": 164741120,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-apiuWSGI",
+      "pid": 70900,
+      "args": "worker 2",
+      "rss": 194019328,
+      "rss_peak": 194019328,
+      "rss_anon": 163672064,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-apiuWSGI",
+      "pid": 74182,
+      "args": "master",
+      "rss": 19255296,
+      "rss_peak": 19255296,
+      "rss_anon": 6668288,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-ovn-agent: ServiceWrapper worker(0)",
+      "pid": 74183,
+      "args": "                                                                                       ",
+      "rss": 145854464,
+      "rss_peak": 145854464,
+      "rss_anon": 133246976,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-apiuWSGI",
+      "pid": 74186,
+      "args": "worker 1",
+      "rss": 220975104,
+      "rss_peak": 220975104,
+      "rss_anon": 191610880,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-apiuWSGI",
+      "pid": 74187,
+      "args": "worker 2",
+      "rss": 262098944,
+      "rss_peak": 262098944,
+      "rss_anon": 232734720,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/local/bin/privsep-helper",
+      "pid": 74651,
+      "args": "--config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.namespace_cmd --privsep_sock_path /tmp/tmpo_w46148/privsep.sock",
+      "rss": 64868352,
+      "rss_peak": 64868352,
+      "rss_anon": 53850112,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-server:",
+      "pid": 75728,
+      "args": "rpc worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)",
+      "rss": 155598848,
+      "rss_peak": 155598848,
+      "rss_anon": 143491072,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-server:",
+      "pid": 76360,
+      "args": "services worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)",
+      "rss": 165462016,
+      "rss_peak": 165462016,
+      "rss_anon": 152047616,
+      "swap": 0
+    },
+    {
+      "cmd": "placementuWSGI",
+      "pid": 76591,
+      "args": "master",
+      "rss": 19292160,
+      "rss_peak": 19292160,
+      "rss_anon": 6668288,
+      "swap": 0
+    },
+    {
+      "cmd": "placementuWSGI",
+      "pid": 76592,
+      "args": "worker 1",
+      "rss": 135577600,
+      "rss_peak": 135577600,
+      "rss_anon": 107016192,
+      "swap": 0
+    },
+    {
+      "cmd": "placementuWSGI",
+      "pid": 76593,
+      "args": "worker 2",
+      "rss": 135548928,
+      "rss_peak": 135548928,
+      "rss_anon": 106975232,
+      "swap": 0
+    },
+    {
+      "cmd": "neutron-server:",
+      "pid": 76656,
+      "args": "maintenance worker (/opt/stack/data/venv/bin/python3.14 /opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)",
+      "rss": 181358592,
+      "rss_peak": 181358592,
+      "rss_anon": 165908480,
+      "swap": 0
+    },
+    {
+      "cmd": "/usr/local/bin/privsep-helper",
+      "pid": 77460,
+      "args": "--config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.default --privsep_sock_path /tmp/tmpponr16pa/privsep.sock",
+      "rss": 65552384,
+      "rss_peak": 65552384,
+      "rss_anon": 54616064,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-api-metauWSGI",
+      "pid": 79449,
+      "args": "master",
+      "rss": 19312640,
+      "rss_peak": 19312640,
+      "rss_anon": 6672384,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-api-metauWSGI",
+      "pid": 79450,
+      "args": "worker 1",
+      "rss": 173608960,
+      "rss_peak": 173608960,
+      "rss_anon": 143515648,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-api-metauWSGI",
+      "pid": 79451,
+      "args": "worker 2",
+      "rss": 173608960,
+      "rss_peak": 173608960,
+      "rss_anon": 143527936,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-api-metauWSGI",
+      "pid": 79452,
+      "args": "http 1",
+      "rss": 7856128,
+      "rss_peak": 7856128,
+      "rss_anon": 6668288,
+      "swap": 0
+    },
+    {
+      "cmd": "/opt/stack/data/venv/bin/nova-novncproxy",
+      "pid": 80129,
+      "args": "--config-file /etc/nova/nova_cell1.conf --web /usr/share/novnc",
+      "rss": 164093952,
+      "rss_peak": 164093952,
+      "rss_anon": 125931520,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-scheduler: ServiceWrapper worker(0)",
+      "pid": 80647,
+      "args": "                                                                    ",
+      "rss": 144957440,
+      "rss_peak": 144957440,
+      "rss_anon": 132034560,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-scheduler: ServiceWrapper worker(1)",
+      "pid": 80653,
+      "args": "                                                                    ",
+      "rss": 144920576,
+      "rss_peak": 144920576,
+      "rss_anon": 131997696,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-conductor: ServiceWrapper worker(0)",
+      "pid": 82663,
+      "args": "                                                                          ",
+      "rss": 144719872,
+      "rss_peak": 144719872,
+      "rss_anon": 131551232,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-conductor: ServiceWrapper worker(1)",
+      "pid": 82669,
+      "args": "                                                                          ",
+      "rss": 146567168,
+      "rss_peak": 146567168,
+      "rss_anon": 133201920,
+      "swap": 0
+    },
+    {
+      "cmd": "/opt/stack/data/venv/bin/nova-compute",
+      "pid": 82673,
+      "args": "--config-file /etc/nova/nova-cpu.conf",
+      "rss": 215310336,
+      "rss_peak": 216907776,
+      "rss_anon": 168505344,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-conductor: ServiceWrapper worker(0)",
+      "pid": 82743,
+      "args": "                                                                    ",
+      "rss": 146694144,
+      "rss_peak": 146694144,
+      "rss_anon": 133857280,
+      "swap": 0
+    },
+    {
+      "cmd": "nova-conductor: ServiceWrapper worker(1)",
+      "pid": 82745,
+      "args": "                                                                    ",
+      "rss": 146743296,
+      "rss_peak": 146743296,
+      "rss_anon": 133906432,
+      "swap": 0
+    },
+    {
+      "cmd": "cinder-apiuWSGI",
+      "pid": 83592,
+      "args": "master",
+      "rss": 19337216,
+      "rss_peak": 19337216,
+      "rss_anon": 6672384,
+      "swap": 0
+    },
+    {
+      "cmd": "cinder-apiuWSGI",
+      "pid": 83596,
+      "args": "worker 1",
+      "rss": 173879296,
+      "rss_peak": 173879296,
+      "rss_anon": 140169216,
+      "swap": 0
+    },
+    {
+      "cmd": "cinder-apiuWSGI",
+      "pid": 83597,
+      "args": "worker 2",
+      "rss": 173948928,
+      "rss_peak": 173948928,
+      "rss_anon": 140238848,
+      "swap": 0
+    },
+    {
+      "cmd": "/opt/stack/data/venv/bin/cinder-scheduler",
+      "pid": 84326,
+      "args": "--config-file /etc/cinder/cinder.conf",
+      "rss": 164720640,
+      "rss_peak": 164720640,
+      "rss_anon": 130998272,
+      "swap": 0
+    },
+    {
+      "cmd": "glance-apiuWSGI",
+      "pid": 85830,
+      "args": "master",
+      "rss": 19337216,
+      "rss_peak": 19337216,
+      "rss_anon": 6680576,
+      "swap": 0
+    },
+    {
+      "cmd": "glance-apiuWSGI",
+      "pid": 85831,
+      "args": "worker 1",
+      "rss": 183758848,
+      "rss_peak": 183758848,
+      "rss_anon": 149041152,
+      "swap": 0
+    },
+    {
+      "cmd": "glance-apiuWSGI",
+      "pid": 85832,
+      "args": "worker 2",
+      "rss": 183844864,
+      "rss_peak": 183844864,
+      "rss_anon": 149078016,
+      "swap": 0
+    }
+  ],
+  "api": [
+    {
+      "service": "identity",
+      "log": "access.log",
+      "largest": 3088,
+      "openstacksdk-GET": 572,
+      "openstacksdk-POST": 175,
+      "openstacksdk-PUT": 25,
+      "neutron-GET": 1,
+      "neutron-POST": 1,
+      "keystoneclient-GET": 5,
+      "nova-scheduler-GET": 1,
+      "nova-scheduler-POST": 1,
+      "nova-conductor-GET": 2,
+      "nova-conductor-POST": 2,
+      "nova-compute-GET": 1,
+      "nova-compute-POST": 1,
+      "nova-GET": 1,
+      "nova-POST": 1,
+      "cinder-GET": 1,
+      "cinder-POST": 1,
+      "placement-GET": 1,
+      "placement-POST": 1,
+      "glance-GET": 1,
+      "glance-POST": 1
+    },
+    {
+      "service": "networking",
+      "log": "access.log",
+      "largest": 20662,
+      "Wget-GET": 1,
+      "openstacksdk-GET": 20,
+      "openstacksdk-POST": 9,
+      "openstacksdk-PUT": 3
+    },
+    {
+      "service": "placement",
+      "log": "access.log",
+      "largest": 2334,
+      "nova-scheduler-GET": 1,
+      "nova-conductor-GET": 2,
+      "nova-compute-GET": 4,
+      "nova-compute-POST": 1,
+      "nova-compute-PUT": 2
+    },
+    {
+      "service": "compute",
+      "log": "access.log",
+      "largest": 2568,
+      "openstacksdk-GET": 4,
+      "openstacksdk-POST": 20
+    },
+    {
+      "service": "volume",
+      "log": "access.log",
+      "largest": 541,
+      "openstacksdk-POST": 2
+    },
+    {
+      "service": "image",
+      "log": "access.log",
+      "largest": 1746,
+      "openstacksdk-GET": 4,
+      "openstacksdk-POST": 3,
+      "openstacksdk-PUT": 3
+    },
+    {
+      "service": "identity",
+      "log": "tls-proxy_access.log",
+      "largest": 6801,
+      "openstacksdk-GET": 572,
+      "openstacksdk-POST": 175,
+      "openstacksdk-PUT": 25,
+      "neutron-GET": 1,
+      "neutron-POST": 1,
+      "keystoneclient-GET": 5,
+      "nova-scheduler-GET": 1,
+      "nova-scheduler-POST": 1,
+      "nova-conductor-GET": 2,
+      "nova-conductor-POST": 2,
+      "nova-compute-GET": 1,
+      "nova-compute-POST": 1,
+      "nova-GET": 1,
+      "nova-POST": 1,
+      "cinder-GET": 1,
+      "cinder-POST": 1,
+      "placement-GET": 1,
+      "placement-POST": 1,
+      "glance-GET": 1,
+      "glance-POST": 1
+    },
+    {
+      "service": "networking",
+      "log": "tls-proxy_access.log",
+      "largest": 24441,
+      "Wget-GET": 1,
+      "openstacksdk-GET": 20,
+      "openstacksdk-POST": 9,
+      "openstacksdk-PUT": 3
+    },
+    {
+      "service": "placement",
+      "log": "tls-proxy_access.log",
+      "largest": 6047,
+      "nova-scheduler-GET": 1,
+      "nova-conductor-GET": 2,
+      "nova-compute-GET": 4,
+      "nova-compute-POST": 1,
+      "nova-compute-PUT": 2
+    },
+    {
+      "service": "compute",
+      "log": "tls-proxy_access.log",
+      "largest": 6281,
+      "openstacksdk-GET": 4,
+      "openstacksdk-POST": 20
+    },
+    {
+      "service": "volume",
+      "log": "tls-proxy_access.log",
+      "largest": 4254,
+      "openstacksdk-POST": 2
+    },
+    {
+      "service": "image",
+      "log": "tls-proxy_access.log",
+      "largest": 5459,
+      "openstacksdk-GET": 4,
+      "openstacksdk-POST": 3,
+      "openstacksdk-PUT": 3
+    }
+  ],
+  "swap": {
+    "pswpin": 0,
+    "pswpout": 1,
+    "zswpin": 0,
+    "zswpout": 22
+  },
+  "report": {
+    "timestamp": "2027-01-02T17:36:24.164249",
+    "hostname": "np0000056629",
+    "version": 2
+  }
+}
