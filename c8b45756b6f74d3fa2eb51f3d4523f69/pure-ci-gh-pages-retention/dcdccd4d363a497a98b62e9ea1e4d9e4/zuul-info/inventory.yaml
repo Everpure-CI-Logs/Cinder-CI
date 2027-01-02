@@ -1,0 +1,84 @@
+all:
+  hosts: {}
+  vars:
+    gh_log_branch: logs
+    gh_log_org: Everpure-CI-Logs
+    zuul:
+      _inheritance_path:
+      - '<Job base branches: None source: thirdparty-ci-config/zuul.d/jobs.yaml@master#2>'
+      - '<Job pure-ci-gh-pages-retention branches: None source: thirdparty-ci-config/zuul.d/jobs.yaml@master#40>'
+      - '<Job pure-ci-gh-pages-retention branches: None source: thirdparty-ci-config/zuul.d/project.yaml@master#186>'
+      ansible_version: '8'
+      attempts: 1
+      branch: master
+      build: dcdccd4d363a497a98b62e9ea1e4d9e4
+      buildset: c8b45756b6f74d3fa2eb51f3d4523f69
+      change_url: https://cinderci-sf.dev.purestorage.com/r/plugins/gitiles/thirdparty-ci-config/+/None^!/
+      child_jobs: []
+      event_id: f95701efef674a62a94d687fcdc49f95
+      executor:
+        hostname: managesf.cinderci-sf.dev.purestorage.com
+        inventory_file: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/ansible/inventory.yaml
+        log_root: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work/logs
+        result_data_file: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work/results.json
+        src_root: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work/src
+        work_root: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work
+      items:
+      - branch: master
+        project:
+          canonical_hostname: cinderci-sf.dev.purestorage.com
+          canonical_name: cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+          name: thirdparty-ci-config
+          short_name: thirdparty-ci-config
+          src_dir: src/cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+      job: pure-ci-gh-pages-retention
+      jobtags: []
+      max_attempts: 3
+      pipeline: periodic
+      playbook_context:
+        playbook_projects:
+          trusted/project_0/cinderci-sf.dev.purestorage.com/thirdparty-ci-config:
+            canonical_name: cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+            checkout: master
+            commit: 1686d1235d0e1e67cb8cce2ea9be2dcb16a2a397
+          trusted/project_1/opendev.org/zuul/zuul-jobs:
+            canonical_name: opendev.org/zuul/zuul-jobs
+            checkout: master
+            commit: 50dffe490ce46c8958d65caf8855026695a388dc
+        playbooks:
+        - path: trusted/project_0/cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/retention.yaml
+          roles:
+          - checkout: master
+            checkout_description: playbook branch
+            link_name: ansible/playbook_0/role_0/thirdparty-ci-config
+            link_target: trusted/project_0/cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+            role_path: ansible/playbook_0/role_0/thirdparty-ci-config/roles
+          - checkout: master
+            checkout_description: zuul branch
+            link_name: ansible/playbook_0/role_1/zuul-jobs
+            link_target: trusted/project_1/opendev.org/zuul/zuul-jobs
+            role_path: ansible/playbook_0/role_1/zuul-jobs/roles
+      post_review: true
+      project:
+        canonical_hostname: cinderci-sf.dev.purestorage.com
+        canonical_name: cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+        name: thirdparty-ci-config
+        short_name: thirdparty-ci-config
+        src_dir: src/cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+      projects:
+        cinderci-sf.dev.purestorage.com/thirdparty-ci-config:
+          canonical_hostname: cinderci-sf.dev.purestorage.com
+          canonical_name: cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+          checkout: master
+          checkout_description: zuul branch
+          commit: 1686d1235d0e1e67cb8cce2ea9be2dcb16a2a397
+          name: thirdparty-ci-config
+          required: false
+          short_name: thirdparty-ci-config
+          src_dir: src/cinderci-sf.dev.purestorage.com/thirdparty-ci-config
+      ref: refs/heads/master
+      resources: {}
+      tenant: third-party-ci
+      timeout: 1800
+      voting: true
+    zuul_use_fetch_output: true

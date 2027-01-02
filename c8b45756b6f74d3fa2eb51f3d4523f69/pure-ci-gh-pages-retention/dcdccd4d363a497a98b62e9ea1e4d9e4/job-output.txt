@@ -1,0 +1,232 @@
+2027-01-02 04:00:01.188207 | Job console starting...
+2027-01-02 04:00:01.188619 | Updating repositories
+2027-01-02 04:00:01.195382 | Preparing job workspace
+2027-01-02 04:00:01.917660 | Running Ansible setup...
+2027-01-02 04:00:02.819526 | PRE-RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/pre.yaml@master]
+2027-01-02 04:00:03.261292 | 
+2027-01-02 04:00:03.261410 | PLAY [localhost]
+2027-01-02 04:00:03.269157 | 
+2027-01-02 04:00:03.269248 | TASK [Gathering Facts]
+2027-01-02 04:00:03.999377 | localhost | ok
+2027-01-02 04:00:04.010466 | 
+2027-01-02 04:00:04.010567 | TASK [Setup log path fact]
+2027-01-02 04:00:04.028233 | localhost | ok
+2027-01-02 04:00:04.045284 | 
+2027-01-02 04:00:04.045383 | TASK [set-zuul-log-path-fact : Set log path for a build]
+2027-01-02 04:00:04.063707 | localhost | ok
+2027-01-02 04:00:04.074311 | 
+2027-01-02 04:00:04.074411 | TASK [emit-job-header : Print job information]
+2027-01-02 04:00:04.102538 | # Job Information
+2027-01-02 04:00:04.102694 | Ansible Version: 2.15.10
+2027-01-02 04:00:04.102742 | Job: pure-ci-gh-pages-retention
+2027-01-02 04:00:04.102772 | Pipeline: periodic
+2027-01-02 04:00:04.102797 | Executor: managesf.cinderci-sf.dev.purestorage.com
+2027-01-02 04:00:04.102828 | Triggered by: https://cinderci-sf.dev.purestorage.com/r/plugins/gitiles/thirdparty-ci-config/+/None^!/
+2027-01-02 04:00:04.102859 | Log URL (when completed): http://openstack-logs.purestorage.com/dcd/third-party-ci/dcdccd4d363a497a98b62e9ea1e4d9e4/
+2027-01-02 04:00:04.102883 | Event ID: f95701efef674a62a94d687fcdc49f95
+2027-01-02 04:00:04.109041 | 
+2027-01-02 04:00:04.109139 | LOOP [emit-job-header : Print node information]
+2027-01-02 04:00:04.132653 | 
+2027-01-02 04:00:04.132799 | TASK [log-inventory : Ensure Zuul Ansible directory exists]
+2027-01-02 04:00:04.420533 | localhost -> localhost | changed
+2027-01-02 04:00:04.427788 | 
+2027-01-02 04:00:04.427891 | TASK [log-inventory : Copy ansible inventory to logs dir]
+2027-01-02 04:00:05.067480 | localhost -> localhost | changed
+2027-01-02 04:00:05.082519 | 
+2027-01-02 04:00:05.082587 | PLAY [all]
+2027-01-02 04:00:05.082680 | 
+2027-01-02 04:00:05.082702 | PLAY RECAP
+2027-01-02 04:00:05.082733 | localhost | ok: 5 changed: 2 unreachable: 0 failed: 0 skipped: 1 rescued: 0 ignored: 0
+2027-01-02 04:00:05.082752 | 
+2027-01-02 04:00:05.147870 | PRE-RUN END RESULT_NORMAL: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/pre.yaml@master]
+2027-01-02 04:00:05.148245 | RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/retention.yaml@master]
+2027-01-02 04:00:05.574343 | 
+2027-01-02 04:00:05.574457 | PLAY [localhost]
+2027-01-02 04:00:05.589768 | 
+2027-01-02 04:00:05.589867 | TASK [Retention run-phase placeholder]
+2027-01-02 04:00:05.606209 | localhost | ok: gh-pages retention runs in post-run (playbooks/base/post.yaml).
+2027-01-02 04:00:05.618836 | 
+2027-01-02 04:00:05.618922 | PLAY RECAP
+2027-01-02 04:00:05.618995 | localhost | ok: 1 changed: 0 unreachable: 0 failed: 0 skipped: 0 rescued: 0 ignored: 0
+2027-01-02 04:00:05.619052 | 
+2027-01-02 04:00:05.683551 | RUN END RESULT_NORMAL: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/retention.yaml@master]
+2027-01-02 04:00:05.683885 | POST-RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/post.yaml@master]
+2027-01-02 04:00:06.151116 | 
+2027-01-02 04:00:06.151219 | PLAY [all]
+2027-01-02 04:00:06.152185 | 
+2027-01-02 04:00:06.152250 | PLAY [localhost]
+2027-01-02 04:00:06.173808 | 
+2027-01-02 04:00:06.173887 | TASK [add-fileserver : Create SSH private key tempfile]
+2027-01-02 04:00:06.412356 | localhost | changed
+2027-01-02 04:00:06.416672 | 
+2027-01-02 04:00:06.416774 | TASK [add-fileserver : Create SSH private key from secret]
+2027-01-02 04:00:06.910150 | localhost | changed
+2027-01-02 04:00:06.917446 | 
+2027-01-02 04:00:06.917548 | TASK [add-fileserver : Add fileserver ssh key]
+2027-01-02 04:00:07.217122 | localhost | Identity added: /var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work/tmp/ansible.md098r7s (/var/lib/zuul/builds/dcdccd4d363a497a98b62e9ea1e4d9e4/work/tmp/ansible.md098r7s)
+2027-01-02 04:00:07.217284 | localhost | ok: Runtime: 0:00:00.004599
+2027-01-02 04:00:07.221208 | 
+2027-01-02 04:00:07.221279 | TASK [add-fileserver : Remove SSH private key from disk]
+2027-01-02 04:00:07.419695 | localhost | ok: Runtime: 0:00:00.002973
+2027-01-02 04:00:07.423858 | 
+2027-01-02 04:00:07.423934 | TASK [add-fileserver : Add fileserver to inventory]
+2027-01-02 04:00:07.470311 | localhost | changed
+2027-01-02 04:00:07.473978 | 
+2027-01-02 04:00:07.474055 | TASK [add-fileserver : Add fileserver server to known hosts]
+2027-01-02 04:00:07.763559 | localhost | changed
+2027-01-02 04:00:07.770721 | 
+2027-01-02 04:00:07.770799 | TASK [generate-zuul-manifest : Generate Zuul manifest]
+2027-01-02 04:00:08.049551 | localhost | changed
+2027-01-02 04:00:08.054304 | 
+2027-01-02 04:00:08.054396 | TASK [generate-zuul-manifest : Return Zuul manifest URL to Zuul]
+2027-01-02 04:00:08.080529 | localhost | ok
+2027-01-02 04:00:08.088329 | 
+2027-01-02 04:00:08.088424 | TASK [ara-report : Check that ARA is installed]
+2027-01-02 04:00:08.287349 | localhost | ok: Runtime: 0:00:00.002955
+2027-01-02 04:00:08.291515 | 
+2027-01-02 04:00:08.291581 | TASK [ara-report : Warn if ARA is not installed]
+2027-01-02 04:00:08.317682 | ARA is not installed, no report will be available.
+2027-01-02 04:00:08.321438 | 
+2027-01-02 04:00:08.321505 | TASK [ara-report : Check that the ARA database exists]
+2027-01-02 04:00:08.488684 | localhost | ok
+2027-01-02 04:00:08.492505 | 
+2027-01-02 04:00:08.492578 | TASK [ara-report : Warn if no database is found]
+2027-01-02 04:00:08.519301 | No report will be available because the ARA database was not found.
+2027-01-02 04:00:08.523033 | 
+2027-01-02 04:00:08.523098 | TASK [ara-report : Validate role configuration]
+2027-01-02 04:00:08.548702 | localhost | ok: All assertions passed
+2027-01-02 04:00:08.552263 | 
+2027-01-02 04:00:08.552328 | TASK [ara-report : Generate ARA HTML output]
+2027-01-02 04:00:08.564638 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.568563 | 
+2027-01-02 04:00:08.568629 | TASK [ara-report : Compress ARA HTML output]
+2027-01-02 04:00:08.580782 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.584667 | 
+2027-01-02 04:00:08.584733 | TASK [ara-report : Return ARA report]
+2027-01-02 04:00:08.597068 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.600938 | 
+2027-01-02 04:00:08.601025 | TASK [ara-report : Create the ARA database report directory]
+2027-01-02 04:00:08.613103 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.617006 | 
+2027-01-02 04:00:08.617074 | TASK [ara-report : Save the ARA database]
+2027-01-02 04:00:08.629207 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.633108 | 
+2027-01-02 04:00:08.633176 | TASK [ara-report : Return ARA report]
+2027-01-02 04:00:08.645289 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.653408 | 
+2027-01-02 04:00:08.653475 | TASK [log-classify : Check for pre-installed log-classify]
+2027-01-02 04:00:08.685889 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.690322 | 
+2027-01-02 04:00:08.690394 | TASK [log-classify : Look for depends-on location]
+2027-01-02 04:00:08.722880 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.726908 | 
+2027-01-02 04:00:08.726987 | TASK [log-classify : Clone project]
+2027-01-02 04:00:08.759468 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.763536 | 
+2027-01-02 04:00:08.763603 | TASK [log-classify : Set clone location]
+2027-01-02 04:00:08.796058 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.800188 | 
+2027-01-02 04:00:08.800258 | TASK [log-classify : Install from sources]
+2027-01-02 04:00:08.832681 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.836616 | 
+2027-01-02 04:00:08.836686 | TASK [log-classify : Get log-classify command path]
+2027-01-02 04:00:08.869130 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.873174 | 
+2027-01-02 04:00:08.873244 | TASK [log-classify : Set logclassify_cmd fact]
+2027-01-02 04:00:08.905670 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.909702 | 
+2027-01-02 04:00:08.909771 | TASK [log-classify : Foce the model_per_project option for known job to have different output per project]
+2027-01-02 04:00:08.942274 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.946444 | 
+2027-01-02 04:00:08.946516 | TASK [log-classify : Set model name]
+2027-01-02 04:00:08.979127 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:08.983294 | 
+2027-01-02 04:00:08.983370 | TASK [log-classify : Set model path]
+2027-01-02 04:00:09.016023 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.021782 | 
+2027-01-02 04:00:09.021858 | LOOP [log-classify : Create directories]
+2027-01-02 04:00:09.058774 | 
+2027-01-02 04:00:09.058903 | TASK [log-classify : Download pre-built model]
+2027-01-02 04:00:09.091777 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.096194 | 
+2027-01-02 04:00:09.096276 | TASK [log-classify : Check pre-built model]
+2027-01-02 04:00:09.129128 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.133414 | 
+2027-01-02 04:00:09.133491 | TASK [log-classify : Build new model]
+2027-01-02 04:00:09.166216 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.170435 | 
+2027-01-02 04:00:09.170526 | TASK [log-classify : Get job-output from the executor]
+2027-01-02 04:00:09.203260 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.207568 | 
+2027-01-02 04:00:09.207647 | TASK [log-classify : Detect anomalies]
+2027-01-02 04:00:09.240479 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.245761 | 
+2027-01-02 04:00:09.245842 | LOOP [log-classify : Fetch report]
+2027-01-02 04:00:09.293257 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.293484 | 
+2027-01-02 04:00:09.294037 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.303179 | 
+2027-01-02 04:00:09.303257 | TASK [log-classify : Fetch model]
+2027-01-02 04:00:09.336118 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.340340 | 
+2027-01-02 04:00:09.340420 | TASK [log-classify : Write model name]
+2027-01-02 04:00:09.383415 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.389237 | 
+2027-01-02 04:00:09.389315 | TASK [log-classify : Return the report artifact]
+2027-01-02 04:00:09.422141 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:09.439891 | 
+2027-01-02 04:00:09.439985 | PLAY [localhost]
+2027-01-02 04:00:09.450169 | 
+2027-01-02 04:00:09.450259 | TASK [Prune the log repos to the most recent N buildsets (periodic job only)]
+2027-01-02 04:00:09.486843 | localhost | ok
+2027-01-02 04:00:09.519534 | 
+2027-01-02 04:00:09.519623 | TASK [prune-gh-pages-logs : Create a temporary directory for deploy keys]
+2027-01-02 04:00:09.687540 | localhost | changed
+2027-01-02 04:00:09.691358 | 
+2027-01-02 04:00:09.691433 | LOOP [prune-gh-pages-logs : Write each repo's deploy key to a tempfile]
+2027-01-02 04:00:10.664590 | localhost | Output suppressed because no_log was given
+2027-01-02 04:00:10.668627 | 
+2027-01-02 04:00:10.668705 | LOOP [prune-gh-pages-logs : Prune each log repo to the most recent buildsets]
+2027-01-02 04:00:11.868633 | localhost | changed
+2027-01-02 04:00:11.868830 | 
+2027-01-02 04:00:13.312437 | localhost | changed
+2027-01-02 04:00:14.353524 | localhost | changed
+2027-01-02 04:00:14.360370 | 
+2027-01-02 04:00:14.360443 | LOOP [prune-gh-pages-logs : Show retention output]
+2027-01-02 04:00:14.400089 | localhost | ok: Cinder-CI (rc=0): ["Warning: Permanently added 'github.com,140.82.112.3' (ECDSA) to the list of known hosts.", 'git@github.com:Everpure-CI-Logs/Cinder-CI.git: 6 buildsets <= 50; nothing to prune']
+2027-01-02 04:00:14.403688 | localhost | ok: Manila-CI (rc=0): ['git@github.com:Everpure-CI-Logs/Manila-CI.git: 12 buildsets <= 50; nothing to prune']
+2027-01-02 04:00:14.407158 | localhost | ok: os-brick-CI (rc=0): ['git@github.com:Everpure-CI-Logs/os-brick-CI.git: 0 buildsets <= 50; nothing to prune']
+2027-01-02 04:00:14.418295 | 
+2027-01-02 04:00:14.418361 | TASK [prune-gh-pages-logs : Clean up deploy key tempdir]
+2027-01-02 04:00:14.666742 | localhost | changed
+2027-01-02 04:00:14.683915 | 
+2027-01-02 04:00:14.683993 | PLAY [localhost]
+2027-01-02 04:00:14.695673 | 
+2027-01-02 04:00:14.695740 | TASK [scrub-api-tokens : Scrub API tokens from the logs before they are published]
+2027-01-02 04:00:14.913764 | localhost | ok
+2027-01-02 04:00:14.921920 | 
+2027-01-02 04:00:14.922033 | TASK [upload-logs-to-github : Set log directory path]
+2027-01-02 04:00:14.959045 | localhost | ok
+2027-01-02 04:00:14.962853 | 
+2027-01-02 04:00:14.962923 | TASK [upload-logs-to-github : Check if log directory exists]
+2027-01-02 04:00:15.140922 | localhost | ok
+2027-01-02 04:00:15.145210 | 
+2027-01-02 04:00:15.145281 | TASK [upload-logs-to-github : Ensure logs directory exists before proceeding]
+2027-01-02 04:00:15.157984 | localhost | skipping: Conditional result was False
+2027-01-02 04:00:15.162217 | 
+2027-01-02 04:00:15.162284 | TASK [upload-logs-to-github : Create a temporary directory for Git operations]
+2027-01-02 04:00:15.329827 | localhost | changed
+2027-01-02 04:00:15.333694 | 
+2027-01-02 04:00:15.333767 | TASK [upload-logs-to-github : Set fact for temporary Git directory]
+2027-01-02 04:00:15.349757 | localhost | ok
+2027-01-02 04:00:15.353455 | 
+2027-01-02 04:00:15.353522 | TASK [upload-logs-to-github : Create a tempfile for the deploy key (kept out of the published logs)]
+2027-01-02 04:00:15.522500 | localhost | changed
+2027-01-02 04:00:15.526193 | 
+2027-01-02 04:00:15.526265 | TASK [upload-logs-to-github : Write SSH deploy key to the tempfile]
+2027-01-02 04:00:15.835225 | localhost | changed
+2027-01-02 04:00:15.839068 | 
+2027-01-02 04:00:15.839142 | TASK [upload-logs-to-github : Set log destination (relative) path fact]
+2027-01-02 04:00:15.875179 | localhost | ok
+2027-01-02 04:00:15.878783 | 
+2027-01-02 04:00:15.878860 | TASK [upload-logs-to-github : Publish this build's logs to the log branch (append-only, race-safe)]
