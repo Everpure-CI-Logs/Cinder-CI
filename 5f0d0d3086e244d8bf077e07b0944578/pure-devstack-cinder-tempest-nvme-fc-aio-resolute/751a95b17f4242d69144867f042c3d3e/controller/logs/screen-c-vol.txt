@@ -1,0 +1,115 @@
+Jan 02 17:52:12.277720 np0000056635 systemd[1]: Started devstack@c-vol.service - Devstack devstack@c-vol.service.
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: /opt/stack/cinder/cinder/__init__.py:21: EventletDeprecationWarning:
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: Eventlet is deprecated. It is currently being maintained in bugfix mode, and
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: we strongly recommend against using it for new projects.
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: If you are already using Eventlet, we recommend migrating to a different
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: framework.  For more detail see
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]: https://eventlet.readthedocs.io/en/latest/asyncio/migration.html
+Jan 02 17:52:12.420665 np0000056635 cinder-volume[85586]:   import eventlet  # noqa
+Jan 02 17:52:12.482382 np0000056635 cinder-volume[85586]: 1 RLock(s) were not greened, to fix this error make sure you run eventlet.monkey_patch() before importing any other modules.
+Jan 02 17:52:13.207983 np0000056635 cinder-volume[85586]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:47: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 02 17:52:13.207983 np0000056635 cinder-volume[85586]:   | dsa.DSAPublicKey
+Jan 02 17:52:13.208126 np0000056635 cinder-volume[85586]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:54: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 02 17:52:13.208126 np0000056635 cinder-volume[85586]:   dsa.DSAPublicKey,
+Jan 02 17:52:13.208126 np0000056635 cinder-volume[85586]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:302: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 02 17:52:13.208126 np0000056635 cinder-volume[85586]:   dsa.DSAPublicKey,  # type: ignore[type-abstract]
+Jan 02 17:52:13.235185 np0000056635 cinder-volume[85586]: DEBUG oslo_concurrency.lockutils [-] Acquiring lock "singleton_lock" {{(pid=85586) lock /opt/stack/data/venv/lib/python3.14/site-packages/oslo_concurrency/lockutils.py:396}}
+Jan 02 17:52:13.235296 np0000056635 cinder-volume[85586]: DEBUG oslo_concurrency.lockutils [-] Acquired lock "singleton_lock" {{(pid=85586) lock /opt/stack/data/venv/lib/python3.14/site-packages/oslo_concurrency/lockutils.py:399}}
+Jan 02 17:52:13.235447 np0000056635 cinder-volume[85586]: DEBUG oslo_concurrency.lockutils [-] Releasing lock "singleton_lock" {{(pid=85586) lock /opt/stack/data/venv/lib/python3.14/site-packages/oslo_concurrency/lockutils.py:419}}
+Jan 02 17:52:13.302861 np0000056635 cinder-volume[85586]: WARNING oslo.messaging._drivers.impl_rabbit [-] Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 02 17:52:13.303441 np0000056635 cinder-volume[85586]: WARNING oslo.messaging._drivers.impl_rabbit [-] Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 02 17:52:13.325162 np0000056635 cinder-volume[85586]: WARNING py.warnings [-] /opt/stack/cinder/cinder/volume/manager.py:3051: SyntaxWarning: 'return' in a 'finally' block
+Jan 02 17:52:13.325162 np0000056635 cinder-volume[85586]:   return
+Jan 02 17:52:13.325162 np0000056635 cinder-volume[85586]: 
+Jan 02 17:52:13.527136 np0000056635 cinder-volume[85586]: INFO dbcounter [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Registered counter for database cinder
+Jan 02 17:52:13.545192 np0000056635 cinder-volume[85586]: DEBUG oslo_db.sqlalchemy.engines [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] MySQL server mode set to STRICT_TRANS_TABLES,STRICT_ALL_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,TRADITIONAL,NO_ENGINE_SUBSTITUTION {{(pid=85586) _check_effective_sql_mode /opt/stack/data/venv/lib/python3.14/site-packages/oslo_db/sqlalchemy/engines.py:325}}
+Jan 02 17:52:13.618134 np0000056635 cinder-volume[85586]: DEBUG dbcounter [-] [85586] Writer thread running {{(pid=85586) stat_writer /opt/stack/data/venv/lib/python3.14/site-packages/dbcounter.py:102}}
+Jan 02 17:52:13.620572 np0000056635 cinder-volume[85586]: INFO cinder.rpc [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Automatically selected cinder-scheduler objects version 1.39 as minimum service version.
+Jan 02 17:52:13.622722 np0000056635 cinder-volume[85586]: INFO cinder.rpc [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Automatically selected cinder-scheduler RPC version 3.12 as minimum service version.
+Jan 02 17:52:13.634912 np0000056635 cinder-volume[85586]: DEBUG oslo_db.sqlalchemy.engines [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] MySQL server mode set to STRICT_TRANS_TABLES,STRICT_ALL_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,TRADITIONAL,NO_ENGINE_SUBSTITUTION {{(pid=85586) _check_effective_sql_mode /opt/stack/data/venv/lib/python3.14/site-packages/oslo_db/sqlalchemy/engines.py:325}}
+Jan 02 17:52:13.653201 np0000056635 cinder-volume[85586]: INFO cinder.volume.manager [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Determined volume DB was empty at startup.
+Jan 02 17:52:13.653505 np0000056635 cinder-volume[85586]: DEBUG cinder.volume.manager [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Cinder Volume DB check: vol_db_empty=True {{(pid=85586) __init__ /opt/stack/cinder/cinder/volume/manager.py:294}}
+Jan 02 17:52:13.657288 np0000056635 cinder-volume[85586]: INFO cinder.volume.manager [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Service not found for updating active_backend_id, assuming default for driver init.
+Jan 02 17:52:13.657473 np0000056635 cinder-volume[85586]: WARNING cinder.volume.manager [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Suppressing requests library SSL Warnings
+Jan 02 17:52:13.657734 np0000056635 cinder-volume[85586]: WARNING stevedore.named [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Could not load cinder.keymgr.conf_key_mgr.ConfKeyManager
+Jan 02 17:52:13.657980 np0000056635 cinder-volume[85586]: WARNING castellan.key_manager [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Deprecation Warning : cinder.keymgr.conf_key_mgr.ConfKeyManager is not a stevedore based driver, trying to load it as a class: stevedore.exception.NoMatches: No 'castellan.drivers' driver found, looking for 'cinder.keymgr.conf_key_mgr.ConfKeyManager'
+Jan 02 17:52:13.658566 np0000056635 cinder-volume[85586]: WARNING cinder.keymgr.conf_key_mgr [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] This key manager is insecure and is not recommended for production deployments: stevedore.exception.NoMatches: No 'castellan.drivers' driver found, looking for 'cinder.keymgr.conf_key_mgr.ConfKeyManager'
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] Volume service np0000056635@puredriver-1 failed to start.: oslo_config.cfg.ConfigFileValueError: Value for option pure_nvme_transport from LocationInfo(location=<Locations.user: (4, True)>, detail='/etc/cinder/cinder.conf') is not valid: Valid values are [roce, tcp], but found 'fc'
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume Traceback (most recent call last):
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 3697, in _do_get
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return (convert(val), alt_loc)
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume             ~~~~~~~^^^^^
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 3661, in convert
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return self._convert_value(
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume            ~~~~~~~~~~~~~~~~~~~^
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         self._substitute(value, group, namespace), opt
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     )
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     ^
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 3811, in _convert_value
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return opt.type(value)
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume            ~~~~~~~~^^^^^^^
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/types.py", line 192, in __call__
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     raise ValueError(
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     ...<3 lines>...
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     )
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume ValueError: Valid values are [roce, tcp], but found 'fc'
+Jan 02 17:52:13.751505 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume 
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume During handling of the above exception, another exception occurred:
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume 
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume Traceback (most recent call last):
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/cmd/volume.py", line 85, in _launch_service
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     server = service.Service.create(host=host,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                     service_name=backend,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                     binary=constants.VOLUME_BINARY,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                     coordination=True,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                     cluster=cluster)
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/service.py", line 413, in create
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     service_obj = cls(host, binary, topic, manager,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                       report_interval=report_interval,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     ...<3 lines>...
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                       coordination=coordination,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                       cluster=cluster, **kwargs)
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/service.py", line 151, in __init__
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     self.manager = manager_class(host=self.host,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  cluster=self.cluster,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  ^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  service_name=service_name,
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752077 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  *args, **kwargs)
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                                  ^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/volume/manager.py", line 317, in __init__
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     self.driver = importutils.import_object(
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                   ~~~~~~~~~~~~~~~~~~~~~~~~~^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         volume_driver,
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         ^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     ...<3 lines>...
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         is_vol_db_empty=vol_db_empty,
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         active_backend_id=curr_active_backend_id)
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_utils/importutils.py", line 46, in import_object
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return import_class(import_str)(*args, **kwargs)
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/volume/drivers/pure.py", line 5052, in __init__
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     if self.configuration.pure_nvme_transport == "roce":
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/volume/configuration.py", line 163, in __getattr__
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return getattr(conf, value)
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/cinder/cinder/volume/configuration.py", line 131, in __getattr__
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     opt_value = getattr(backend_conf, opt_name)
+Jan 02 17:52:13.752343 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 4211, in __getattr__
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     return self._conf._get(name, self._group)
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 3618, in _get
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     value, _ = self._do_get(name, group, namespace)
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume                ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_config/cfg.py", line 3715, in _do_get
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume     raise ConfigFileValueError(message)
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume oslo_config.cfg.ConfigFileValueError: Value for option pure_nvme_transport from LocationInfo(location=<Locations.user: (4, True)>, detail='/etc/cinder/cinder.conf') is not valid: Valid values are [roce, tcp], but found 'fc'
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume 
+Jan 02 17:52:13.752593 np0000056635 cinder-volume[85586]: ERROR cinder.cmd.volume [None req-d111b4ea-cdb6-42c9-9c41-d005b713f901 None None] No volume service(s) started successfully, terminating.
+Jan 02 17:52:14.255666 np0000056635 systemd[1]: devstack@c-vol.service: Main process exited, code=exited, status=1/FAILURE
+Jan 02 17:52:14.255680 np0000056635 systemd[1]: devstack@c-vol.service: Failed with result 'exit-code'.
+Jan 02 17:52:14.255972 np0000056635 systemd[1]: devstack@c-vol.service: Consumed 1.922s CPU time over 1.978s wall clock time, 136.7M memory peak.
