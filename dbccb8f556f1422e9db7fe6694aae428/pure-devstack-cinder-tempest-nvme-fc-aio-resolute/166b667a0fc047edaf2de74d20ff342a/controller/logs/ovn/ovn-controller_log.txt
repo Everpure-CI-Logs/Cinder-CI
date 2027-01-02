@@ -1,0 +1,75 @@
+2027-01-02T03:09:25.397Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2027-01-02T03:09:25.398Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-02T03:09:25.398Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-02T03:09:25.400Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-02T03:09:25.400Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2027-01-02T03:09:25.400Z|00006|main|INFO|OVNSB IDL reconnected, force recompute.
+2027-01-02T03:09:25.401Z|00007|main|INFO|Setting flow table prefixes: ip_src, ip_dst, ipv6_src, ipv6_dst.
+2027-01-02T03:09:25.401Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:09:25.401Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:09:25.401Z|00010|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2027-01-02T03:09:25.401Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2027-01-02T03:09:25.401Z|00012|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:09:25.401Z|00013|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:09:25.401Z|00014|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2027-01-02T03:09:25.401Z|00015|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2027-01-02T03:09:26.402Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:09:26.402Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:09:26.402Z|00002|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:09:26.402Z|00002|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:33.592Z|00003|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2027-01-02T03:12:33.592Z|00003|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2027-01-02T03:12:33.729Z|00016|memory|INFO|9968 kB peak resident set size after 188.3 seconds
+2027-01-02T03:12:33.729Z|00017|memory|INFO|idl-cells-Open_vSwitch:107
+2027-01-02T03:12:33.730Z|00018|jsonrpc|WARN|unix:/var/run/openvswitch/db.sock: send error: Broken pipe
+2027-01-02T03:12:33.730Z|00019|reconnect|WARN|unix:/var/run/openvswitch/db.sock: connection dropped (Broken pipe)
+2027-01-02T03:12:34.593Z|00004|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:34.593Z|00005|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:34.593Z|00004|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:34.593Z|00005|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:34.730Z|00020|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-02T03:12:34.730Z|00021|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-02T03:12:34.734Z|00022|reconnect|INFO|ssl:10.241.128.106:6642: connecting...
+2027-01-02T03:12:34.734Z|00023|reconnect|INFO|ssl:10.241.128.106:6642: connection attempt failed (Connection refused)
+2027-01-02T03:12:35.736Z|00024|reconnect|INFO|ssl:10.241.128.106:6642: connecting...
+2027-01-02T03:12:35.736Z|00025|reconnect|INFO|ssl:10.241.128.106:6642: connection attempt failed (Connection refused)
+2027-01-02T03:12:35.736Z|00026|reconnect|INFO|ssl:10.241.128.106:6642: waiting 2 seconds before reconnect
+2027-01-02T03:12:36.761Z|00027|main|INFO|Exiting ovn-controller, resource cleanup: True
+2027-01-02T03:12:36.929Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2027-01-02T03:12:36.931Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-02T03:12:36.931Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-02T03:12:36.933Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-02T03:12:36.933Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2027-01-02T03:12:36.936Z|00006|reconnect|INFO|ssl:10.241.128.106:6642: connecting...
+2027-01-02T03:12:36.936Z|00007|main|INFO|OVNSB IDL reconnected, force recompute.
+2027-01-02T03:12:36.936Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:12:36.936Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:36.936Z|00010|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:12:36.936Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:36.937Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:36.937Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:36.940Z|00012|reconnect|INFO|ssl:10.241.128.106:6642: connected
+2027-01-02T03:12:36.944Z|00013|ovn_util|INFO|features: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:12:36.944Z|00014|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:36.944Z|00015|features|INFO|OVS Feature: ct_zero_snat, state: supported
+2027-01-02T03:12:36.944Z|00016|features|INFO|OVS Feature: ct_flush, state: supported
+2027-01-02T03:12:36.944Z|00017|features|INFO|OVS Feature: dp_hash_l4_sym_support, state: supported
+2027-01-02T03:12:36.944Z|00018|main|INFO|OVS feature set changed, force recompute.
+2027-01-02T03:12:36.944Z|00019|ovn_util|INFO|ofctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2027-01-02T03:12:36.944Z|00020|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2027-01-02T03:12:36.945Z|00021|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:36.945Z|00022|main|INFO|OVS OpenFlow connection reconnected,force recompute.
+2027-01-02T03:12:36.945Z|00023|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2027-01-02T03:12:36.945Z|00024|features|INFO|OVS Feature: meter_support, state: supported
+2027-01-02T03:12:36.945Z|00025|features|INFO|OVS Feature: group_support, state: supported
+2027-01-02T03:12:36.945Z|00026|main|INFO|OVS feature set changed, force recompute.
+2027-01-02T03:12:36.945Z|00027|features|INFO|OVS Feature: sample_action_with_registers, state: supported
+2027-01-02T03:12:36.945Z|00028|main|INFO|OVS feature set changed, force recompute.
+2027-01-02T03:12:36.960Z|00029|features|INFO|OVS Feature: ct_label_flush, state: supported
+2027-01-02T03:12:36.960Z|00030|main|INFO|OVS feature set changed, force recompute.
+2027-01-02T03:12:49.468Z|00031|memory|INFO|12816 kB peak resident set size after 12.5 seconds
+2027-01-02T03:12:49.468Z|00032|memory|INFO|idl-cells-OVN_Southbound:236 idl-cells-Open_vSwitch:191 ofctrl_desired_flow_usage-KB:6 ofctrl_installed_flow_usage-KB:4 ofctrl_sb_flow_ref_usage-KB:2
+2027-01-02T03:12:52.455Z|00033|binding|INFO|Claiming lport cr-lrp-8fb04b48-c521-4abc-890d-dec16b78cf2b for this chassis.
+2027-01-02T03:12:52.455Z|00034|binding|INFO|cr-lrp-8fb04b48-c521-4abc-890d-dec16b78cf2b: Claiming fa:16:3e:cb:85:1f 172.24.5.49/24
+2027-01-02T03:12:52.458Z|00035|binding|INFO|Setting lport cr-lrp-8fb04b48-c521-4abc-890d-dec16b78cf2b up in Southbound
+2027-01-02T03:13:24.642Z|00036|memory_trim|INFO|Detected inactivity (last active 30003 ms ago): trimming memory
