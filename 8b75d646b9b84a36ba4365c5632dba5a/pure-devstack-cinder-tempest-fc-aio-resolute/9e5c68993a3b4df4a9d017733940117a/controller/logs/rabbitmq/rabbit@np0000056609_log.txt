@@ -1,0 +1,372 @@
+2027-01-02 16:56:06.787660+00:00 [notice] <0.216.0> Logging: configured log handlers are now ACTIVE
+2027-01-02 16:56:06.791302+00:00 [info] <0.216.0> ra: starting system quorum_queues
+2027-01-02 16:56:06.791372+00:00 [info] <0.216.0> starting Ra system: quorum_queues in directory: /var/lib/rabbitmq/mnesia/rabbit@np0000056609/quorum/rabbit@np0000056609
+2027-01-02 16:56:06.818080+00:00 [info] <0.230.0> ra system 'quorum_queues' running pre init for 0 registered servers
+2027-01-02 16:56:06.822251+00:00 [info] <0.231.0> ra: meta data store initialised for system quorum_queues. 0 record(s) recovered
+2027-01-02 16:56:06.828402+00:00 [notice] <0.236.0> WAL: ra_log_wal init, open tbls: ra_log_open_mem_tables, closed tbls: ra_log_closed_mem_tables
+2027-01-02 16:56:06.837676+00:00 [info] <0.238.0> ra_system_recover: ra system 'quorum_queues' server recovery strategy rabbit_quorum_queue:system_recover
+2027-01-02 16:56:06.837759+00:00 [info] <0.238.0> [rabbit_quorum_queue:system_recover/1] rabbit not booted, skipping queue recovery
+2027-01-02 16:56:06.837851+00:00 [info] <0.216.0> ra: starting system coordination
+2027-01-02 16:56:06.837891+00:00 [info] <0.216.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@np0000056609/coordination/rabbit@np0000056609
+2027-01-02 16:56:06.838670+00:00 [info] <0.244.0> ra system 'coordination' running pre init for 0 registered servers
+2027-01-02 16:56:06.839044+00:00 [info] <0.245.0> ra: meta data store initialised for system coordination. 0 record(s) recovered
+2027-01-02 16:56:06.839142+00:00 [notice] <0.250.0> WAL: ra_coordination_log_wal init, open tbls: ra_coordination_log_open_mem_tables, closed tbls: ra_coordination_log_closed_mem_tables
+2027-01-02 16:56:06.840995+00:00 [info] <0.216.0> ra: starting system coordination
+2027-01-02 16:56:06.841030+00:00 [info] <0.216.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@np0000056609/coordination/rabbit@np0000056609
+2027-01-02 16:56:06.894823+00:00 [notice] <0.254.0> RabbitMQ metadata store: candidate -> leader in term: 1 machine version: 1
+2027-01-02 16:56:06.975159+00:00 [info] <0.216.0> 
+2027-01-02 16:56:06.975159+00:00 [info] <0.216.0>  Starting RabbitMQ 4.0.5 on Erlang 27.3.4.6 [jit]
+2027-01-02 16:56:06.975159+00:00 [info] <0.216.0>  Copyright (c) 2007-2024 Broadcom Inc and/or its subsidiaries
+2027-01-02 16:56:06.975159+00:00 [info] <0.216.0>  Licensed under the MPL 2.0. Website: https://rabbitmq.com
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0> 
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  node           : rabbit@np0000056609
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  home dir       : /var/lib/rabbitmq
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  config file(s) : (none)
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  cookie hash    : MLNACBjCowO7xmdizKpO2g==
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  log(s)         : /var/log/rabbitmq/rabbit@np0000056609.log
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>                 : <stdout>
+2027-01-02 16:56:06.975740+00:00 [info] <0.216.0>  data dir       : /var/lib/rabbitmq/mnesia/rabbit@np0000056609
+2027-01-02 16:56:07.009566+00:00 [info] <0.216.0> Running boot step pre_boot defined by app rabbit
+2027-01-02 16:56:07.009614+00:00 [info] <0.216.0> Running boot step rabbit_global_counters defined by app rabbit
+2027-01-02 16:56:07.009870+00:00 [info] <0.216.0> Running boot step rabbit_osiris_metrics defined by app rabbit
+2027-01-02 16:56:07.009958+00:00 [info] <0.216.0> Running boot step rabbit_core_metrics defined by app rabbit
+2027-01-02 16:56:07.010600+00:00 [info] <0.216.0> Running boot step rabbit_alarm defined by app rabbit
+2027-01-02 16:56:07.017396+00:00 [info] <0.284.0> Memory high watermark set to 4760 MiB (4991390515 bytes) of 7933 MiB (8318984192 bytes) total
+2027-01-02 16:56:07.019424+00:00 [info] <0.286.0> Enabling free disk space monitoring (disk free space: 65595633664, total memory: 8318984192)
+2027-01-02 16:56:07.019465+00:00 [info] <0.286.0> Disk free limit set to 50MB
+2027-01-02 16:56:07.020425+00:00 [info] <0.216.0> Running boot step code_server_cache defined by app rabbit
+2027-01-02 16:56:07.020491+00:00 [info] <0.216.0> Running boot step file_handle_cache defined by app rabbit
+2027-01-02 16:56:07.023640+00:00 [info] <0.289.0> Limiting to approx 65439 file handles (58893 sockets)
+2027-01-02 16:56:07.023760+00:00 [info] <0.290.0> FHC read buffering: OFF
+2027-01-02 16:56:07.023791+00:00 [info] <0.290.0> FHC write buffering: ON
+2027-01-02 16:56:07.023984+00:00 [info] <0.216.0> Running boot step worker_pool defined by app rabbit
+2027-01-02 16:56:07.024021+00:00 [info] <0.271.0> Will use 8 processes for default worker pool
+2027-01-02 16:56:07.024048+00:00 [info] <0.271.0> Starting worker pool 'worker_pool' with 8 processes in it
+2027-01-02 16:56:07.026496+00:00 [info] <0.216.0> Running boot step database defined by app rabbit
+2027-01-02 16:56:07.026667+00:00 [info] <0.216.0> Peer discovery: configured backend: rabbit_peer_discovery_classic_config
+2027-01-02 16:56:07.027276+00:00 [notice] <0.272.0> Feature flags: attempt to enable `quorum_queue_non_voters`...
+2027-01-02 16:56:07.031932+00:00 [notice] <0.272.0> Feature flags: `quorum_queue_non_voters` enabled
+2027-01-02 16:56:07.032009+00:00 [notice] <0.272.0> Feature flags: attempt to enable `rabbitmq_4.0.0`...
+2027-01-02 16:56:07.036718+00:00 [notice] <0.272.0> Feature flags: `rabbitmq_4.0.0` enabled
+2027-01-02 16:56:07.036780+00:00 [notice] <0.272.0> Feature flags: attempt to enable `message_containers_deaths_v2`...
+2027-01-02 16:56:07.041922+00:00 [notice] <0.272.0> Feature flags: `message_containers_deaths_v2` enabled
+2027-01-02 16:56:07.042013+00:00 [notice] <0.272.0> Feature flags: attempt to enable `rabbit_exchange_type_local_random`...
+2027-01-02 16:56:07.046650+00:00 [notice] <0.272.0> Feature flags: `rabbit_exchange_type_local_random` enabled
+2027-01-02 16:56:07.046764+00:00 [info] <0.216.0> DB: virgin node -> run peer discovery
+2027-01-02 16:56:07.046790+00:00 [warning] <0.216.0> Classic peer discovery backend: list of nodes does not contain the local node []
+2027-01-02 16:56:07.052838+00:00 [notice] <0.45.0> Application mnesia exited with reason: stopped
+2027-01-02 16:56:07.130428+00:00 [info] <0.216.0> Waiting for Mnesia tables for 30000 ms, 9 retries left
+2027-01-02 16:56:07.130552+00:00 [info] <0.216.0> Successfully synced tables from a peer
+2027-01-02 16:56:07.130641+00:00 [info] <0.216.0> Waiting for Mnesia tables for 30000 ms, 9 retries left
+2027-01-02 16:56:07.130723+00:00 [info] <0.216.0> Successfully synced tables from a peer
+2027-01-02 16:56:07.135699+00:00 [info] <0.216.0> Waiting for Mnesia tables for 30000 ms, 9 retries left
+2027-01-02 16:56:07.135795+00:00 [info] <0.216.0> Successfully synced tables from a peer
+2027-01-02 16:56:07.135929+00:00 [info] <0.216.0> Running boot step tracking_metadata_store defined by app rabbit
+2027-01-02 16:56:07.136013+00:00 [info] <0.480.0> Setting up a table for connection tracking on this node: tracked_connection
+2027-01-02 16:56:07.136060+00:00 [info] <0.480.0> Setting up a table for per-vhost connection counting on this node: tracked_connection_per_vhost
+2027-01-02 16:56:07.136120+00:00 [info] <0.480.0> Setting up a table for per-user connection counting on this node: tracked_connection_per_user
+2027-01-02 16:56:07.136186+00:00 [info] <0.480.0> Setting up a table for channel tracking on this node: tracked_channel
+2027-01-02 16:56:07.136229+00:00 [info] <0.480.0> Setting up a table for channel tracking on this node: tracked_channel_per_user
+2027-01-02 16:56:07.136295+00:00 [info] <0.216.0> Running boot step networking_metadata_store defined by app rabbit
+2027-01-02 16:56:07.136354+00:00 [info] <0.216.0> Running boot step feature_flags defined by app rabbit
+2027-01-02 16:56:07.136452+00:00 [info] <0.216.0> Running boot step codec_correctness_check defined by app rabbit
+2027-01-02 16:56:07.136484+00:00 [info] <0.216.0> Running boot step external_infrastructure defined by app rabbit
+2027-01-02 16:56:07.136505+00:00 [info] <0.216.0> Running boot step rabbit_event defined by app rabbit
+2027-01-02 16:56:07.136593+00:00 [info] <0.216.0> Running boot step rabbit_registry defined by app rabbit
+2027-01-02 16:56:07.136649+00:00 [info] <0.216.0> Running boot step rabbit_auth_mechanism_amqplain defined by app rabbit
+2027-01-02 16:56:07.136699+00:00 [info] <0.216.0> Running boot step rabbit_auth_mechanism_anonymous defined by app rabbit
+2027-01-02 16:56:07.136733+00:00 [info] <0.216.0> Running boot step rabbit_auth_mechanism_cr_demo defined by app rabbit
+2027-01-02 16:56:07.136768+00:00 [info] <0.216.0> Running boot step rabbit_auth_mechanism_plain defined by app rabbit
+2027-01-02 16:56:07.136812+00:00 [info] <0.216.0> Running boot step rabbit_exchange_type_direct defined by app rabbit
+2027-01-02 16:56:07.136843+00:00 [info] <0.216.0> Running boot step rabbit_exchange_type_fanout defined by app rabbit
+2027-01-02 16:56:07.136878+00:00 [info] <0.216.0> Running boot step rabbit_exchange_type_headers defined by app rabbit
+2027-01-02 16:56:07.136920+00:00 [info] <0.216.0> Running boot step rabbit_exchange_type_local_random defined by app rabbit
+2027-01-02 16:56:07.136961+00:00 [info] <0.216.0> Running boot step rabbit_exchange_type_topic defined by app rabbit
+2027-01-02 16:56:07.136999+00:00 [info] <0.216.0> Running boot step rabbit_priority_queue defined by app rabbit
+2027-01-02 16:56:07.137024+00:00 [info] <0.216.0> Priority queues enabled, real BQ is rabbit_variable_queue
+2027-01-02 16:56:07.137084+00:00 [info] <0.216.0> Running boot step kernel_ready defined by app rabbit
+2027-01-02 16:56:07.137111+00:00 [info] <0.216.0> Running boot step pg_local_amqp_connection defined by app rabbit
+2027-01-02 16:56:07.140453+00:00 [info] <0.216.0> Running boot step pg_local_amqp_session defined by app rabbit
+2027-01-02 16:56:07.140529+00:00 [info] <0.216.0> Running boot step rabbit_sysmon_minder defined by app rabbit
+2027-01-02 16:56:07.140633+00:00 [info] <0.216.0> Running boot step rabbit_epmd_monitor defined by app rabbit
+2027-01-02 16:56:07.141149+00:00 [info] <0.490.0> epmd monitor knows us, inter-node communication (distribution) port: 25672
+2027-01-02 16:56:07.141233+00:00 [info] <0.216.0> Running boot step guid_generator defined by app rabbit
+2027-01-02 16:56:07.143111+00:00 [info] <0.216.0> Running boot step rabbit_node_monitor defined by app rabbit
+2027-01-02 16:56:07.143337+00:00 [info] <0.494.0> Starting rabbit_node_monitor (in ignore mode)
+2027-01-02 16:56:07.143444+00:00 [info] <0.216.0> Running boot step delegate_sup defined by app rabbit
+2027-01-02 16:56:07.143742+00:00 [info] <0.216.0> Running boot step rabbit_fifo_dlx_sup defined by app rabbit
+2027-01-02 16:56:07.143783+00:00 [info] <0.216.0> Running boot step core_initialized defined by app rabbit
+2027-01-02 16:56:07.143810+00:00 [info] <0.216.0> Running boot step rabbit_channel_tracking_handler defined by app rabbit
+2027-01-02 16:56:07.143833+00:00 [info] <0.216.0> Running boot step rabbit_classic_queue defined by app rabbit
+2027-01-02 16:56:07.143900+00:00 [info] <0.216.0> Running boot step rabbit_connection_tracking_handler defined by app rabbit
+2027-01-02 16:56:07.143929+00:00 [info] <0.216.0> Running boot step rabbit_definitions_hashing defined by app rabbit
+2027-01-02 16:56:07.143959+00:00 [info] <0.216.0> Running boot step rabbit_exchange_parameters defined by app rabbit
+2027-01-02 16:56:07.242482+00:00 [info] <0.216.0> Running boot step rabbit_policies defined by app rabbit
+2027-01-02 16:56:07.242849+00:00 [info] <0.216.0> Running boot step rabbit_policy defined by app rabbit
+2027-01-02 16:56:07.242906+00:00 [info] <0.216.0> Running boot step rabbit_quorum_memory_manager defined by app rabbit
+2027-01-02 16:56:07.242967+00:00 [info] <0.216.0> Running boot step rabbit_quorum_queue defined by app rabbit
+2027-01-02 16:56:07.243092+00:00 [info] <0.216.0> Running boot step rabbit_stream_coordinator defined by app rabbit
+2027-01-02 16:56:07.243200+00:00 [info] <0.216.0> Running boot step rabbit_vhost_limit defined by app rabbit
+2027-01-02 16:56:07.243247+00:00 [info] <0.216.0> Running boot step recovery defined by app rabbit
+2027-01-02 16:56:07.250766+00:00 [info] <0.216.0> Running boot step empty_db_check defined by app rabbit
+2027-01-02 16:56:07.250823+00:00 [info] <0.216.0> Will seed default virtual host and user...
+2027-01-02 16:56:07.250892+00:00 [info] <0.216.0> Adding vhost '/' (description: 'Default virtual host', tags: [])
+2027-01-02 16:56:07.264372+00:00 [info] <0.533.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@np0000056609/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L' for vhost '/' exists
+2027-01-02 16:56:07.264823+00:00 [info] <0.533.0> Setting segment_entry_count for vhost '/' with 0 queues to '2048'
+2027-01-02 16:56:07.270403+00:00 [info] <0.533.0> Starting message stores for vhost '/'
+2027-01-02 16:56:07.271140+00:00 [info] <0.533.0> Started message store of type transient for vhost '/'
+2027-01-02 16:56:07.271465+00:00 [warning] <0.547.0> Message store "628WB79CIFDYO9LJI6DKMI09L/msg_store_persistent": rebuilding indices from scratch
+2027-01-02 16:56:07.271882+00:00 [info] <0.533.0> Started message store of type persistent for vhost '/'
+2027-01-02 16:56:07.271956+00:00 [info] <0.533.0> Recovering 0 queues of type rabbit_classic_queue took 6ms
+2027-01-02 16:56:07.271996+00:00 [info] <0.533.0> Recovering 0 queues of type rabbit_quorum_queue took 0ms
+2027-01-02 16:56:07.272011+00:00 [info] <0.533.0> Recovering 0 queues of type rabbit_stream_queue took 0ms
+2027-01-02 16:56:07.275019+00:00 [info] <0.216.0> Created user 'guest'
+2027-01-02 16:56:07.276565+00:00 [info] <0.216.0> Successfully set user tags for user 'guest' to [administrator]
+2027-01-02 16:56:07.278448+00:00 [info] <0.216.0> Successfully set permissions for user 'guest' in virtual host '/' to '.*', '.*', '.*'
+2027-01-02 16:56:07.278485+00:00 [info] <0.216.0> Running boot step rabbit_observer_cli defined by app rabbit
+2027-01-02 16:56:07.278590+00:00 [info] <0.216.0> Running boot step rabbit_core_metrics_gc defined by app rabbit
+2027-01-02 16:56:07.278727+00:00 [info] <0.216.0> Running boot step background_gc defined by app rabbit
+2027-01-02 16:56:07.278851+00:00 [info] <0.216.0> Running boot step routing_ready defined by app rabbit
+2027-01-02 16:56:07.278885+00:00 [info] <0.216.0> Running boot step pre_flight defined by app rabbit
+2027-01-02 16:56:07.278919+00:00 [info] <0.216.0> Running boot step notify_cluster defined by app rabbit
+2027-01-02 16:56:07.278968+00:00 [info] <0.216.0> Running boot step networking defined by app rabbit
+2027-01-02 16:56:07.279001+00:00 [info] <0.216.0> Running boot step rabbit_quorum_queue_periodic_membership_reconciliation defined by app rabbit
+2027-01-02 16:56:07.279077+00:00 [info] <0.216.0> Running boot step definition_import_worker_pool defined by app rabbit
+2027-01-02 16:56:07.279111+00:00 [info] <0.271.0> Starting worker pool 'definition_import_pool' with 8 processes in it
+2027-01-02 16:56:07.279389+00:00 [info] <0.216.0> Running boot step cluster_name defined by app rabbit
+2027-01-02 16:56:07.279451+00:00 [info] <0.216.0> Initialising internal cluster ID to 'rabbitmq-cluster-id-Gy7Re55IHvA_2YZxHi3EEA'
+2027-01-02 16:56:07.280986+00:00 [info] <0.216.0> Running boot step virtual_host_reconciliation defined by app rabbit
+2027-01-02 16:56:07.281112+00:00 [info] <0.216.0> Running boot step direct_client defined by app rabbit
+2027-01-02 16:56:07.281166+00:00 [info] <0.216.0> Running boot step cluster_tags defined by app rabbit
+2027-01-02 16:56:07.282585+00:00 [info] <0.588.0> Resetting node maintenance status
+2027-01-02 16:56:07.284001+00:00 [info] <0.588.0> Ready to start client connection listeners
+2027-01-02 16:56:07.297667+00:00 [info] <0.606.0> started TCP listener on [::]:5672
+2027-01-02 16:56:07.338052+00:00 [info] <0.588.0> Server startup complete; 0 plugins started.
+2027-01-02 16:56:07.483397+00:00 [info] <0.10.0> Time to start RabbitMQ: 1384 ms
+2027-01-02 16:56:09.155485+00:00 [info] <0.619.0> Created user 'stackrabbit'
+2027-01-02 16:56:09.582830+00:00 [info] <0.626.0> Successfully set permissions for user 'stackrabbit' in virtual host '/' to '.*', '.*', '.*'
+2027-01-02 16:56:10.005250+00:00 [info] <0.633.0> Successfully changed password for user 'stackrabbit'
+2027-01-02 16:56:10.454672+00:00 [info] <0.640.0> Deleted user 'guest'
+2027-01-02 16:56:10.454815+00:00 [info] <0.642.0> Closing all connections for user 'guest' because the user is being deleted
+2027-01-02 16:58:41.639893+00:00 [info] <0.688.0> Adding vhost 'nova_cell1' (description: '', tags: [])
+2027-01-02 16:58:41.653589+00:00 [info] <0.700.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@np0000056609/msg_stores/vhosts/6RTRUNKEABC4BKCG2P5ONFZRJ' for vhost 'nova_cell1' exists
+2027-01-02 16:58:41.654536+00:00 [info] <0.700.0> Setting segment_entry_count for vhost 'nova_cell1' with 0 queues to '2048'
+2027-01-02 16:58:41.657404+00:00 [info] <0.700.0> Starting message stores for vhost 'nova_cell1'
+2027-01-02 16:58:41.658179+00:00 [info] <0.700.0> Started message store of type transient for vhost 'nova_cell1'
+2027-01-02 16:58:41.658534+00:00 [warning] <0.713.0> Message store "6RTRUNKEABC4BKCG2P5ONFZRJ/msg_store_persistent": rebuilding indices from scratch
+2027-01-02 16:58:41.658990+00:00 [info] <0.700.0> Started message store of type persistent for vhost 'nova_cell1'
+2027-01-02 16:58:41.659072+00:00 [info] <0.700.0> Recovering 0 queues of type rabbit_classic_queue took 4ms
+2027-01-02 16:58:41.659104+00:00 [info] <0.700.0> Recovering 0 queues of type rabbit_quorum_queue took 0ms
+2027-01-02 16:58:41.659124+00:00 [info] <0.700.0> Recovering 0 queues of type rabbit_stream_queue took 0ms
+2027-01-02 16:58:42.078081+00:00 [info] <0.744.0> Successfully set permissions for user 'stackrabbit' in virtual host 'nova_cell1' to '.*', '.*', '.*'
+2027-01-02 17:01:02.873593+00:00 [info] <0.769.0> accepting AMQP connection 10.241.128.143:48692 -> 10.241.128.143:5672
+2027-01-02 17:01:02.884532+00:00 [info] <0.769.0> connection 10.241.128.143:48692 -> 10.241.128.143:5672 has a client-provided name: neutron-rpc-server:76120:2832f7d8-cf7d-463f-a903-a373a3f1278e
+2027-01-02 17:01:02.885105+00:00 [info] <0.769.0> connection 10.241.128.143:48692 -> 10.241.128.143:5672 - neutron-rpc-server:76120:2832f7d8-cf7d-463f-a903-a373a3f1278e: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0> Deprecated features: `transient_nonexcl_queues`: Feature `transient_nonexcl_queues` is deprecated.
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0> By default, this feature can still be used for now.
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0> Its use will not be permitted by default in a future minor RabbitMQ version and the feature will be removed from a future major RabbitMQ version; actual versions to be determined.
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0> To continue using this feature when it is not permitted by default, set the following parameter in your configuration:
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0>     "deprecated_features.permit.transient_nonexcl_queues = true"
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0> To test RabbitMQ as if the feature was removed, set this in your configuration:
+2027-01-02 17:01:02.886880+00:00 [warning] <0.779.0>     "deprecated_features.permit.transient_nonexcl_queues = false"
+2027-01-02 17:01:02.897139+00:00 [info] <0.803.0> accepting AMQP connection 10.241.128.143:48696 -> 10.241.128.143:5672
+2027-01-02 17:01:02.898009+00:00 [info] <0.803.0> connection 10.241.128.143:48696 -> 10.241.128.143:5672 has a client-provided name: neutron-rpc-server:76120:8c80cd66-d006-41c2-aada-4a4b6537240c
+2027-01-02 17:01:02.899408+00:00 [info] <0.803.0> connection 10.241.128.143:48696 -> 10.241.128.143:5672 - neutron-rpc-server:76120:8c80cd66-d006-41c2-aada-4a4b6537240c: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:02.908412+00:00 [info] <0.835.0> accepting AMQP connection 10.241.128.143:48712 -> 10.241.128.143:5672
+2027-01-02 17:01:02.909757+00:00 [info] <0.835.0> connection 10.241.128.143:48712 -> 10.241.128.143:5672 has a client-provided name: neutron-rpc-server:76120:520df930-3e84-409d-a414-b3b2671b1860
+2027-01-02 17:01:02.910373+00:00 [info] <0.835.0> connection 10.241.128.143:48712 -> 10.241.128.143:5672 - neutron-rpc-server:76120:520df930-3e84-409d-a414-b3b2671b1860: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:07.104976+00:00 [info] <0.867.0> accepting AMQP connection 10.241.128.143:48726 -> 10.241.128.143:5672
+2027-01-02 17:01:07.105889+00:00 [info] <0.867.0> connection 10.241.128.143:48726 -> 10.241.128.143:5672 has a client-provided name: uwsgi:74510:e8617342-1e2a-4cdf-877f-b2e8fc672c2e
+2027-01-02 17:01:07.106292+00:00 [info] <0.867.0> connection 10.241.128.143:48726 -> 10.241.128.143:5672 - uwsgi:74510:e8617342-1e2a-4cdf-877f-b2e8fc672c2e: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:07.867869+00:00 [info] <0.884.0> accepting AMQP connection 10.241.128.143:48734 -> 10.241.128.143:5672
+2027-01-02 17:01:07.868791+00:00 [info] <0.884.0> connection 10.241.128.143:48734 -> 10.241.128.143:5672 has a client-provided name: uwsgi:74511:59add0ce-d0e2-41af-97d6-5d8bdd54f360
+2027-01-02 17:01:07.869187+00:00 [info] <0.884.0> connection 10.241.128.143:48734 -> 10.241.128.143:5672 - uwsgi:74511:59add0ce-d0e2-41af-97d6-5d8bdd54f360: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:18.212855+00:00 [info] <0.900.0> accepting AMQP connection 10.241.128.143:59418 -> 10.241.128.143:5672
+2027-01-02 17:01:18.213933+00:00 [info] <0.900.0> connection 10.241.128.143:59418 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80891:e851c8ac-879f-469f-9009-124d1d6ea5ee
+2027-01-02 17:01:18.214647+00:00 [info] <0.900.0> connection 10.241.128.143:59418 -> 10.241.128.143:5672 - nova-scheduler:80891:e851c8ac-879f-469f-9009-124d1d6ea5ee: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:18.228220+00:00 [info] <0.933.0> accepting AMQP connection 10.241.128.143:59430 -> 10.241.128.143:5672
+2027-01-02 17:01:18.229468+00:00 [info] <0.933.0> connection 10.241.128.143:59430 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80881:45047ae8-7180-4bc7-9192-875881bcbaa1
+2027-01-02 17:01:18.229896+00:00 [info] <0.933.0> connection 10.241.128.143:59430 -> 10.241.128.143:5672 - nova-scheduler:80881:45047ae8-7180-4bc7-9192-875881bcbaa1: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:21.076540+00:00 [info] <0.954.0> accepting AMQP connection 10.241.128.143:34268 -> 10.241.128.143:5672
+2027-01-02 17:01:21.080573+00:00 [info] <0.954.0> connection 10.241.128.143:34268 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82975:0f136cbf-ad49-45e0-84e5-781458953b59
+2027-01-02 17:01:21.081134+00:00 [info] <0.954.0> connection 10.241.128.143:34268 -> 10.241.128.143:5672 - nova-conductor:82975:0f136cbf-ad49-45e0-84e5-781458953b59: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:21.084334+00:00 [info] <0.973.0> accepting AMQP connection 10.241.128.143:34270 -> 10.241.128.143:5672
+2027-01-02 17:01:21.085242+00:00 [info] <0.973.0> connection 10.241.128.143:34270 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82977:844e2047-0d0b-4bd0-ad00-961b07c9f810
+2027-01-02 17:01:21.085755+00:00 [info] <0.973.0> connection 10.241.128.143:34270 -> 10.241.128.143:5672 - nova-conductor:82977:844e2047-0d0b-4bd0-ad00-961b07c9f810: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:21.310877+00:00 [info] <0.1009.0> accepting AMQP connection 10.241.128.143:34272 -> 10.241.128.143:5672
+2027-01-02 17:01:21.311946+00:00 [info] <0.1009.0> connection 10.241.128.143:34272 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:d806fede-5639-4b9b-9901-b6811b3cc371
+2027-01-02 17:01:21.312388+00:00 [info] <0.1009.0> connection 10.241.128.143:34272 -> 10.241.128.143:5672 - nova-conductor:83057:d806fede-5639-4b9b-9901-b6811b3cc371: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:21.320566+00:00 [info] <0.1040.0> accepting AMQP connection 10.241.128.143:34284 -> 10.241.128.143:5672
+2027-01-02 17:01:21.321508+00:00 [info] <0.1040.0> connection 10.241.128.143:34284 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:e9772048-034a-4255-b51c-8b3c5e85e3e6
+2027-01-02 17:01:21.321945+00:00 [info] <0.1040.0> connection 10.241.128.143:34284 -> 10.241.128.143:5672 - nova-conductor:83055:e9772048-034a-4255-b51c-8b3c5e85e3e6: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:22.479865+00:00 [info] <0.1062.0> accepting AMQP connection 10.241.128.143:34298 -> 10.241.128.143:5672
+2027-01-02 17:01:22.480899+00:00 [info] <0.1062.0> connection 10.241.128.143:34298 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:54699092-dc49-427b-99dd-71fee655e4ce
+2027-01-02 17:01:22.481310+00:00 [info] <0.1062.0> connection 10.241.128.143:34298 -> 10.241.128.143:5672 - nova-compute:82986:54699092-dc49-427b-99dd-71fee655e4ce: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:22.485015+00:00 [info] <0.1080.0> accepting AMQP connection 10.241.128.143:34310 -> 10.241.128.143:5672
+2027-01-02 17:01:22.485762+00:00 [info] <0.1080.0> connection 10.241.128.143:34310 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:e72e70b3-13f5-4ef8-8b6a-7754a3edb617
+2027-01-02 17:01:22.486204+00:00 [info] <0.1080.0> connection 10.241.128.143:34310 -> 10.241.128.143:5672 - nova-compute:82986:e72e70b3-13f5-4ef8-8b6a-7754a3edb617: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:22.493710+00:00 [info] <0.1094.0> accepting AMQP connection 10.241.128.143:34322 -> 10.241.128.143:5672
+2027-01-02 17:01:22.494522+00:00 [info] <0.1094.0> connection 10.241.128.143:34322 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82975:183caf5a-4415-403b-9aae-04ceefc3453a
+2027-01-02 17:01:22.494893+00:00 [info] <0.1094.0> connection 10.241.128.143:34322 -> 10.241.128.143:5672 - nova-conductor:82975:183caf5a-4415-403b-9aae-04ceefc3453a: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:22.627705+00:00 [info] <0.1108.0> accepting AMQP connection 10.241.128.143:34324 -> 10.241.128.143:5672
+2027-01-02 17:01:22.628608+00:00 [info] <0.1108.0> connection 10.241.128.143:34324 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82977:731813de-9d67-450e-84e5-18862f3ef85e
+2027-01-02 17:01:22.629018+00:00 [info] <0.1108.0> connection 10.241.128.143:34324 -> 10.241.128.143:5672 - nova-conductor:82977:731813de-9d67-450e-84e5-18862f3ef85e: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:28.410794+00:00 [info] <0.1122.0> accepting AMQP connection 10.241.128.143:34332 -> 10.241.128.143:5672
+2027-01-02 17:01:28.411805+00:00 [info] <0.1122.0> connection 10.241.128.143:34332 -> 10.241.128.143:5672 has a client-provided name: cinder-scheduler:84644:5d4d2640-71df-4c4c-9bb9-b068496b229c
+2027-01-02 17:01:28.412295+00:00 [info] <0.1122.0> connection 10.241.128.143:34332 -> 10.241.128.143:5672 - cinder-scheduler:84644:5d4d2640-71df-4c4c-9bb9-b068496b229c: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:28.420149+00:00 [info] <0.1155.0> accepting AMQP connection 10.241.128.143:34348 -> 10.241.128.143:5672
+2027-01-02 17:01:28.421014+00:00 [info] <0.1155.0> connection 10.241.128.143:34348 -> 10.241.128.143:5672 has a client-provided name: cinder-scheduler:84644:dcb80fd1-951c-484d-a5ae-20db2668a3b8
+2027-01-02 17:01:28.421376+00:00 [info] <0.1155.0> connection 10.241.128.143:34348 -> 10.241.128.143:5672 - cinder-scheduler:84644:dcb80fd1-951c-484d-a5ae-20db2668a3b8: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:30.182917+00:00 [info] <0.1171.0> accepting AMQP connection 10.241.128.143:42416 -> 10.241.128.143:5672
+2027-01-02 17:01:30.187148+00:00 [info] <0.1171.0> connection 10.241.128.143:42416 -> 10.241.128.143:5672 has a client-provided name: cinder-volume:86052:3fb292c2-e585-4c91-9617-4ee37a76d608
+2027-01-02 17:01:30.187678+00:00 [info] <0.1171.0> connection 10.241.128.143:42416 -> 10.241.128.143:5672 - cinder-volume:86052:3fb292c2-e585-4c91-9617-4ee37a76d608: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:30.201861+00:00 [info] <0.1185.0> accepting AMQP connection 10.241.128.143:42422 -> 10.241.128.143:5672
+2027-01-02 17:01:30.202771+00:00 [info] <0.1185.0> connection 10.241.128.143:42422 -> 10.241.128.143:5672 has a client-provided name: cinder-volume:86052:45e13f05-fae7-47d9-8293-23f1cebe8f53
+2027-01-02 17:01:30.203191+00:00 [info] <0.1185.0> connection 10.241.128.143:42422 -> 10.241.128.143:5672 - cinder-volume:86052:45e13f05-fae7-47d9-8293-23f1cebe8f53: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:30.214228+00:00 [info] <0.1216.0> accepting AMQP connection 10.241.128.143:42432 -> 10.241.128.143:5672
+2027-01-02 17:01:30.214946+00:00 [info] <0.1216.0> connection 10.241.128.143:42432 -> 10.241.128.143:5672 has a client-provided name: cinder-volume:86052:31f26644-9ade-4076-9216-40a05aacc242
+2027-01-02 17:01:30.215343+00:00 [info] <0.1216.0> connection 10.241.128.143:42432 -> 10.241.128.143:5672 - cinder-volume:86052:31f26644-9ade-4076-9216-40a05aacc242: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:30.222235+00:00 [info] <0.1243.0> accepting AMQP connection 10.241.128.143:42440 -> 10.241.128.143:5672
+2027-01-02 17:01:30.223166+00:00 [info] <0.1243.0> connection 10.241.128.143:42440 -> 10.241.128.143:5672 has a client-provided name: cinder-volume:86052:474e3533-6d88-4b38-be99-94a94cf29f98
+2027-01-02 17:01:30.223586+00:00 [info] <0.1243.0> connection 10.241.128.143:42440 -> 10.241.128.143:5672 - cinder-volume:86052:474e3533-6d88-4b38-be99-94a94cf29f98: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:31.991367+00:00 [info] <0.1275.0> accepting AMQP connection 10.241.128.143:42456 -> 10.241.128.143:5672
+2027-01-02 17:01:31.992237+00:00 [info] <0.1275.0> connection 10.241.128.143:42456 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:f4745a12-357f-47f2-bfe7-a7991f86de07
+2027-01-02 17:01:31.992702+00:00 [info] <0.1275.0> connection 10.241.128.143:42456 -> 10.241.128.143:5672 - nova-compute:82986:f4745a12-357f-47f2-bfe7-a7991f86de07: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:32.000883+00:00 [info] <0.1307.0> accepting AMQP connection 10.241.128.143:42460 -> 10.241.128.143:5672
+2027-01-02 17:01:32.001645+00:00 [info] <0.1307.0> connection 10.241.128.143:42460 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:e5bcad00-1f60-4c68-affb-be4ad54d1ddc
+2027-01-02 17:01:32.002054+00:00 [info] <0.1307.0> connection 10.241.128.143:42460 -> 10.241.128.143:5672 - nova-compute:82986:e5bcad00-1f60-4c68-affb-be4ad54d1ddc: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:01:32.761411+00:00 [info] <0.1339.0> accepting AMQP connection 10.241.128.143:42466 -> 10.241.128.143:5672
+2027-01-02 17:01:32.762491+00:00 [info] <0.1339.0> connection 10.241.128.143:42466 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86148:4a2cf7ee-282c-4986-b1b8-252afd0c9f10
+2027-01-02 17:01:32.762957+00:00 [info] <0.1339.0> connection 10.241.128.143:42466 -> 10.241.128.143:5672 - uwsgi:86148:4a2cf7ee-282c-4986-b1b8-252afd0c9f10: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:32.818344+00:00 [info] <0.1360.0> accepting AMQP connection 10.241.128.143:42476 -> 10.241.128.143:5672
+2027-01-02 17:01:32.819339+00:00 [info] <0.1360.0> connection 10.241.128.143:42476 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86147:7ad4bbdb-d909-4178-a451-e6ec64be279e
+2027-01-02 17:01:32.819780+00:00 [info] <0.1360.0> connection 10.241.128.143:42476 -> 10.241.128.143:5672 - uwsgi:86147:7ad4bbdb-d909-4178-a451-e6ec64be279e: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:34.193525+00:00 [info] <0.1375.0> accepting AMQP connection 10.241.128.143:42480 -> 10.241.128.143:5672
+2027-01-02 17:01:34.194366+00:00 [info] <0.1375.0> connection 10.241.128.143:42480 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86147:d8a710c1-3947-41a1-b717-6d7cbf4c142a
+2027-01-02 17:01:34.194777+00:00 [info] <0.1375.0> connection 10.241.128.143:42480 -> 10.241.128.143:5672 - uwsgi:86147:d8a710c1-3947-41a1-b717-6d7cbf4c142a: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:01:34.229862+00:00 [info] <0.1390.0> accepting AMQP connection 10.241.128.143:42488 -> 10.241.128.143:5672
+2027-01-02 17:01:34.230771+00:00 [info] <0.1390.0> connection 10.241.128.143:42488 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86148:a2405fbd-0b7e-403e-bc26-77af929017c8
+2027-01-02 17:01:34.231224+00:00 [info] <0.1390.0> connection 10.241.128.143:42488 -> 10.241.128.143:5672 - uwsgi:86148:a2405fbd-0b7e-403e-bc26-77af929017c8: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:45.581534+00:00 [info] <0.1410.0> accepting AMQP connection 10.241.128.143:39492 -> 10.241.128.143:5672
+2027-01-02 17:02:45.582864+00:00 [info] <0.1410.0> connection 10.241.128.143:39492 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71196:61796905-1294-4607-9f3b-8eb9273ea47d
+2027-01-02 17:02:45.583421+00:00 [info] <0.1410.0> connection 10.241.128.143:39492 -> 10.241.128.143:5672 - uwsgi:71196:61796905-1294-4607-9f3b-8eb9273ea47d: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.333023+00:00 [info] <0.1428.0> accepting AMQP connection 10.241.128.143:42350 -> 10.241.128.143:5672
+2027-01-02 17:02:50.334259+00:00 [info] <0.1428.0> connection 10.241.128.143:42350 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71195:ff645aff-b4bb-42a2-9700-747f2b92189b
+2027-01-02 17:02:50.334920+00:00 [info] <0.1428.0> connection 10.241.128.143:42350 -> 10.241.128.143:5672 - uwsgi:71195:ff645aff-b4bb-42a2-9700-747f2b92189b: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.377954+00:00 [info] <0.1442.0> accepting AMQP connection 10.241.128.143:42358 -> 10.241.128.143:5672
+2027-01-02 17:02:50.379271+00:00 [info] <0.1442.0> connection 10.241.128.143:42358 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:a88e27e9-ea64-441f-b1a4-a6925371351b
+2027-01-02 17:02:50.379937+00:00 [info] <0.1442.0> connection 10.241.128.143:42358 -> 10.241.128.143:5672 - nova-conductor:83057:a88e27e9-ea64-441f-b1a4-a6925371351b: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.386153+00:00 [info] <0.1460.0> accepting AMQP connection 10.241.128.143:42374 -> 10.241.128.143:5672
+2027-01-02 17:02:50.387205+00:00 [info] <0.1460.0> connection 10.241.128.143:42374 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:8ef37625-df0c-4e4a-8714-35378fccf06f
+2027-01-02 17:02:50.387688+00:00 [info] <0.1460.0> connection 10.241.128.143:42374 -> 10.241.128.143:5672 - nova-conductor:83057:8ef37625-df0c-4e4a-8714-35378fccf06f: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.565154+00:00 [info] <0.1474.0> accepting AMQP connection 10.241.128.143:42382 -> 10.241.128.143:5672
+2027-01-02 17:02:50.566477+00:00 [info] <0.1474.0> connection 10.241.128.143:42382 -> 10.241.128.143:5672 has a client-provided name: uwsgi:74511:dedb623f-8dee-4c9d-8073-8e7cbd9e8d9a
+2027-01-02 17:02:50.567267+00:00 [info] <0.1474.0> connection 10.241.128.143:42382 -> 10.241.128.143:5672 - uwsgi:74511:dedb623f-8dee-4c9d-8073-8e7cbd9e8d9a: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.602591+00:00 [info] <0.1488.0> accepting AMQP connection 10.241.128.143:42390 -> 10.241.128.143:5672
+2027-01-02 17:02:50.603983+00:00 [info] <0.1488.0> connection 10.241.128.143:42390 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80891:9fb1b854-f546-4e57-8831-8fd64c377eb7
+2027-01-02 17:02:50.604413+00:00 [info] <0.1488.0> connection 10.241.128.143:42390 -> 10.241.128.143:5672 - nova-scheduler:80891:9fb1b854-f546-4e57-8831-8fd64c377eb7: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:50.755318+00:00 [info] <0.1503.0> accepting AMQP connection 10.241.128.143:42406 -> 10.241.128.143:5672
+2027-01-02 17:02:50.756655+00:00 [info] <0.1503.0> connection 10.241.128.143:42406 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80891:2d5cecad-9137-4d9e-bee5-9cb47c8a01de
+2027-01-02 17:02:50.757126+00:00 [info] <0.1503.0> connection 10.241.128.143:42406 -> 10.241.128.143:5672 - nova-scheduler:80891:2d5cecad-9137-4d9e-bee5-9cb47c8a01de: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:51.011564+00:00 [info] <0.1517.0> accepting AMQP connection 10.241.128.143:42412 -> 10.241.128.143:5672
+2027-01-02 17:02:51.012750+00:00 [info] <0.1517.0> connection 10.241.128.143:42412 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:7536b54b-6090-47d5-b851-86b7b0fb527f
+2027-01-02 17:02:51.013283+00:00 [info] <0.1517.0> connection 10.241.128.143:42412 -> 10.241.128.143:5672 - nova-conductor:83057:7536b54b-6090-47d5-b851-86b7b0fb527f: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:02:51.112973+00:00 [info] <0.1531.0> accepting AMQP connection 10.241.128.143:42424 -> 10.241.128.143:5672
+2027-01-02 17:02:51.114702+00:00 [info] <0.1531.0> connection 10.241.128.143:42424 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:4dd7d2ad-d140-443a-b675-67db2fd42a76
+2027-01-02 17:02:51.115226+00:00 [info] <0.1531.0> connection 10.241.128.143:42424 -> 10.241.128.143:5672 - nova-compute:82986:4dd7d2ad-d140-443a-b675-67db2fd42a76: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:51.689956+00:00 [info] <0.1546.0> accepting AMQP connection 10.241.128.143:42426 -> 10.241.128.143:5672
+2027-01-02 17:02:51.690985+00:00 [info] <0.1546.0> connection 10.241.128.143:42426 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86148:1a363baa-e69a-45a7-b755-8ed68f718015
+2027-01-02 17:02:51.691395+00:00 [info] <0.1546.0> connection 10.241.128.143:42426 -> 10.241.128.143:5672 - uwsgi:86148:1a363baa-e69a-45a7-b755-8ed68f718015: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.046329+00:00 [info] <0.1561.0> accepting AMQP connection 10.241.128.143:42436 -> 10.241.128.143:5672
+2027-01-02 17:02:54.047720+00:00 [info] <0.1561.0> connection 10.241.128.143:42436 -> 10.241.128.143:5672 has a client-provided name: uwsgi:83916:e5ff256c-8dc5-4373-8da9-a42df76ecd83
+2027-01-02 17:02:54.048195+00:00 [info] <0.1561.0> connection 10.241.128.143:42436 -> 10.241.128.143:5672 - uwsgi:83916:e5ff256c-8dc5-4373-8da9-a42df76ecd83: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.051632+00:00 [info] <0.1575.0> accepting AMQP connection 10.241.128.143:42446 -> 10.241.128.143:5672
+2027-01-02 17:02:54.053330+00:00 [info] <0.1575.0> connection 10.241.128.143:42446 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:90ac88e1-1d5c-48cd-9652-bb577155ae2e
+2027-01-02 17:02:54.053798+00:00 [info] <0.1575.0> connection 10.241.128.143:42446 -> 10.241.128.143:5672 - nova-conductor:83055:90ac88e1-1d5c-48cd-9652-bb577155ae2e: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.057551+00:00 [info] <0.1593.0> accepting AMQP connection 10.241.128.143:42462 -> 10.241.128.143:5672
+2027-01-02 17:02:54.058386+00:00 [info] <0.1593.0> connection 10.241.128.143:42462 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:db4c687a-300b-4f27-a8f5-10a803ad7f56
+2027-01-02 17:02:54.058746+00:00 [info] <0.1593.0> connection 10.241.128.143:42462 -> 10.241.128.143:5672 - nova-conductor:83055:db4c687a-300b-4f27-a8f5-10a803ad7f56: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.155959+00:00 [info] <0.1607.0> accepting AMQP connection 10.241.128.143:42468 -> 10.241.128.143:5672
+2027-01-02 17:02:54.157836+00:00 [info] <0.1607.0> connection 10.241.128.143:42468 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80881:779cf67a-55ed-48b8-9e63-c94cd923d4af
+2027-01-02 17:02:54.158411+00:00 [info] <0.1607.0> connection 10.241.128.143:42468 -> 10.241.128.143:5672 - nova-scheduler:80881:779cf67a-55ed-48b8-9e63-c94cd923d4af: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.265601+00:00 [info] <0.1622.0> accepting AMQP connection 10.241.128.143:42472 -> 10.241.128.143:5672
+2027-01-02 17:02:54.266624+00:00 [info] <0.1622.0> connection 10.241.128.143:42472 -> 10.241.128.143:5672 has a client-provided name: nova-scheduler:80881:a67ecd88-6142-4d84-b1c0-6f0b6b807b57
+2027-01-02 17:02:54.267148+00:00 [info] <0.1622.0> connection 10.241.128.143:42472 -> 10.241.128.143:5672 - nova-scheduler:80881:a67ecd88-6142-4d84-b1c0-6f0b6b807b57: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:02:54.455112+00:00 [info] <0.1636.0> accepting AMQP connection 10.241.128.143:42484 -> 10.241.128.143:5672
+2027-01-02 17:02:54.455994+00:00 [info] <0.1636.0> connection 10.241.128.143:42484 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:cb8a0d2b-d7aa-4405-a723-12c5c0aa93bf
+2027-01-02 17:02:54.456370+00:00 [info] <0.1636.0> connection 10.241.128.143:42484 -> 10.241.128.143:5672 - nova-conductor:83055:cb8a0d2b-d7aa-4405-a723-12c5c0aa93bf: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:02:54.620536+00:00 [info] <0.1650.0> accepting AMQP connection 10.241.128.143:42500 -> 10.241.128.143:5672
+2027-01-02 17:02:54.622940+00:00 [info] <0.1650.0> connection 10.241.128.143:42500 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71195:45574ccf-9b72-42f9-a7b8-c020eb85ae34
+2027-01-02 17:02:54.623390+00:00 [info] <0.1650.0> connection 10.241.128.143:42500 -> 10.241.128.143:5672 - uwsgi:71195:45574ccf-9b72-42f9-a7b8-c020eb85ae34: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:02:54.658975+00:00 [info] <0.1664.0> accepting AMQP connection 10.241.128.143:42504 -> 10.241.128.143:5672
+2027-01-02 17:02:54.660935+00:00 [info] <0.1664.0> connection 10.241.128.143:42504 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:3db10233-5b68-4c54-be35-1b496b1a8422
+2027-01-02 17:02:54.661401+00:00 [info] <0.1664.0> connection 10.241.128.143:42504 -> 10.241.128.143:5672 - nova-compute:82986:3db10233-5b68-4c54-be35-1b496b1a8422: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:02:56.856182+00:00 [info] <0.1678.0> accepting AMQP connection 10.241.128.143:42516 -> 10.241.128.143:5672
+2027-01-02 17:02:56.858459+00:00 [info] <0.1678.0> connection 10.241.128.143:42516 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71196:36abffd6-c399-4c4c-bf2f-46f29d7f1e56
+2027-01-02 17:02:56.858881+00:00 [info] <0.1678.0> connection 10.241.128.143:42516 -> 10.241.128.143:5672 - uwsgi:71196:36abffd6-c399-4c4c-bf2f-46f29d7f1e56: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:02:59.818959+00:00 [info] <0.1692.0> accepting AMQP connection 10.241.128.143:43462 -> 10.241.128.143:5672
+2027-01-02 17:02:59.819975+00:00 [info] <0.1692.0> connection 10.241.128.143:43462 -> 10.241.128.143:5672 has a client-provided name: uwsgi:83917:12678add-dc32-4fbb-bf0e-dba2a0ba8f8c
+2027-01-02 17:02:59.820590+00:00 [info] <0.1692.0> connection 10.241.128.143:43462 -> 10.241.128.143:5672 - uwsgi:83917:12678add-dc32-4fbb-bf0e-dba2a0ba8f8c: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:13.279730+00:00 [info] <0.1708.0> accepting AMQP connection 10.241.128.143:59346 -> 10.241.128.143:5672
+2027-01-02 17:03:13.280678+00:00 [info] <0.1708.0> connection 10.241.128.143:59346 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71195:ab8d398d-110c-4cb8-b1cb-220d44b231aa
+2027-01-02 17:03:13.281089+00:00 [info] <0.1708.0> connection 10.241.128.143:59346 -> 10.241.128.143:5672 - uwsgi:71195:ab8d398d-110c-4cb8-b1cb-220d44b231aa: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:14.350298+00:00 [info] <0.1723.0> accepting AMQP connection 10.241.128.143:59354 -> 10.241.128.143:5672
+2027-01-02 17:03:14.351276+00:00 [info] <0.1723.0> connection 10.241.128.143:59354 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71196:23784c6f-6acb-4fc5-a504-c2f840e85aa0
+2027-01-02 17:03:14.351684+00:00 [info] <0.1723.0> connection 10.241.128.143:59354 -> 10.241.128.143:5672 - uwsgi:71196:23784c6f-6acb-4fc5-a504-c2f840e85aa0: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:20.175862+00:00 [info] <0.1737.0> accepting AMQP connection 10.241.128.143:55610 -> 10.241.128.143:5672
+2027-01-02 17:03:20.176810+00:00 [info] <0.1737.0> connection 10.241.128.143:55610 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71196:c9e22278-e695-40fa-bac0-65f0c7b2ca94
+2027-01-02 17:03:20.177201+00:00 [info] <0.1737.0> connection 10.241.128.143:55610 -> 10.241.128.143:5672 - uwsgi:71196:c9e22278-e695-40fa-bac0-65f0c7b2ca94: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:20.225193+00:00 [info] <0.1755.0> accepting AMQP connection 10.241.128.143:55622 -> 10.241.128.143:5672
+2027-01-02 17:03:20.226064+00:00 [info] <0.1755.0> connection 10.241.128.143:55622 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:091dbeed-727c-4225-9965-81a300328996
+2027-01-02 17:03:20.226542+00:00 [info] <0.1755.0> connection 10.241.128.143:55622 -> 10.241.128.143:5672 - nova-conductor:83055:091dbeed-727c-4225-9965-81a300328996: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:03:21.082525+00:00 [info] <0.1773.0> accepting AMQP connection 10.241.128.143:55634 -> 10.241.128.143:5672
+2027-01-02 17:03:21.083911+00:00 [info] <0.1773.0> connection 10.241.128.143:55634 -> 10.241.128.143:5672 has a client-provided name: uwsgi:83916:a72d7e39-4e27-4c91-9038-453cf71707f2
+2027-01-02 17:03:21.084306+00:00 [info] <0.1773.0> connection 10.241.128.143:55634 -> 10.241.128.143:5672 - uwsgi:83916:a72d7e39-4e27-4c91-9038-453cf71707f2: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:25.102589+00:00 [info] <0.1791.0> accepting AMQP connection 10.241.128.143:55650 -> 10.241.128.143:5672
+2027-01-02 17:03:25.103905+00:00 [info] <0.1791.0> connection 10.241.128.143:55650 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71195:9f9a1a9f-623b-4b1d-8d33-9b6d4328f266
+2027-01-02 17:03:25.104498+00:00 [info] <0.1791.0> connection 10.241.128.143:55650 -> 10.241.128.143:5672 - uwsgi:71195:9f9a1a9f-623b-4b1d-8d33-9b6d4328f266: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:25.391375+00:00 [info] <0.1809.0> accepting AMQP connection 10.241.128.143:55660 -> 10.241.128.143:5672
+2027-01-02 17:03:25.392677+00:00 [info] <0.1809.0> connection 10.241.128.143:55660 -> 10.241.128.143:5672 has a client-provided name: uwsgi:83917:11725419-da8e-4d55-b805-e96c0ef5ac13
+2027-01-02 17:03:25.393168+00:00 [info] <0.1809.0> connection 10.241.128.143:55660 -> 10.241.128.143:5672 - uwsgi:83917:11725419-da8e-4d55-b805-e96c0ef5ac13: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:28.651874+00:00 [info] <0.1831.0> accepting AMQP connection 10.241.128.143:55676 -> 10.241.128.143:5672
+2027-01-02 17:03:28.654104+00:00 [info] <0.1831.0> connection 10.241.128.143:55676 -> 10.241.128.143:5672 has a client-provided name: nova-compute:82986:4511a437-35b9-485d-9a40-8453525b42a1
+2027-01-02 17:03:28.654538+00:00 [info] <0.1831.0> connection 10.241.128.143:55676 -> 10.241.128.143:5672 - nova-compute:82986:4511a437-35b9-485d-9a40-8453525b42a1: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:48.101498+00:00 [info] <0.1850.0> accepting AMQP connection 10.241.128.143:34038 -> 10.241.128.143:5672
+2027-01-02 17:03:48.102717+00:00 [info] <0.1850.0> connection 10.241.128.143:34038 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86147:4d3e9b3f-448d-4abc-abea-82d472f82ef5
+2027-01-02 17:03:48.103128+00:00 [info] <0.1850.0> connection 10.241.128.143:34038 -> 10.241.128.143:5672 - uwsgi:86147:4d3e9b3f-448d-4abc-abea-82d472f82ef5: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:03:52.316919+00:00 [info] <0.1865.0> accepting AMQP connection 10.241.128.143:41148 -> 10.241.128.143:5672
+2027-01-02 17:03:52.318347+00:00 [info] <0.1865.0> connection 10.241.128.143:41148 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:11ed4705-2957-4495-9a59-d703fa113dd3
+2027-01-02 17:03:52.319021+00:00 [info] <0.1865.0> connection 10.241.128.143:41148 -> 10.241.128.143:5672 - nova-conductor:83057:11ed4705-2957-4495-9a59-d703fa113dd3: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:03:58.134156+00:00 [info] <0.1883.0> accepting AMQP connection 10.241.128.143:41152 -> 10.241.128.143:5672
+2027-01-02 17:03:58.135495+00:00 [info] <0.1883.0> connection 10.241.128.143:41152 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83057:0ae9212f-ebec-4281-8738-be2aa136af64
+2027-01-02 17:03:58.135913+00:00 [info] <0.1883.0> connection 10.241.128.143:41152 -> 10.241.128.143:5672 - nova-conductor:83057:0ae9212f-ebec-4281-8738-be2aa136af64: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:04:34.824997+00:00 [info] <0.1902.0> accepting AMQP connection 10.241.128.143:55928 -> 10.241.128.143:5672
+2027-01-02 17:04:34.828667+00:00 [info] <0.1902.0> connection 10.241.128.143:55928 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71196:450ccf98-3656-4a4b-b970-b90ace6a798e
+2027-01-02 17:04:34.829138+00:00 [info] <0.1902.0> connection 10.241.128.143:55928 -> 10.241.128.143:5672 - uwsgi:71196:450ccf98-3656-4a4b-b970-b90ace6a798e: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:04:35.322283+00:00 [info] <0.1920.0> accepting AMQP connection 10.241.128.143:55932 -> 10.241.128.143:5672
+2027-01-02 17:04:35.323487+00:00 [info] <0.1920.0> connection 10.241.128.143:55932 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82977:4de5e9bc-4dab-4beb-94be-ed48c06c13b1
+2027-01-02 17:04:35.323950+00:00 [info] <0.1920.0> connection 10.241.128.143:55932 -> 10.241.128.143:5672 - nova-conductor:82977:4de5e9bc-4dab-4beb-94be-ed48c06c13b1: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:04:35.860203+00:00 [info] <0.1934.0> accepting AMQP connection 10.241.128.143:55942 -> 10.241.128.143:5672
+2027-01-02 17:04:35.861407+00:00 [info] <0.1934.0> connection 10.241.128.143:55942 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:82975:a083ca79-3f21-4d47-a123-05b323ba9317
+2027-01-02 17:04:35.861859+00:00 [info] <0.1934.0> connection 10.241.128.143:55942 -> 10.241.128.143:5672 - nova-conductor:82975:a083ca79-3f21-4d47-a123-05b323ba9317: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
+2027-01-02 17:06:42.029145+00:00 [info] <0.1954.0> accepting AMQP connection 10.241.128.143:58210 -> 10.241.128.143:5672
+2027-01-02 17:06:42.030283+00:00 [info] <0.1954.0> connection 10.241.128.143:58210 -> 10.241.128.143:5672 has a client-provided name: nova-conductor:83055:d8acb1ec-2ab6-450b-b3e5-a3493c023d3c
+2027-01-02 17:06:42.030925+00:00 [info] <0.1954.0> connection 10.241.128.143:58210 -> 10.241.128.143:5672 - nova-conductor:83055:d8acb1ec-2ab6-450b-b3e5-a3493c023d3c: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:06:46.756613+00:00 [info] <0.1969.0> accepting AMQP connection 10.241.128.143:58222 -> 10.241.128.143:5672
+2027-01-02 17:06:46.757731+00:00 [info] <0.1969.0> connection 10.241.128.143:58222 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86147:c777ea82-7c85-4849-b894-e06b16ef00d5
+2027-01-02 17:06:46.758243+00:00 [info] <0.1969.0> connection 10.241.128.143:58222 -> 10.241.128.143:5672 - uwsgi:86147:c777ea82-7c85-4849-b894-e06b16ef00d5: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:07:43.742748+00:00 [info] <0.1984.0> accepting AMQP connection 10.241.128.143:35596 -> 10.241.128.143:5672
+2027-01-02 17:07:43.744488+00:00 [info] <0.1984.0> connection 10.241.128.143:35596 -> 10.241.128.143:5672 has a client-provided name: cinder-volume:86052:15d142a6-1c6e-4fcd-8ab3-1ab528cf923b
+2027-01-02 17:07:43.745357+00:00 [info] <0.1984.0> connection 10.241.128.143:35596 -> 10.241.128.143:5672 - cinder-volume:86052:15d142a6-1c6e-4fcd-8ab3-1ab528cf923b: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:08:06.055319+00:00 [info] <0.1998.0> accepting AMQP connection 10.241.128.143:57968 -> 10.241.128.143:5672
+2027-01-02 17:08:06.057142+00:00 [info] <0.1998.0> connection 10.241.128.143:57968 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86147:63a61884-5d76-4540-bc79-e898be9bef86
+2027-01-02 17:08:06.057644+00:00 [info] <0.1998.0> connection 10.241.128.143:57968 -> 10.241.128.143:5672 - uwsgi:86147:63a61884-5d76-4540-bc79-e898be9bef86: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:08:06.316640+00:00 [info] <0.2014.0> accepting AMQP connection 10.241.128.143:57976 -> 10.241.128.143:5672
+2027-01-02 17:08:06.320391+00:00 [info] <0.2014.0> connection 10.241.128.143:57976 -> 10.241.128.143:5672 has a client-provided name: uwsgi:86148:2f4764ad-78f9-4ffa-95e2-85e69b60031f
+2027-01-02 17:08:06.321641+00:00 [info] <0.2014.0> connection 10.241.128.143:57976 -> 10.241.128.143:5672 - uwsgi:86148:2f4764ad-78f9-4ffa-95e2-85e69b60031f: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:10:17.028339+00:00 [info] <0.2038.0> accepting AMQP connection 10.241.128.143:51336 -> 10.241.128.143:5672
+2027-01-02 17:10:17.030703+00:00 [info] <0.2038.0> connection 10.241.128.143:51336 -> 10.241.128.143:5672 has a client-provided name: uwsgi:74510:e50dc072-46eb-461e-9431-44d20288311a
+2027-01-02 17:10:17.031857+00:00 [info] <0.2038.0> connection 10.241.128.143:51336 -> 10.241.128.143:5672 - uwsgi:74510:e50dc072-46eb-461e-9431-44d20288311a: user 'stackrabbit' authenticated and granted access to vhost '/'
+2027-01-02 17:11:49.731988+00:00 [info] <0.2053.0> accepting AMQP connection 10.241.128.143:43590 -> 10.241.128.143:5672
+2027-01-02 17:11:49.735113+00:00 [info] <0.2053.0> connection 10.241.128.143:43590 -> 10.241.128.143:5672 has a client-provided name: uwsgi:71195:a319c0f7-d37d-4680-855b-85815148c2b2
+2027-01-02 17:11:49.735651+00:00 [info] <0.2053.0> connection 10.241.128.143:43590 -> 10.241.128.143:5672 - uwsgi:71195:a319c0f7-d37d-4680-855b-85815148c2b2: user 'stackrabbit' authenticated and granted access to vhost 'nova_cell1'
