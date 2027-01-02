@@ -1,0 +1,386 @@
+2027-01-02 04:00:02.018500 | Job console starting...
+2027-01-02 04:00:02.021653 | Updating repositories
+2027-01-02 04:00:02.027200 | Preparing job workspace
+2027-01-02 04:00:02.767054 | Running Ansible setup...
+2027-01-02 04:00:05.425610 | PRE-RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/pre.yaml@master]
+2027-01-02 04:00:05.877754 | 
+2027-01-02 04:00:05.877860 | PLAY [localhost]
+2027-01-02 04:00:05.885279 | 
+2027-01-02 04:00:05.885361 | TASK [Gathering Facts]
+2027-01-02 04:00:06.606390 | localhost | ok
+2027-01-02 04:00:06.617362 | 
+2027-01-02 04:00:06.617460 | TASK [Setup log path fact]
+2027-01-02 04:00:06.633318 | localhost | ok
+2027-01-02 04:00:06.643493 | 
+2027-01-02 04:00:06.643562 | TASK [set-zuul-log-path-fact : Set log path for a build]
+2027-01-02 04:00:06.659169 | localhost | ok
+2027-01-02 04:00:06.665913 | 
+2027-01-02 04:00:06.666014 | TASK [emit-job-header : Print job information]
+2027-01-02 04:00:06.691551 | # Job Information
+2027-01-02 04:00:06.691674 | Ansible Version: 2.15.10
+2027-01-02 04:00:06.691702 | Job: pure-ci-fa-sweep
+2027-01-02 04:00:06.691722 | Pipeline: periodic
+2027-01-02 04:00:06.691739 | Executor: managesf.cinderci-sf.dev.purestorage.com
+2027-01-02 04:00:06.691757 | Triggered by: https://cinderci-sf.dev.purestorage.com/r/plugins/gitiles/thirdparty-ci-config/+/None^!/
+2027-01-02 04:00:06.691777 | Log URL (when completed): http://openstack-logs.purestorage.com/19b/third-party-ci/19b151da3a0142959cbbd7422338a57e/
+2027-01-02 04:00:06.691793 | Event ID: f95701efef674a62a94d687fcdc49f95
+2027-01-02 04:00:06.694821 | 
+2027-01-02 04:00:06.694892 | LOOP [emit-job-header : Print node information]
+2027-01-02 04:00:06.775777 | localhost | ok:
+2027-01-02 04:00:06.776051 | localhost | # Node Information
+2027-01-02 04:00:06.776095 | localhost | Inventory Hostname: controller
+2027-01-02 04:00:06.776113 | localhost | Hostname: np0000056610
+2027-01-02 04:00:06.776129 | localhost | Username: zuul
+2027-01-02 04:00:06.776148 | localhost | Distro: Ubuntu 26.04
+2027-01-02 04:00:06.776163 | localhost | Provider: cinderci
+2027-01-02 04:00:06.776176 | localhost | Region: cinderci
+2027-01-02 04:00:06.776189 | localhost | Label: dsvm-resolute-ISCSI-aio
+2027-01-02 04:00:06.776201 | localhost | Product Name: OpenStack Nova
+2027-01-02 04:00:06.776214 | localhost | Interface IP: 192.168.1.108
+2027-01-02 04:00:06.784685 | 
+2027-01-02 04:00:06.784764 | TASK [log-inventory : Ensure Zuul Ansible directory exists]
+2027-01-02 04:00:07.080589 | localhost -> localhost | changed
+2027-01-02 04:00:07.085105 | 
+2027-01-02 04:00:07.085183 | TASK [log-inventory : Copy ansible inventory to logs dir]
+2027-01-02 04:00:07.715257 | localhost -> localhost | changed
+2027-01-02 04:00:07.731073 | 
+2027-01-02 04:00:07.731156 | PLAY [all]
+2027-01-02 04:00:07.745418 | 
+2027-01-02 04:00:07.745510 | TASK [include_role : start-zuul-console]
+2027-01-02 04:00:07.762848 | controller | ok
+2027-01-02 04:00:07.774029 | 
+2027-01-02 04:00:07.774106 | TASK [start-zuul-console : Start zuul_console daemon.]
+2027-01-02 04:00:08.064164 | controller | ok
+2027-01-02 04:00:08.073647 | 
+2027-01-02 04:00:08.073719 | TASK [include_role : validate-host]
+2027-01-02 04:00:08.092519 | controller | ok
+2027-01-02 04:00:08.108219 | 
+2027-01-02 04:00:08.108294 | TASK [validate-host : Define zuul_info_dir fact]
+2027-01-02 04:00:08.136136 | controller | ok
+2027-01-02 04:00:08.140728 | 
+2027-01-02 04:00:08.140798 | TASK [validate-host : Ensure Zuul Ansible directory exists]
+2027-01-02 04:00:08.325155 | controller -> localhost | ok
+2027-01-02 04:00:08.330593 | 
+2027-01-02 04:00:08.330666 | TASK [validate-host : Collect information about the host]
+2027-01-02 04:00:08.955668 | controller | ok
+2027-01-02 04:00:08.964741 | 
+2027-01-02 04:00:08.964821 | TASK [validate-host : Sanitize hostname]
+2027-01-02 04:00:09.001783 | controller | ok
+2027-01-02 04:00:09.006256 | 
+2027-01-02 04:00:09.006328 | TASK [validate-host : Write out all ansible variables/facts known for each host]
+2027-01-02 04:00:09.363262 | controller -> localhost | changed
+2027-01-02 04:00:09.368298 | 
+2027-01-02 04:00:09.368377 | TASK [validate-host : Collect information about zuul worker]
+2027-01-02 04:00:09.668675 | controller | ok
+2027-01-02 04:00:09.673218 | 
+2027-01-02 04:00:09.673296 | TASK [validate-host : Write out all zuul information for each host]
+2027-01-02 04:00:09.999230 | controller -> localhost | changed
+2027-01-02 04:00:10.007877 | 
+2027-01-02 04:00:10.007960 | TASK [include_role : prepare-workspace]
+2027-01-02 04:00:10.024409 | controller | ok
+2027-01-02 04:00:10.040664 | 
+2027-01-02 04:00:10.040744 | TASK [prepare-workspace : Start zuul_console daemon.]
+2027-01-02 04:00:10.222030 | controller | ok
+2027-01-02 04:00:10.230211 | 
+2027-01-02 04:00:10.230314 | TASK [prepare-workspace : Synchronize src repos to workspace directory.]
+2027-01-02 04:00:10.925163 | controller | Output suppressed because no_log was given
+2027-01-02 04:00:10.932819 | 
+2027-01-02 04:00:10.932895 | TASK [include_role : add-build-sshkey]
+2027-01-02 04:00:10.950464 | controller | ok
+2027-01-02 04:00:10.966853 | 
+2027-01-02 04:00:10.966928 | TASK [add-build-sshkey : Check to see if ssh key was already created for this build]
+2027-01-02 04:00:11.141438 | controller -> localhost | ok
+2027-01-02 04:00:11.146619 | 
+2027-01-02 04:00:11.146699 | TASK [add-build-sshkey : Create a new key in workspace based on build UUID]
+2027-01-02 04:00:11.163241 | controller | ok
+2027-01-02 04:00:11.174023 | controller | included: /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/trusted/project_1/opendev.org/zuul/zuul-jobs/roles/add-build-sshkey/tasks/create-key-and-replace.yaml
+2027-01-02 04:00:11.179089 | 
+2027-01-02 04:00:11.179154 | TASK [add-build-sshkey : Create Temp SSH key]
+2027-01-02 04:00:11.554870 | controller -> localhost | Generating public/private rsa key pair.
+2027-01-02 04:00:11.555040 | controller -> localhost | Your identification has been saved in /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/19b151da3a0142959cbbd7422338a57e_id_rsa.
+2027-01-02 04:00:11.555068 | controller -> localhost | Your public key has been saved in /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/19b151da3a0142959cbbd7422338a57e_id_rsa.pub.
+2027-01-02 04:00:11.555086 | controller -> localhost | The key fingerprint is:
+2027-01-02 04:00:11.555102 | controller -> localhost | SHA256:8rCNnMFjy56natvguWC6MstJxgwARxbfBQ+CYoXyEbw zuul-build-sshkey
+2027-01-02 04:00:11.555117 | controller -> localhost | The key's randomart image is:
+2027-01-02 04:00:11.555131 | controller -> localhost | +---[RSA 3072]----+
+2027-01-02 04:00:11.555144 | controller -> localhost | |.oO=. o..        |
+2027-01-02 04:00:11.555158 | controller -> localhost | |+=+. o +         |
+2027-01-02 04:00:11.555172 | controller -> localhost | |+o o. . .        |
+2027-01-02 04:00:11.555185 | controller -> localhost | |. E  .           |
+2027-01-02 04:00:11.555197 | controller -> localhost | |.     B S        |
+2027-01-02 04:00:11.555210 | controller -> localhost | |+    + %         |
+2027-01-02 04:00:11.555223 | controller -> localhost | | =o . B o        |
+2027-01-02 04:00:11.555236 | controller -> localhost | |*o.o.= ..        |
+2027-01-02 04:00:11.555248 | controller -> localhost | |=* .*+=o         |
+2027-01-02 04:00:11.555261 | controller -> localhost | +----[SHA256]-----+
+2027-01-02 04:00:11.555297 | controller -> localhost | ok: Runtime: 0:00:00.086980
+2027-01-02 04:00:11.560320 | 
+2027-01-02 04:00:11.560400 | TASK [add-build-sshkey : Remote setup ssh keys (linux)]
+2027-01-02 04:00:11.577700 | controller | ok
+2027-01-02 04:00:11.604850 | controller | included: /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/trusted/project_1/opendev.org/zuul/zuul-jobs/roles/add-build-sshkey/tasks/remote-linux.yaml
+2027-01-02 04:00:11.611888 | 
+2027-01-02 04:00:11.611953 | TASK [add-build-sshkey : Remove previously added zuul-build-sshkey]
+2027-01-02 04:00:11.624693 | controller | skipping: Conditional result was False
+2027-01-02 04:00:11.629337 | 
+2027-01-02 04:00:11.629405 | TASK [add-build-sshkey : Enable access via build key on all nodes]
+2027-01-02 04:00:12.019501 | controller | changed
+2027-01-02 04:00:12.024019 | 
+2027-01-02 04:00:12.024096 | TASK [add-build-sshkey : Make sure user has a .ssh]
+2027-01-02 04:00:12.202299 | controller | ok
+2027-01-02 04:00:12.206741 | 
+2027-01-02 04:00:12.206820 | TASK [add-build-sshkey : Install build private key as SSH key on all nodes]
+2027-01-02 04:00:12.586711 | controller | changed
+2027-01-02 04:00:12.591176 | 
+2027-01-02 04:00:12.591251 | TASK [add-build-sshkey : Install build public key as SSH key on all nodes]
+2027-01-02 04:00:12.971739 | controller | changed
+2027-01-02 04:00:12.976192 | 
+2027-01-02 04:00:12.976261 | TASK [add-build-sshkey : Remote setup ssh keys (windows)]
+2027-01-02 04:00:12.988822 | controller | skipping: Conditional result was False
+2027-01-02 04:00:12.993545 | 
+2027-01-02 04:00:12.993611 | TASK [remove-zuul-sshkey : Remove master key from local agent]
+2027-01-02 04:00:13.238270 | controller -> localhost | changed
+2027-01-02 04:00:13.246912 | 
+2027-01-02 04:00:13.247006 | TASK [add-build-sshkey : Add back temp key]
+2027-01-02 04:00:13.451441 | controller -> localhost | Identity added: /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/19b151da3a0142959cbbd7422338a57e_id_rsa (zuul-build-sshkey)
+2027-01-02 04:00:13.451602 | controller -> localhost | ok: Runtime: 0:00:00.006278
+2027-01-02 04:00:13.456779 | 
+2027-01-02 04:00:13.456851 | TASK [add-build-sshkey : Verify we can still SSH to all nodes]
+2027-01-02 04:00:13.695679 | controller | ok
+2027-01-02 04:00:13.699899 | 
+2027-01-02 04:00:13.699992 | TASK [add-build-sshkey : Verify we can still SSH to all nodes (windows)]
+2027-01-02 04:00:13.722797 | controller | skipping: Conditional result was False
+2027-01-02 04:00:13.731802 | 
+2027-01-02 04:00:13.731874 | TASK [include_role : prepare-workspace-openshift]
+2027-01-02 04:00:13.744286 | controller | skipping: Conditional result was False
+2027-01-02 04:00:13.748685 | 
+2027-01-02 04:00:13.748750 | TASK [include_role : remove-zuul-sshkey]
+2027-01-02 04:00:13.761066 | controller | skipping: Conditional result was False
+2027-01-02 04:00:13.765669 | 
+2027-01-02 04:00:13.765740 | LOOP [ensure-output-dirs : Empty Zuul Output directories by removing them]
+2027-01-02 04:00:13.947529 | controller | ok: "logs"
+2027-01-02 04:00:13.947740 | controller | ok: All items complete
+2027-01-02 04:00:13.947769 | 
+2027-01-02 04:00:14.103787 | controller | ok: "artifacts"
+2027-01-02 04:00:14.260298 | controller | ok: "docs"
+2027-01-02 04:00:14.266835 | 
+2027-01-02 04:00:14.266906 | LOOP [ensure-output-dirs : Ensure Zuul Output directories exist]
+2027-01-02 04:00:14.447890 | controller | changed: "logs"
+2027-01-02 04:00:14.605412 | controller | changed: "artifacts"
+2027-01-02 04:00:14.765117 | controller | changed: "docs"
+2027-01-02 04:00:14.792898 | 
+2027-01-02 04:00:14.792976 | PLAY RECAP
+2027-01-02 04:00:14.793028 | controller | ok: 23 changed: 10 unreachable: 0 failed: 0 skipped: 5 rescued: 0 ignored: 0
+2027-01-02 04:00:14.793061 | localhost | ok: 6 changed: 2 unreachable: 0 failed: 0 skipped: 0 rescued: 0 ignored: 0
+2027-01-02 04:00:14.793079 | 
+2027-01-02 04:00:14.870454 | PRE-RUN END RESULT_NORMAL: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/pre.yaml@master]
+2027-01-02 04:00:14.871245 | RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/devstack/pure-fa-sweep.yaml@master]
+2027-01-02 04:00:15.308559 | 
+2027-01-02 04:00:15.308656 | PLAY [all]
+2027-01-02 04:00:15.327456 | 
+2027-01-02 04:00:15.327553 | TASK [Install pip]
+2027-01-02 04:00:22.593321 | controller | changed
+2027-01-02 04:00:22.598521 | 
+2027-01-02 04:00:22.598605 | TASK [Upgrade typing_extensions beside the distro copy]
+2027-01-02 04:00:23.563718 | controller | changed
+2027-01-02 04:00:23.568551 | 
+2027-01-02 04:00:23.568626 | TASK [Install the FlashArray SDK]
+2027-01-02 04:01:07.555753 | controller | changed
+2027-01-02 04:01:07.560931 | 
+2027-01-02 04:01:07.561023 | TASK [Sweep stale FlashArray objects left by aborted builds]
+2027-01-02 04:01:08.182665 | controller | changed
+2027-01-02 04:01:08.187407 | 
+2027-01-02 04:01:08.187483 | TASK [Show what the sweep removed]
+2027-01-02 04:01:08.204797 | controller | ok
+2027-01-02 04:01:08.221080 | 
+2027-01-02 04:01:08.221131 | PLAY RECAP
+2027-01-02 04:01:08.221168 | controller | ok: 5 changed: 4 unreachable: 0 failed: 0 skipped: 0 rescued: 0 ignored: 0
+2027-01-02 04:01:08.221186 | 
+2027-01-02 04:01:08.280926 | RUN END RESULT_NORMAL: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/devstack/pure-fa-sweep.yaml@master]
+2027-01-02 04:01:08.281729 | POST-RUN START: [trusted : cinderci-sf.dev.purestorage.com/thirdparty-ci-config/playbooks/base/post.yaml@master]
+2027-01-02 04:01:08.746237 | 
+2027-01-02 04:01:08.746356 | PLAY [all]
+2027-01-02 04:01:08.763962 | 
+2027-01-02 04:01:08.764060 | TASK [include_role : fetch-output]
+2027-01-02 04:01:08.791403 | controller | ok
+2027-01-02 04:01:08.804872 | 
+2027-01-02 04:01:08.804954 | TASK [fetch-output : Set log path for multiple nodes]
+2027-01-02 04:01:08.838211 | controller | skipping: Conditional result was False
+2027-01-02 04:01:08.843635 | 
+2027-01-02 04:01:08.843703 | TASK [fetch-output : Set log path for single node]
+2027-01-02 04:01:08.870381 | controller | ok
+2027-01-02 04:01:08.874978 | 
+2027-01-02 04:01:08.875051 | LOOP [fetch-output : Ensure local output dirs]
+2027-01-02 04:01:09.164215 | controller -> localhost | ok: "/var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/logs"
+2027-01-02 04:01:09.328889 | controller -> localhost | changed: "/var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/artifacts"
+2027-01-02 04:01:09.494089 | controller -> localhost | changed: "/var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/docs"
+2027-01-02 04:01:09.511280 | 
+2027-01-02 04:01:09.511358 | LOOP [fetch-output : Collect logs, artifacts and docs]
+2027-01-02 04:01:09.958574 | controller | ok
+2027-01-02 04:01:09.958819 | controller | changed: All items complete
+2027-01-02 04:01:09.958858 | 
+2027-01-02 04:01:10.257778 | controller | changed: .d..t...... ./
+2027-01-02 04:01:10.548622 | controller | changed: .d..t...... ./
+2027-01-02 04:01:10.563199 | 
+2027-01-02 04:01:10.563270 | TASK [include_role : fetch-output-openshift]
+2027-01-02 04:01:10.575907 | controller | skipping: Conditional result was False
+2027-01-02 04:01:10.581022 | 
+2027-01-02 04:01:10.581091 | LOOP [merge-output-to-logs : Move artifacts and docs to logs dir]
+2027-01-02 04:01:10.602124 | controller | skipping: Conditional result was False
+2027-01-02 04:01:10.608309 | controller | skipping: Conditional result was False
+2027-01-02 04:01:10.636531 | 
+2027-01-02 04:01:10.636588 | PLAY [localhost]
+2027-01-02 04:01:10.653549 | 
+2027-01-02 04:01:10.653615 | TASK [add-fileserver : Create SSH private key tempfile]
+2027-01-02 04:01:10.922488 | localhost | changed
+2027-01-02 04:01:10.926756 | 
+2027-01-02 04:01:10.926832 | TASK [add-fileserver : Create SSH private key from secret]
+2027-01-02 04:01:11.448460 | localhost | changed
+2027-01-02 04:01:11.454057 | 
+2027-01-02 04:01:11.454183 | TASK [add-fileserver : Add fileserver ssh key]
+2027-01-02 04:01:11.755448 | localhost | Identity added: /var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/tmp/ansible.b19ky51d (/var/lib/zuul/builds/19b151da3a0142959cbbd7422338a57e/work/tmp/ansible.b19ky51d)
+2027-01-02 04:01:11.755598 | localhost | ok: Runtime: 0:00:00.004380
+2027-01-02 04:01:11.759371 | 
+2027-01-02 04:01:11.759444 | TASK [add-fileserver : Remove SSH private key from disk]
+2027-01-02 04:01:11.957185 | localhost | ok: Runtime: 0:00:00.003032
+2027-01-02 04:01:11.961347 | 
+2027-01-02 04:01:11.961413 | TASK [add-fileserver : Add fileserver to inventory]
+2027-01-02 04:01:12.007854 | localhost | changed
+2027-01-02 04:01:12.011602 | 
+2027-01-02 04:01:12.011669 | TASK [add-fileserver : Add fileserver server to known hosts]
+2027-01-02 04:01:12.289715 | localhost | changed
+2027-01-02 04:01:12.297350 | 
+2027-01-02 04:01:12.297424 | TASK [generate-zuul-manifest : Generate Zuul manifest]
+2027-01-02 04:01:12.565844 | localhost | changed
+2027-01-02 04:01:12.569816 | 
+2027-01-02 04:01:12.569885 | TASK [generate-zuul-manifest : Return Zuul manifest URL to Zuul]
+2027-01-02 04:01:12.595978 | localhost | ok
+2027-01-02 04:01:12.602705 | 
+2027-01-02 04:01:12.602776 | TASK [ara-report : Check that ARA is installed]
+2027-01-02 04:01:12.800369 | localhost | ok: Runtime: 0:00:00.002981
+2027-01-02 04:01:12.804512 | 
+2027-01-02 04:01:12.804584 | TASK [ara-report : Warn if ARA is not installed]
+2027-01-02 04:01:12.830752 | ARA is not installed, no report will be available.
+2027-01-02 04:01:12.834449 | 
+2027-01-02 04:01:12.834520 | TASK [ara-report : Check that the ARA database exists]
+2027-01-02 04:01:13.022781 | localhost | ok
+2027-01-02 04:01:13.026368 | 
+2027-01-02 04:01:13.026438 | TASK [ara-report : Warn if no database is found]
+2027-01-02 04:01:13.052600 | No report will be available because the ARA database was not found.
+2027-01-02 04:01:13.056426 | 
+2027-01-02 04:01:13.056493 | TASK [ara-report : Validate role configuration]
+2027-01-02 04:01:13.082310 | localhost | ok: All assertions passed
+2027-01-02 04:01:13.085873 | 
+2027-01-02 04:01:13.085938 | TASK [ara-report : Generate ARA HTML output]
+2027-01-02 04:01:13.098369 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.102288 | 
+2027-01-02 04:01:13.102355 | TASK [ara-report : Compress ARA HTML output]
+2027-01-02 04:01:13.114680 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.118607 | 
+2027-01-02 04:01:13.118672 | TASK [ara-report : Return ARA report]
+2027-01-02 04:01:13.130990 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.134996 | 
+2027-01-02 04:01:13.135069 | TASK [ara-report : Create the ARA database report directory]
+2027-01-02 04:01:13.147350 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.151244 | 
+2027-01-02 04:01:13.151310 | TASK [ara-report : Save the ARA database]
+2027-01-02 04:01:13.163605 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.168554 | 
+2027-01-02 04:01:13.168622 | TASK [ara-report : Return ARA report]
+2027-01-02 04:01:13.180877 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.188064 | 
+2027-01-02 04:01:13.188132 | TASK [log-classify : Check for pre-installed log-classify]
+2027-01-02 04:01:13.220654 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.224700 | 
+2027-01-02 04:01:13.224767 | TASK [log-classify : Look for depends-on location]
+2027-01-02 04:01:13.257362 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.261337 | 
+2027-01-02 04:01:13.261406 | TASK [log-classify : Clone project]
+2027-01-02 04:01:13.294010 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.298080 | 
+2027-01-02 04:01:13.298151 | TASK [log-classify : Set clone location]
+2027-01-02 04:01:13.330744 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.334813 | 
+2027-01-02 04:01:13.334883 | TASK [log-classify : Install from sources]
+2027-01-02 04:01:13.367441 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.371553 | 
+2027-01-02 04:01:13.371625 | TASK [log-classify : Get log-classify command path]
+2027-01-02 04:01:13.404212 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.408245 | 
+2027-01-02 04:01:13.408312 | TASK [log-classify : Set logclassify_cmd fact]
+2027-01-02 04:01:13.440935 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.444935 | 
+2027-01-02 04:01:13.445023 | TASK [log-classify : Foce the model_per_project option for known job to have different output per project]
+2027-01-02 04:01:13.477557 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.482980 | 
+2027-01-02 04:01:13.483057 | TASK [log-classify : Set model name]
+2027-01-02 04:01:13.515563 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.519622 | 
+2027-01-02 04:01:13.519689 | TASK [log-classify : Set model path]
+2027-01-02 04:01:13.552227 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.556250 | 
+2027-01-02 04:01:13.556316 | LOOP [log-classify : Create directories]
+2027-01-02 04:01:13.592912 | 
+2027-01-02 04:01:13.593046 | TASK [log-classify : Download pre-built model]
+2027-01-02 04:01:13.625714 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.629763 | 
+2027-01-02 04:01:13.629836 | TASK [log-classify : Check pre-built model]
+2027-01-02 04:01:13.662406 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.666538 | 
+2027-01-02 04:01:13.666606 | TASK [log-classify : Build new model]
+2027-01-02 04:01:13.699146 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.703133 | 
+2027-01-02 04:01:13.703201 | TASK [log-classify : Get job-output from the executor]
+2027-01-02 04:01:13.735697 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.739700 | 
+2027-01-02 04:01:13.739769 | TASK [log-classify : Detect anomalies]
+2027-01-02 04:01:13.772304 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.776441 | 
+2027-01-02 04:01:13.776506 | LOOP [log-classify : Fetch report]
+2027-01-02 04:01:13.809214 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.809430 | 
+2027-01-02 04:01:13.810141 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.825779 | 
+2027-01-02 04:01:13.825853 | TASK [log-classify : Fetch model]
+2027-01-02 04:01:13.858377 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.862436 | 
+2027-01-02 04:01:13.862507 | TASK [log-classify : Write model name]
+2027-01-02 04:01:13.895006 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.899042 | 
+2027-01-02 04:01:13.899114 | TASK [log-classify : Return the report artifact]
+2027-01-02 04:01:13.931599 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:13.948713 | 
+2027-01-02 04:01:13.948780 | PLAY [localhost]
+2027-01-02 04:01:13.958582 | 
+2027-01-02 04:01:13.958648 | TASK [Prune the log repos to the most recent N buildsets (periodic job only)]
+2027-01-02 04:01:13.991264 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:14.005992 | 
+2027-01-02 04:01:14.006072 | PLAY [localhost]
+2027-01-02 04:01:14.017514 | 
+2027-01-02 04:01:14.017590 | TASK [scrub-api-tokens : Scrub API tokens from the logs before they are published]
+2027-01-02 04:01:14.246219 | localhost | changed
+2027-01-02 04:01:14.254100 | 
+2027-01-02 04:01:14.254180 | TASK [upload-logs-to-github : Set log directory path]
+2027-01-02 04:01:14.290611 | localhost | ok
+2027-01-02 04:01:14.294244 | 
+2027-01-02 04:01:14.294313 | TASK [upload-logs-to-github : Check if log directory exists]
+2027-01-02 04:01:14.461908 | localhost | ok
+2027-01-02 04:01:14.466250 | 
+2027-01-02 04:01:14.466328 | TASK [upload-logs-to-github : Ensure logs directory exists before proceeding]
+2027-01-02 04:01:14.478876 | localhost | skipping: Conditional result was False
+2027-01-02 04:01:14.482903 | 
+2027-01-02 04:01:14.482981 | TASK [upload-logs-to-github : Create a temporary directory for Git operations]
+2027-01-02 04:01:14.650177 | localhost | changed
+2027-01-02 04:01:14.653945 | 
+2027-01-02 04:01:14.654039 | TASK [upload-logs-to-github : Set fact for temporary Git directory]
+2027-01-02 04:01:14.669847 | localhost | ok
+2027-01-02 04:01:14.673431 | 
+2027-01-02 04:01:14.673493 | TASK [upload-logs-to-github : Create a tempfile for the deploy key (kept out of the published logs)]
+2027-01-02 04:01:14.842382 | localhost | changed
+2027-01-02 04:01:14.846067 | 
+2027-01-02 04:01:14.846140 | TASK [upload-logs-to-github : Write SSH deploy key to the tempfile]
+2027-01-02 04:01:15.155015 | localhost | changed
+2027-01-02 04:01:15.158845 | 
+2027-01-02 04:01:15.158913 | TASK [upload-logs-to-github : Set log destination (relative) path fact]
+2027-01-02 04:01:15.194989 | localhost | ok
+2027-01-02 04:01:15.198532 | 
+2027-01-02 04:01:15.198611 | TASK [upload-logs-to-github : Publish this build's logs to the log branch (append-only, race-safe)]
